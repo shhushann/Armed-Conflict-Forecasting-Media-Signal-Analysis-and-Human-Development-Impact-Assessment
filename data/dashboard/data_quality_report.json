@@ -1,0 +1,57 @@
+{
+  "forecast_years": [
+    2025,
+    2026,
+    2027,
+    2028,
+    2029
+  ],
+  "country_count": 199,
+  "mdg_coverage": {
+    "status": "ok",
+    "indicators": [
+      "poverty_headcount_ratio",
+      "undernourishment_rate",
+      "youth_unemployment_rate",
+      "primary_completion_rate",
+      "primary_school_enrollment_rate",
+      "adult_literacy_rate",
+      "gender_parity_gap_primary",
+      "female_labor_force_participation",
+      "women_in_parliament_pct",
+      "under_5_mortality_rate",
+      "infant_mortality_rate",
+      "measles_immunization_rate",
+      "maternal_mortality_ratio",
+      "skilled_birth_attendance_rate",
+      "adolescent_birth_rate",
+      "hiv_prevalence_rate",
+      "tb_incidence_rate",
+      "malaria_incidence_rate",
+      "access_to_basic_drinking_water_rate",
+      "access_to_basic_sanitation_rate",
+      "forest_area_pct",
+      "net_oda_received_pct_gni",
+      "trade_openness_pct_gdp",
+      "internet_users_pct"
+    ],
+    "filled_values": 19945,
+    "missing_values": 3935,
+    "source_year_min": 1989,
+    "source_year_max": 2024
+  },
+  "warnings": [
+    "Historical UCDP conflict features end before the forecast horizon; recent fatality overlays are required for current-year observed events."
+  ],
+  "historical_conflict_year_min": 1989,
+  "historical_conflict_year_max": 2024,
+  "gdelt_recent_event_min": "2025-04-26",
+  "gdelt_recent_event_max": "2026-04-26",
+  "recent_fatality_records": 2,
+  "recent_fatality_total_deaths": 10380.0,
+  "recent_fatality_countries": [
+    "Iran"
+  ],
+  "observed_overlay_rows": 1,
+  "largest_reported_model_gap": 10094.417248501055
+}

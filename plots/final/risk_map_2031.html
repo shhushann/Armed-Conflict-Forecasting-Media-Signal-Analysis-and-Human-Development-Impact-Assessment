@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Risk Map 2031</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'IBM Plex Sans',sans-serif;margin:0;padding:0;background:#0b1118;color:#e9f0f8}
+    header{padding:28px 32px;background:linear-gradient(135deg,#151f2b 0%,#192536 100%);border-bottom:1px solid #314256}
+    h1{margin:0 0 8px 0;font-size:28px}
+    p{margin:0;color:#aab8c7;max-width:860px;line-height:1.55}
+    #map{height:78vh}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Conflict Risk Map, 2031</h1>
+    <p>Dashboard-style map export for the final analytical report. The color scale reflects the spillover-aware country risk score used in the current interface.</p>
+  </header>
+  <div id="map"></div>
+  <script>
+    const payload = {"locations": [], "z": [], "text": [], "year": 2031};
+    Plotly.newPlot("map", [{
+      type: "choropleth",
+      locations: payload.locations,
+      z: payload.z,
+      text: payload.text,
+      zmin: 0,
+      zmax: 100,
+      colorscale: [[0, "#d2b48c"], [0.35, "#d98b45"], [0.7, "#c84a2a"], [1, "#7f1d1d"]],
+      marker: {line: {color: "rgba(255,255,255,0.3)", width: 0.35}},
+      colorbar: {title: "Risk", tickfont: {color: "#aab8c7"}, titlefont: {color: "#e9f0f8"}},
+      hovertemplate: "<b>%{text}</b><br>Risk: %{z:.1f}<extra></extra>"
+    }], {
+      paper_bgcolor: "#0b1118",
+      plot_bgcolor: "#0b1118",
+      font: {color: "#e9f0f8"},
+      margin: {l:0,r:0,t:20,b:0},
+      geo: {
+        projection: {type: "natural earth"},
+        showframe: false,
+        showcoastlines: true,
+        coastlinecolor: "rgba(255,255,255,0.18)",
+        bgcolor: "#0b1118",
+        landcolor: "#151f2b",
+        oceancolor: "#0b1118",
+        showocean: true
+      }
+    }, {responsive: true});
+  </script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country Risk Rankings</title>
+    <link rel="stylesheet" href="./styles_enhanced.css?v=20260427-riskmap" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index_enhanced.html#intro">Conflict Forecast</a>
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a href="../index.html">Home</a>
+          <a href="./index_enhanced.html#dashboard">Dashboard</a>
+          <a href="./country.html">Country Insights</a>
+          <a href="./rankings.html" aria-current="page">Rankings</a>
+          <a href="./mdgs.html">MDGs</a>
+          <a href="../plots/final/index.html">Plots</a>
+          <a href="../FULL_PROJECT_DOCUMENTATION.md">Documentation</a>
+        </nav>
+      </header>
+      <header class="secondary-page-hero">
+        <p class="eyebrow">Annual Forecast Rankings</p>
+        <h1>Most Dangerous and Safest Countries</h1>
+        <p>
+          Rankings are generated from the dashboard risk score for each forecast year. The table uses the same
+          model outputs, fatality overlays, attacker predictions, and spillover adjustments used by the main dashboard.
+        </p>
+      </header>
+
+      <main class="secondary-page-main">
+        <section class="panel wide">
+          <div class="panel-head">
+            <h2>Forecast Year</h2>
+            <p>Select a year to compare the highest-risk and lowest-risk countries.</p>
+          </div>
+          <div class="rankings-controls" id="ranking-year-buttons"></div>
+        </section>
+
+        <section class="rankings-grid">
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Most Dangerous</h2>
+              <p>Highest forecast risk, with fatalities used in the dashboard and likely attacker context.</p>
+            </div>
+            <div class="ranking-table-wrap">
+              <table class="ranking-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Country</th>
+                    <th>Risk</th>
+                    <th>Fatalities</th>
+                    <th>Likely Attacker</th>
+                    <th>Spillover</th>
+                  </tr>
+                </thead>
+                <tbody id="dangerous-ranking-body"></tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Safest</h2>
+              <p>Lowest forecast risk. Low risk does not mean impossible risk; it means limited signal in the current model.</p>
+            </div>
+            <div class="ranking-table-wrap">
+              <table class="ranking-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Country</th>
+                    <th>Risk</th>
+                    <th>Fatalities</th>
+                    <th>Likely Attacker</th>
+                    <th>Spillover</th>
+                  </tr>
+                </thead>
+                <tbody id="safest-ranking-body"></tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./rankings.js?v=20260427-riskmap"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+.venv/
+data/.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*/.DS_Store
+.ipynb_checkpoints/
+*.log
+~$*
+.!*.csv
+data/autogluon_ts_model/
+.env
+.netlify/

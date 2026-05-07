@@ -1,0 +1,2284 @@
+{
+  "2025": {
+    "most_dangerous": [
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 7297.263,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 4.14
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 4165.623,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.03
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 3840.779,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.46
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 3685.963,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.44
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 3239.851,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.71
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 3100.149,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.02
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 2926.097,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 11.67
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 2724.021,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.49
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2561.633,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.64
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 2293.793,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.56
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 100.0,
+        "fatalities": 1835.785,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.57
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1716.025,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.28
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1674.865,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.23
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 1510.322,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 6.76
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1481.398,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.84
+      },
+      {
+        "country": "Niger",
+        "risk_score": 100.0,
+        "fatalities": 1005.558,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.49
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 100.0,
+        "fatalities": 925.26,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.555,
+        "spillover_risk_increase": 9.03
+      },
+      {
+        "country": "India",
+        "risk_score": 100.0,
+        "fatalities": 543.736,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 9.82
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 100.0,
+        "fatalities": 371.488,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.17
+      },
+      {
+        "country": "Haiti",
+        "risk_score": 99.85,
+        "fatalities": 904.649,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.92
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 1.15,
+        "fatalities": 0.13,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 6.38
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 5.31,
+        "fatalities": 0.005,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 5.35,
+        "fatalities": 0.006,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 5.48,
+        "fatalities": 0.006,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 5.48,
+        "fatalities": 0.025,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 5.48,
+        "fatalities": 0.025,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Vietnam (North Vietnam)",
+        "risk_score": 5.48,
+        "fatalities": 0.025,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Palau",
+        "risk_score": 5.49,
+        "fatalities": 0.01,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 5.55,
+        "fatalities": 0.019,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 5.61,
+        "fatalities": 0.015,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 5.62,
+        "fatalities": 0.009,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 5.65,
+        "fatalities": 0.013,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 5.86,
+        "fatalities": 0.059,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 5.89,
+        "fatalities": 0.029,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 5.93,
+        "fatalities": 0.128,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 5.94,
+        "fatalities": 0.075,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 6.25,
+        "fatalities": 0.194,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.405,
+        "spillover_risk_increase": 9.17
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 6.3,
+        "fatalities": 0.051,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 6.52,
+        "fatalities": 0.056,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Taiwan",
+        "risk_score": 6.64,
+        "fatalities": 0.025,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.92
+      }
+    ]
+  },
+  "2026": {
+    "most_dangerous": [
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 10380.0,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 11.65
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 4035.604,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 4.01
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 3495.944,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 10.82
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 3383.708,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.24
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 3065.848,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.23
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2651.763,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 9.88
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2436.432,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.42
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 2349.504,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.26
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 2102.932,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.35
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1653.144,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.07
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1535.26,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.01
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1507.77,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.49
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 100.0,
+        "fatalities": 1408.043,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.41
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 1261.551,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.07
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 1087.077,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 6.6
+      },
+      {
+        "country": "Niger",
+        "risk_score": 100.0,
+        "fatalities": 940.929,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.26
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 99.48,
+        "fatalities": 2170.921,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.45
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 99.13,
+        "fatalities": 711.924,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.555,
+        "spillover_risk_increase": 9.25
+      },
+      {
+        "country": "India",
+        "risk_score": 97.96,
+        "fatalities": 578.424,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 9.52
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 97.94,
+        "fatalities": 235.407,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.25
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 3.06,
+        "fatalities": 0.855,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 6.13
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 7.65,
+        "fatalities": 0.808,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.68,
+        "fatalities": 0.853,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 7.82,
+        "fatalities": 0.905,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 7.83,
+        "fatalities": 0.863,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 7.86,
+        "fatalities": 0.674,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.405,
+        "spillover_risk_increase": 9.25
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 7.98,
+        "fatalities": 0.929,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 8.05,
+        "fatalities": 1.028,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 8.34,
+        "fatalities": 1.091,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 8.39,
+        "fatalities": 1.072,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 8.42,
+        "fatalities": 1.117,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 8.47,
+        "fatalities": 0.862,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 8.47,
+        "fatalities": 0.862,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Vietnam (North Vietnam)",
+        "risk_score": 8.47,
+        "fatalities": 0.862,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 8.54,
+        "fatalities": 0.887,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 8.59,
+        "fatalities": 1.231,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 8.71,
+        "fatalities": 0.985,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 8.99,
+        "fatalities": 1.124,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 9.1,
+        "fatalities": 0.653,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.72
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 9.19,
+        "fatalities": 0.979,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.72
+      }
+    ]
+  },
+  "2027": {
+    "most_dangerous": [
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 3301.169,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.4
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 3104.68,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.83
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 2854.578,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.71
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 2772.628,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 5.23
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2504.874,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.13
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2278.59,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.94
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 2226.637,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.88
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 2201.491,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.75
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 2002.624,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.89
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1655.329,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.61
+      },
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 1648.798,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 12.05
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1546.17,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.95
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1413.329,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.43
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 100.0,
+        "fatalities": 1247.645,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.95
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 1018.232,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 7.83
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 1013.171,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.16
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 100.0,
+        "fatalities": 252.909,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.41
+      },
+      {
+        "country": "Niger",
+        "risk_score": 98.32,
+        "fatalities": 718.886,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.75
+      },
+      {
+        "country": "India",
+        "risk_score": 97.79,
+        "fatalities": 601.52,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 10.01
+      },
+      {
+        "country": "Cameroon",
+        "risk_score": 95.05,
+        "fatalities": 656.512,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.65,
+        "spillover_risk_increase": 10.74
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 5.51,
+        "fatalities": 1.331,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 7.39
+      },
+      {
+        "country": "Palau",
+        "risk_score": 9.11,
+        "fatalities": 1.223,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 9.15,
+        "fatalities": 1.209,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 9.37,
+        "fatalities": 1.218,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 9.44,
+        "fatalities": 1.318,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 9.53,
+        "fatalities": 1.342,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 9.6,
+        "fatalities": 1.43,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 9.67,
+        "fatalities": 1.54,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 9.99,
+        "fatalities": 1.561,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 10.07,
+        "fatalities": 1.628,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 10.22,
+        "fatalities": 1.338,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 10.24,
+        "fatalities": 0.99,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.405,
+        "spillover_risk_increase": 9.41
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 10.31,
+        "fatalities": 1.737,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 10.48,
+        "fatalities": 1.134,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.23
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 10.61,
+        "fatalities": 1.378,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "risk_score": 10.66,
+        "fatalities": 1.339,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.23
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 10.82,
+        "fatalities": 1.349,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 10.82,
+        "fatalities": 1.766,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 10.85,
+        "fatalities": 1.289,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 10.85,
+        "fatalities": 1.289,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.16
+      }
+    ]
+  },
+  "2028": {
+    "most_dangerous": [
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 3025.575,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.48
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 2956.523,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.85
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 2780.36,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.73
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2468.588,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.14
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 2217.407,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 5.24
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2197.621,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.89
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 2105.257,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.93
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 2074.35,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.77
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 1921.885,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.92
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1674.903,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.65
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1555.138,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.98
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1403.335,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.37
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 956.011,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 7.93
+      },
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 944.955,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 12.11
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 850.133,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.13
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 100.0,
+        "fatalities": 232.831,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.32
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 99.43,
+        "fatalities": 1212.37,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 10.01
+      },
+      {
+        "country": "India",
+        "risk_score": 97.97,
+        "fatalities": 610.484,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 10.04
+      },
+      {
+        "country": "Iraq",
+        "risk_score": 96.99,
+        "fatalities": 571.302,
+        "most_likely_attacker": "Turkey",
+        "attacker_confidence": 0.503,
+        "spillover_risk_increase": 11.34
+      },
+      {
+        "country": "Niger",
+        "risk_score": 95.89,
+        "fatalities": 643.891,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.77
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 6.54,
+        "fatalities": 1.686,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 7.37
+      },
+      {
+        "country": "Palau",
+        "risk_score": 10.37,
+        "fatalities": 1.527,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 10.38,
+        "fatalities": 1.565,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 10.39,
+        "fatalities": 1.525,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 10.51,
+        "fatalities": 1.696,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 10.57,
+        "fatalities": 1.629,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 10.63,
+        "fatalities": 1.787,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 11.0,
+        "fatalities": 2.137,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 11.05,
+        "fatalities": 2.046,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 11.11,
+        "fatalities": 2.038,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 11.2,
+        "fatalities": 1.706,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 11.27,
+        "fatalities": 2.204,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 11.48,
+        "fatalities": 1.64,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 11.59,
+        "fatalities": 1.296,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.405,
+        "spillover_risk_increase": 9.32
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 11.69,
+        "fatalities": 1.664,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 11.78,
+        "fatalities": 1.499,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.28
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "risk_score": 11.86,
+        "fatalities": 1.745,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.28
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 11.91,
+        "fatalities": 1.558,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 11.91,
+        "fatalities": 1.558,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      },
+      {
+        "country": "Vietnam (North Vietnam)",
+        "risk_score": 11.91,
+        "fatalities": 1.558,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.19
+      }
+    ]
+  },
+  "2029": {
+    "most_dangerous": [
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 2897.298,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.88
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 2886.342,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.54
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 2663.303,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.73
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2394.98,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.06
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2167.263,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.87
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 1957.76,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.77
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 1949.727,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.94
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 1876.484,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 6.17
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 1876.25,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.94
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1673.573,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.66
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1578.243,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.98
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1414.156,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.36
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 690.746,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 7.94
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 654.047,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.07
+      },
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 591.258,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 12.09
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 99.91,
+        "fatalities": 177.988,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.21
+      },
+      {
+        "country": "India",
+        "risk_score": 98.33,
+        "fatalities": 619.285,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 10.03
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 97.93,
+        "fatalities": 1149.747,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 10.08
+      },
+      {
+        "country": "Iraq",
+        "risk_score": 97.6,
+        "fatalities": 597.291,
+        "most_likely_attacker": "Turkey",
+        "attacker_confidence": 0.503,
+        "spillover_risk_increase": 11.22
+      },
+      {
+        "country": "Niger",
+        "risk_score": 95.05,
+        "fatalities": 638.213,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.77
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 7.49,
+        "fatalities": 2.172,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 7.31
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 10.83,
+        "fatalities": 1.951,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Palau",
+        "risk_score": 10.9,
+        "fatalities": 1.978,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 11.03,
+        "fatalities": 2.072,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 11.05,
+        "fatalities": 2.204,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 11.07,
+        "fatalities": 2.112,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 11.15,
+        "fatalities": 2.275,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 11.45,
+        "fatalities": 2.742,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 11.53,
+        "fatalities": 2.591,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 11.54,
+        "fatalities": 2.904,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 11.56,
+        "fatalities": 2.678,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 11.88,
+        "fatalities": 2.268,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 12.1,
+        "fatalities": 2.109,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 12.32,
+        "fatalities": 2.219,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 12.33,
+        "fatalities": 1.863,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.29
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 12.36,
+        "fatalities": 2.84,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "risk_score": 12.51,
+        "fatalities": 2.172,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.29
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 12.66,
+        "fatalities": 2.294,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 12.71,
+        "fatalities": 4.086,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      },
+      {
+        "country": "South Korea",
+        "risk_score": 12.78,
+        "fatalities": 2.409,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.18
+      }
+    ]
+  },
+  "2030": {
+    "most_dangerous": [
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 2881.723,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.86
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 2705.368,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.55
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 2577.588,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.72
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2327.656,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.05
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2149.991,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.85
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 1898.824,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.93
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 1871.87,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.76
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 1818.397,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.94
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1656.3,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.64
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 1591.584,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 6.18
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1575.513,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.97
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1430.37,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.34
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 597.926,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 7.94
+      },
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 562.283,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 12.05
+      },
+      {
+        "country": "Israel",
+        "risk_score": 100.0,
+        "fatalities": 522.496,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.07
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 99.57,
+        "fatalities": 171.703,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Iraq",
+        "risk_score": 98.2,
+        "fatalities": 602.023,
+        "most_likely_attacker": "Turkey",
+        "attacker_confidence": 0.503,
+        "spillover_risk_increase": 11.22
+      },
+      {
+        "country": "India",
+        "risk_score": 98.13,
+        "fatalities": 625.93,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 10.01
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 96.96,
+        "fatalities": 1040.06,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 10.15
+      },
+      {
+        "country": "Mozambique",
+        "risk_score": 94.73,
+        "fatalities": 592.436,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.76
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 7.84,
+        "fatalities": 2.57,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 7.27
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 10.89,
+        "fatalities": 2.365,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Palau",
+        "risk_score": 10.92,
+        "fatalities": 2.406,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 11.07,
+        "fatalities": 2.454,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 11.07,
+        "fatalities": 2.584,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 11.14,
+        "fatalities": 2.509,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 11.19,
+        "fatalities": 2.742,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 11.53,
+        "fatalities": 3.139,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 11.55,
+        "fatalities": 3.039,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 11.62,
+        "fatalities": 3.106,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 11.63,
+        "fatalities": 3.303,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 11.94,
+        "fatalities": 2.611,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 12.09,
+        "fatalities": 2.554,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 12.4,
+        "fatalities": 2.581,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 12.41,
+        "fatalities": 2.076,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.28
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 12.41,
+        "fatalities": 3.162,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "risk_score": 12.61,
+        "fatalities": 2.431,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.28
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 12.65,
+        "fatalities": 2.729,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "South Korea",
+        "risk_score": 12.75,
+        "fatalities": 2.651,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.15
+      },
+      {
+        "country": "Kyrgyzstan",
+        "risk_score": 12.75,
+        "fatalities": 4.207,
+        "most_likely_attacker": "Tajikistan",
+        "attacker_confidence": 0.65,
+        "spillover_risk_increase": 9.15
+      }
+    ]
+  },
+  "2031": {
+    "most_dangerous": [
+      {
+        "country": "Ethiopia",
+        "risk_score": 100.0,
+        "fatalities": 2851.003,
+        "most_likely_attacker": "Somalia",
+        "attacker_confidence": 0.696,
+        "spillover_risk_increase": 11.86
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 100.0,
+        "fatalities": 2627.28,
+        "most_likely_attacker": "Uganda",
+        "attacker_confidence": 0.526,
+        "spillover_risk_increase": 11.56
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 100.0,
+        "fatalities": 2453.345,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.352,
+        "spillover_risk_increase": 9.72
+      },
+      {
+        "country": "Syria",
+        "risk_score": 100.0,
+        "fatalities": 2302.551,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.359,
+        "spillover_risk_increase": 10.08
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 100.0,
+        "fatalities": 2163.352,
+        "most_likely_attacker": "Cameroon",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 11.85
+      },
+      {
+        "country": "Mexico",
+        "risk_score": 100.0,
+        "fatalities": 1943.022,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.92
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 100.0,
+        "fatalities": 1810.618,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.704,
+        "spillover_risk_increase": 9.75
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 100.0,
+        "fatalities": 1766.798,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.523,
+        "spillover_risk_increase": 10.94
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 100.0,
+        "fatalities": 1651.202,
+        "most_likely_attacker": "Afghanistan",
+        "attacker_confidence": 0.279,
+        "spillover_risk_increase": 11.64
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 100.0,
+        "fatalities": 1551.603,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 8.96
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 100.0,
+        "fatalities": 1442.202,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 6.19
+      },
+      {
+        "country": "Mali",
+        "risk_score": 100.0,
+        "fatalities": 1426.758,
+        "most_likely_attacker": "Mauritania",
+        "attacker_confidence": 0.544,
+        "spillover_risk_increase": 10.34
+      },
+      {
+        "country": "Russia",
+        "risk_score": 100.0,
+        "fatalities": 615.822,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.949,
+        "spillover_risk_increase": 7.95
+      },
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 455.097,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.714,
+        "spillover_risk_increase": 12.03
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 99.23,
+        "fatalities": 162.392,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.936,
+        "spillover_risk_increase": 9.12
+      },
+      {
+        "country": "Israel",
+        "risk_score": 98.89,
+        "fatalities": 517.244,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 1.0,
+        "spillover_risk_increase": 12.03
+      },
+      {
+        "country": "Iraq",
+        "risk_score": 98.31,
+        "fatalities": 603.45,
+        "most_likely_attacker": "Turkey",
+        "attacker_confidence": 0.503,
+        "spillover_risk_increase": 11.2
+      },
+      {
+        "country": "India",
+        "risk_score": 97.97,
+        "fatalities": 624.883,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.8,
+        "spillover_risk_increase": 10.0
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 96.12,
+        "fatalities": 980.443,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 10.3
+      },
+      {
+        "country": "Niger",
+        "risk_score": 94.64,
+        "fatalities": 635.462,
+        "most_likely_attacker": "Nigeria",
+        "attacker_confidence": 0.836,
+        "spillover_risk_increase": 9.75
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 8.05,
+        "fatalities": 2.911,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.49,
+        "spillover_risk_increase": 7.25
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 11.05,
+        "fatalities": 2.451,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Palau",
+        "risk_score": 11.05,
+        "fatalities": 2.509,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 11.13,
+        "fatalities": 2.551,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 11.21,
+        "fatalities": 2.819,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 11.28,
+        "fatalities": 2.73,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 11.38,
+        "fatalities": 2.975,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 11.78,
+        "fatalities": 3.233,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 11.86,
+        "fatalities": 3.042,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 11.88,
+        "fatalities": 3.188,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Solomon Islands",
+        "risk_score": 11.93,
+        "fatalities": 3.44,
+        "most_likely_attacker": "Papua New Guinea",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 12.01,
+        "fatalities": 2.835,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 12.3,
+        "fatalities": 2.818,
+        "most_likely_attacker": "Thailand",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 12.52,
+        "fatalities": 2.286,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.29
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 12.59,
+        "fatalities": 2.966,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Saint Vincent and the Grenadines",
+        "risk_score": 12.68,
+        "fatalities": 2.571,
+        "most_likely_attacker": "United States of America",
+        "attacker_confidence": 0.45,
+        "spillover_risk_increase": 9.29
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 12.82,
+        "fatalities": 2.966,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "Kyrgyzstan",
+        "risk_score": 12.86,
+        "fatalities": 4.469,
+        "most_likely_attacker": "Tajikistan",
+        "attacker_confidence": 0.65,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "East Timor",
+        "risk_score": 12.96,
+        "fatalities": 3.218,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      },
+      {
+        "country": "South Korea",
+        "risk_score": 13.0,
+        "fatalities": 2.989,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.372,
+        "spillover_risk_increase": 9.13
+      }
+    ]
+  }
+}

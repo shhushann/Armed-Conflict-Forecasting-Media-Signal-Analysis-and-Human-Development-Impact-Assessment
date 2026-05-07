@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country Conflict Insight</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles_enhanced.css?v=20260427-riskmap" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index_enhanced.html#intro">Conflict Forecast</a>
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a href="../index.html">Home</a>
+          <a href="./index_enhanced.html#dashboard">Dashboard</a>
+          <a href="./country.html" aria-current="page">Country Insights</a>
+          <a href="./rankings.html">Rankings</a>
+          <a href="./mdgs.html">MDGs</a>
+          <a href="../plots/final/index.html">Plots</a>
+          <a href="../FULL_PROJECT_DOCUMENTATION.md">Documentation</a>
+        </nav>
+      </header>
+
+      <main class="country-page">
+        <section class="country-hero">
+          <div>
+            <p class="eyebrow">Country Insight</p>
+            <h1 id="country-heading">Loading country forecast</h1>
+            <p id="country-hero-copy">
+              Detailed country analysis of risk trajectory, attacker logic, regional spillovers, MDG impact,
+              recent conflict signals, and data quality.
+            </p>
+          </div>
+          <aside class="insight-filter" aria-label="Country insight controls">
+            <label>
+              Country
+              <select id="country-select" class="country-select"></select>
+            </label>
+            <label>
+              Forecast year
+              <select id="year-select" class="year-select"></select>
+            </label>
+            <a id="dashboard-return-link" class="inline-action" href="./index_enhanced.html#dashboard">Back to dashboard</a>
+          </aside>
+        </section>
+
+        <section class="country-main">
+          <section class="insight-kpis" aria-label="Country forecast summary">
+            <article class="insight-kpi">
+              <span>Overall Risk</span>
+              <strong id="kpi-risk">-</strong>
+              <small id="kpi-risk-note">-</small>
+            </article>
+            <article class="insight-kpi">
+              <span>Predicted Fatalities</span>
+              <strong id="kpi-fatalities">-</strong>
+              <small id="kpi-fatality-note">-</small>
+            </article>
+            <article class="insight-kpi">
+              <span>Likely Attacker</span>
+              <strong id="kpi-attacker">-</strong>
+              <small id="kpi-attacker-note">-</small>
+            </article>
+            <article class="insight-kpi">
+              <span>Confidence</span>
+              <strong id="kpi-confidence">-</strong>
+              <small id="kpi-confidence-note">-</small>
+            </article>
+          </section>
+
+          <nav class="tab-bar" aria-label="Country insight sections">
+            <button class="tab-button active" type="button" data-tab="overview">Overview</button>
+            <button class="tab-button" type="button" data-tab="attacker">Attacker Logic</button>
+            <button class="tab-button" type="button" data-tab="spillovers">Spillovers</button>
+            <button class="tab-button" type="button" data-tab="mdg">MDG Impact</button>
+            <button class="tab-button" type="button" data-tab="news">News</button>
+            <button class="tab-button" type="button" data-tab="methodology">Methodology Notes</button>
+          </nav>
+
+          <section id="tab-overview" class="tab-panel active">
+            <div class="insight-grid">
+              <article class="insight-card wide">
+                <h2>Overall Risk Summary</h2>
+                <p id="overview-summary">No summary available.</p>
+              </article>
+              <article class="insight-card half">
+                <h2>Risk Trajectory</h2>
+                <div id="risk-trajectory-chart" class="chart-frame"></div>
+              </article>
+              <article class="insight-card half">
+                <h2>Main Risk Drivers</h2>
+                <div id="risk-driver-list" class="insight-list"></div>
+              </article>
+              <article class="insight-card half">
+                <h2>Predicted Fatalities</h2>
+                <p id="fatality-summary">No fatality summary available.</p>
+              </article>
+              <article class="insight-card half">
+                <h2>Country Context</h2>
+                <p id="context-summary">No country context available.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="tab-attacker" class="tab-panel">
+            <div class="insight-grid">
+              <article class="insight-card wide">
+                <h2>Attacker Likelihood</h2>
+                <p id="attacker-summary">No attacker summary available.</p>
+              </article>
+              <div id="attacker-cards" class="insight-card wide"></div>
+              <article class="insight-card wide">
+                <h2>Excluded or Lower-Ranked Attackers</h2>
+                <div id="excluded-attacker-list" class="insight-list"></div>
+              </article>
+            </div>
+          </section>
+
+          <section id="tab-spillovers" class="tab-panel">
+            <div class="insight-grid">
+              <article class="insight-card wide">
+                <h2>Regional Spillover Summary</h2>
+                <p id="spillover-summary">No spillover summary available.</p>
+              </article>
+              <div id="spillover-cards" class="insight-card wide"></div>
+            </div>
+          </section>
+
+          <section id="tab-mdg" class="tab-panel">
+            <div class="insight-grid">
+              <article class="insight-card wide">
+                <h2>MDG War vs No-War Scenario Comparison</h2>
+                <p id="mdg-summary">No MDG summary available.</p>
+              </article>
+              <article class="insight-card wide">
+                <div id="mdg-impact-chart" class="chart-frame"></div>
+              </article>
+              <div id="mdg-scenario-list" class="insight-card wide"></div>
+            </div>
+          </section>
+
+          <section id="tab-news" class="tab-panel">
+            <div class="insight-grid">
+              <article class="insight-card wide">
+                <h2>Recent Conflict-Related News</h2>
+                <p id="news-summary">No recent news summary available.</p>
+              </article>
+              <div id="news-list" class="insight-card wide"></div>
+            </div>
+          </section>
+
+          <section id="tab-methodology" class="tab-panel">
+            <div class="insight-grid">
+              <article class="insight-card half">
+                <h2>Data Quality and Confidence</h2>
+                <div id="quality-notes" class="insight-list"></div>
+              </article>
+              <article class="insight-card half">
+                <h2>Methodology Notes</h2>
+                <div id="methodology-notes" class="insight-list"></div>
+              </article>
+              <article class="insight-card wide">
+                <h2>MDG Source-Year Coverage</h2>
+                <div id="mdg-source-notes" class="insight-list"></div>
+              </article>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="./country.js?v=20260427-riskmap"></script>
+  </body>
+</html>

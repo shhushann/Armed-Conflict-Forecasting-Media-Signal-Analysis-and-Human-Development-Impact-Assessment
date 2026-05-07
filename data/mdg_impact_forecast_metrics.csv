@@ -1,0 +1,25 @@
+indicator,indicator_label,goal_id,goal_short_name,MAE,RMSE,observations
+poverty_headcount_ratio,Poverty headcount ratio,1,Poverty and Hunger,1.7786260194166765,2.7099505288748498,175
+undernourishment_rate,Undernourishment rate,1,Poverty and Hunger,0.6335322407812367,1.2126856152339531,608
+youth_unemployment_rate,Youth unemployment rate,1,Poverty and Hunger,1.7131901933292628,2.573303447859633,823
+adult_literacy_rate,Adult literacy rate,2,Education,1.876567921723318,3.26492596123128,81
+primary_completion_rate,Primary completion rate,2,Education,3.4378458933240577,5.0211989351257085,490
+primary_school_enrollment_rate,Primary school enrollment rate,2,Education,2.4494041539184166,4.121193840774426,611
+female_labor_force_participation,Female labor force participation,3,Gender Equality,1.131860800096584,1.8586817567905818,823
+gender_parity_gap_primary,Primary gender parity gap,3,Gender Equality,0.008943608333678665,0.013910156068429384,181
+women_in_parliament_pct,Women in parliament,3,Gender Equality,2.1131124932546865,3.435683024654179,867
+infant_mortality_rate,Infant mortality rate,4,Child Survival,0.7411148249310144,5.080950279881421,716
+measles_immunization_rate,Measles immunization rate,4,Child Survival,3.705892347412446,5.963164551473331,889
+under_5_mortality_rate,Under-5 mortality rate,4,Child Survival,1.610208321943102,10.175592525208318,716
+adolescent_birth_rate,Adolescent birth rate,5,Maternal Health,0.9539048703569109,1.3927736116235176,720
+maternal_mortality_ratio,Maternal mortality ratio,5,Maternal Health,22.691192625821916,67.74894506548338,712
+skilled_birth_attendance_rate,Skilled birth attendance rate,5,Maternal Health,1.3104998072769345,3.028319661605098,62
+hiv_prevalence_rate,HIV prevalence rate,6,Disease Burden,0.08861013342996663,0.2436846740854713,688
+malaria_incidence_rate,Malaria incidence rate,6,Disease Burden,7.932233524070378,16.55029877505398,466
+tb_incidence_rate,Tuberculosis incidence rate,6,Disease Burden,14.005104467704008,39.88987111223285,885
+access_to_basic_drinking_water_rate,Access to basic drinking water,7,Environment,0.20853073493976043,0.3772987433282743,857
+access_to_basic_sanitation_rate,Access to basic sanitation,7,Environment,0.3334700783929279,0.5029249257687263,845
+forest_area_pct,Forest area percentage,7,Environment,0.1476974809697099,0.3237038581011292,716
+internet_users_pct,Internet users (%),8,Global Partnership,2.449089270307831,3.6096725451328995,704
+net_oda_received_pct_gni,Net ODA received (% of GNI),8,Global Partnership,2.536291798492866,5.82147848336998,475
+trade_openness_pct_gdp,Trade openness (% of GDP),8,Global Partnership,9.593134677862357,14.40325978419627,774

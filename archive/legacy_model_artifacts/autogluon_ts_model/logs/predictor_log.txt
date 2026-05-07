@@ -1,0 +1,1414 @@
+Beginning AutoGluon training... Time limit = 1800s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       4.20 GB / 16.00 GB (26.3%)
+Disk Space Avail:   20.81 GB / 228.27 GB (9.1%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 1800,
+ 'verbosity': 2}
+
+Inferred time series frequency: 'YE-DEC'
+Provided train_data has 5948 rows, 196 time series. Median time series length is 31 (min=9, max=31). 
+	Removing 1 short time series from train_data. Only series with length >= 11 will be used for training.
+	After filtering, train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-03-29 20:22:59
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 162.8s of the 1791.3s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	1.96    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 178.9s of the 1789.3s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.11    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 198.7s of the 1788.2s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.42    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 223.3s of the 1786.7s of remaining time.
+	-2.2554       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	7.73    s     = Validation (prediction) runtime
+Training timeseries model Chronos2. Training for up to 254.1s of the 1779.0s of remaining time.
+	-2.1007       = Validation score (-MASE)
+	104.90  s     = Training runtime
+	44.72   s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 271.6s of the 1629.3s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Training timeseries model AutoETS. Training for up to 269.7s of the 1348.7s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	2.97    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 336.4s of the 1345.7s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.03    s     = Training runtime
+	51.64   s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 431.4s of the 1294.1s of remaining time.
+	Warning: Exception caused TemporalFusionTransformer to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Training timeseries model DeepAR. Training for up to 693.8s of the 1293.8s of remaining time.
+	Warning: Exception caused DeepAR to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 1293.8s.
+	Ensemble weights: {'ChronosWithRegressor[bolt_small]': 0.66, 'DirectTabular': 0.05, 'RecursiveTabular': 0.03, 'SeasonalNaive': 0.26}
+	-1.9091       = Validation score (-MASE)
+	0.12    s     = Training runtime
+	53.64   s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'WeightedEnsemble']
+Total runtime: 501.59 s
+Best model: WeightedEnsemble
+Best model score: -1.9091
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+data with frequency 'IRREG' has been resampled to frequency 'YE-DEC'.
+Beginning AutoGluon training... Time limit = 10s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       4.77 GB / 16.00 GB (29.8%)
+Disk Space Avail:   20.07 GB / 228.27 GB (8.8%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 10,
+ 'verbosity': 2}
+
+Provided train_data has 5948 rows, 196 time series. Median time series length is 31 (min=9, max=31). 
+	Removing 1 short time series from train_data. Only series with length >= 11 will be used for training.
+	After filtering, train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-03-29 20:33:41
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 0.8s of the 8.7s of remaining time.
+	Time limit exceeded... Skipping SeasonalNaive.
+Training timeseries model RecursiveTabular. Training for up to 0.8s of the 7.8s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	0.72    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 0.8s of the 7.0s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	0.72    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 0.8s of the 6.3s of remaining time.
+	Time limit exceeded... Skipping DynamicOptimizedTheta.
+Training timeseries model Chronos2. Training for up to 0.9s of the 6.3s of remaining time.
+	Time limit exceeded... Skipping Chronos2.
+Training timeseries model Chronos2SmallFineTuned. Training for up to 0.3s of the 2.1s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Stopping training due to lack of time remaining. Time left: -1.7 seconds
+Not fitting ensemble due to lack of time remaining. Time left: -1.7 seconds
+Training complete. Models trained: ['RecursiveTabular', 'DirectTabular']
+Total runtime: 10.96 s
+Best model: DirectTabular
+Best model score: -2.3199
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Beginning AutoGluon training... Time limit = 10s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       4.45 GB / 16.00 GB (27.8%)
+Disk Space Avail:   20.07 GB / 228.27 GB (8.8%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 10,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-03-29 20:34:26
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 0.8s of the 9.0s of remaining time.
+	Time limit exceeded... Skipping SeasonalNaive.
+Training timeseries model RecursiveTabular. Training for up to 0.8s of the 8.0s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	0.74    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 0.8s of the 7.3s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	0.75    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 0.8s of the 6.5s of remaining time.
+	Time limit exceeded... Skipping DynamicOptimizedTheta.
+Training timeseries model Chronos2. Training for up to 0.9s of the 6.5s of remaining time.
+	Time limit exceeded... Skipping Chronos2.
+Training timeseries model Chronos2SmallFineTuned. Training for up to 0.4s of the 2.5s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Stopping training due to lack of time remaining. Time left: -1.3 seconds
+Not fitting ensemble due to lack of time remaining. Time left: -1.3 seconds
+Training complete. Models trained: ['RecursiveTabular', 'DirectTabular']
+Total runtime: 10.71 s
+Best model: DirectTabular
+Best model score: -2.3199
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Beginning AutoGluon training... Time limit = 1800s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       4.31 GB / 16.00 GB (27.0%)
+Disk Space Avail:   20.05 GB / 228.27 GB (8.8%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 1800,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-03-29 20:35:10
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 163.5s of the 1798.6s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	1.62    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 179.7s of the 1797.0s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.18    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 199.5s of the 1795.8s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.71    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 224.3s of the 1794.1s of remaining time.
+	-2.2554       = Validation score (-MASE)
+	0.03    s     = Training runtime
+	0.91    s     = Validation (prediction) runtime
+Training timeseries model Chronos2. Training for up to 256.2s of the 1793.1s of remaining time.
+	-2.1007       = Validation score (-MASE)
+	3.03    s     = Training runtime
+	34.98   s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 292.5s of the 1755.1s of remaining time.
+	-2.0123       = Validation score (-MASE)
+	267.05  s     = Training runtime
+	20.11   s     = Validation (prediction) runtime
+Training timeseries model AutoETS. Training for up to 293.6s of the 1467.9s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	2.97    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 366.2s of the 1464.9s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	1.93    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 487.7s of the 1463.0s of remaining time.
+	Warning: Exception caused TemporalFusionTransformer to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Training timeseries model DeepAR. Training for up to 862.7s of the 1462.7s of remaining time.
+	Warning: Exception caused DeepAR to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 1462.7s.
+	Ensemble weights: {'Chronos2SmallFineTuned': 0.02, 'ChronosWithRegressor[bolt_small]': 0.66, 'DirectTabular': 0.05, 'RecursiveTabular': 0.03, 'SeasonalNaive': 0.25}
+	-1.9094       = Validation score (-MASE)
+	0.13    s     = Training runtime
+	23.70   s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'WeightedEnsemble']
+Total runtime: 336.68 s
+Best model: WeightedEnsemble
+Best model score: -1.9094
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Beginning AutoGluon training... Time limit = 1800s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       5.95 GB / 16.00 GB (37.2%)
+Disk Space Avail:   13.92 GB / 228.27 GB (6.1%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 1800,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-14 15:19:36
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 163.3s of the 1795.8s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	1.34    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 179.4s of the 1794.5s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.05    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 199.3s of the 1793.4s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.33    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 224.0s of the 1792.1s of remaining time.
+	-2.2554       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	1.14    s     = Validation (prediction) runtime
+Training timeseries model Chronos2. Training for up to 255.8s of the 1790.9s of remaining time.
+	-2.1007       = Validation score (-MASE)
+	3.08    s     = Training runtime
+	33.23   s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 292.4s of the 1754.6s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Training timeseries model AutoETS. Training for up to 292.4s of the 1462.1s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.03    s     = Training runtime
+	2.51    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 364.9s of the 1459.5s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	2.06    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 485.8s of the 1457.4s of remaining time.
+	Warning: Exception caused TemporalFusionTransformer to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Training timeseries model DeepAR. Training for up to 857.2s of the 1457.2s of remaining time.
+	Warning: Exception caused DeepAR to fail during training... Skipping this model.
+Traceback (most recent call last):
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/trainer/trainer.py", line 353, in _train_and_save
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        refit_every_n_windows=self.refit_every_n_windows,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/multi_window/multi_window_model.py", line 141, in _fit
+    model.fit(
+    ~~~~~~~~~^
+        train_data=train_fold,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py", line 529, in fit
+    self._fit(
+    ~~~~~~~~~^
+        train_data=train_data,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        **(self._get_system_resources() | kwargs),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/autogluon/timeseries/models/gluonts/abstract.py", line 400, in _fit
+    import lightning.pytorch  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/__init__.py", line 20, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/__init__.py", line 27, in <module>
+    from lightning.pytorch.callbacks import Callback  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/__init__.py", line 14, in <module>
+    from lightning.pytorch.callbacks.batch_size_finder import BatchSizeFinder
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/batch_size_finder.py", line 26, in <module>
+    from lightning.pytorch.callbacks.callback import Callback
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/callbacks/callback.py", line 22, in <module>
+    from lightning.pytorch.utilities.types import STEP_OUTPUT
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/lightning/pytorch/utilities/types.py", line 36, in <module>
+    from torchmetrics import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/__init__.py", line 37, in <module>
+    from torchmetrics import functional  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio._deprecated import _permutation_invariant_training as permutation_invariant_training
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/__init__.py", line 14, in <module>
+    from torchmetrics.functional.audio.pit import permutation_invariant_training, pit_permutate
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/functional/audio/pit.py", line 22, in <module>
+    from torchmetrics.utilities import rank_zero_warn
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/__init__.py", line 14, in <module>
+    from torchmetrics.utilities.checks import check_forward_full_state_property
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/checks.py", line 26, in <module>
+    from torchmetrics.metric import Metric
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/metric.py", line 43, in <module>
+    from torchmetrics.utilities.plot import _AX_TYPE, _PLOT_OUT_TYPE, plot_single_or_multi_val
+  File "/Users/user/Library/Python/3.13/lib/python/site-packages/torchmetrics/utilities/plot.py", line 26, in <module>
+    import matplotlib
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/__init__.py", line 161, in <module>
+    from . import _api, _version, cbook, _docstring, rcsetup
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/cbook.py", line 32, in <module>
+    from matplotlib import _api, _c_internal_utils
+ImportError: dlopen(/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so, 0x0002): tried: '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64')), '/System/Volumes/Preboot/Cryptexes/OS/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (no such file), '/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/matplotlib/_c_internal_utils.cpython-313-darwin.so' (mach-o file, but is an incompatible architecture (have 'x86_64', need 'arm64e' or 'arm64'))
+
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 1457.2s.
+	Ensemble weights: {'ChronosWithRegressor[bolt_small]': 0.66, 'DirectTabular': 0.05, 'RecursiveTabular': 0.03, 'SeasonalNaive': 0.26}
+	-1.9091       = Validation score (-MASE)
+	0.11    s     = Training runtime
+	3.43    s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'WeightedEnsemble']
+Total runtime: 340.73 s
+Best model: WeightedEnsemble
+Best model score: -1.9091
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Beginning AutoGluon training... Time limit = 1800s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       6.18 GB / 16.00 GB (38.6%)
+Disk Space Avail:   12.75 GB / 228.27 GB (5.6%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 1800,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['mdg_5_issue_mentions', 'mdg_5_issue_mentions_10y_sum', 'mdg_5_issue_mentions_3y_sum', 'mdg_5_issue_mentions_5y_sum', 'mdg_5_issue_mentions_lag_1', 'mdg_5_issue_mentions_lag_2', 'mdg_5_issue_mentions_lag_3', 'mdg_6_issue_mentions', 'mdg_6_issue_mentions_10y_sum', 'mdg_6_issue_mentions_3y_sum', 'mdg_6_issue_mentions_5y_sum', 'mdg_6_issue_mentions_lag_1', 'mdg_6_issue_mentions_lag_2', 'mdg_6_issue_mentions_lag_3', 'record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-14 15:57:27
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 163.0s of the 1793.1s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	1.36    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 179.2s of the 1791.7s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.08    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 199.0s of the 1790.6s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.43    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 223.6s of the 1789.2s of remaining time.
+	-2.2554       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	2.53    s     = Validation (prediction) runtime
+Training timeseries model Chronos2. Training for up to 255.2s of the 1786.6s of remaining time.
+	-2.1007       = Validation score (-MASE)
+	3.46    s     = Training runtime
+	32.10   s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 291.8s of the 1751.0s of remaining time.
+	-2.0123       = Validation score (-MASE)
+	265.60  s     = Training runtime
+	16.99   s     = Validation (prediction) runtime
+Training timeseries model AutoETS. Training for up to 293.7s of the 1468.4s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	0.22    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 367.1s of the 1468.2s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	1.48    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 488.9s of the 1466.7s of remaining time.
+	-2.0440       = Validation score (-MASE)
+	72.81   s     = Training runtime
+	0.08    s     = Validation (prediction) runtime
+Training timeseries model DeepAR. Training for up to 793.8s of the 1393.8s of remaining time.
+	-2.1220       = Validation score (-MASE)
+	31.78   s     = Training runtime
+	0.18    s     = Validation (prediction) runtime
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 1361.8s.
+	Ensemble weights: {'Chronos2SmallFineTuned': 0.08, 'ChronosWithRegressor[bolt_small]': 0.19, 'DeepAR': 0.19, 'SeasonalNaive': 0.3, 'TemporalFusionTransformer': 0.24}
+	-1.8806       = Validation score (-MASE)
+	0.12    s     = Training runtime
+	20.10   s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR', 'WeightedEnsemble']
+Total runtime: 435.15 s
+Best model: WeightedEnsemble
+Best model score: -1.8806
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Beginning AutoGluon training... Time limit = 30s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       6.45 GB / 16.00 GB (40.3%)
+Disk Space Avail:   13.95 GB / 228.27 GB (6.1%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 30,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-15 11:35:19
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 2.1s of the 23.3s of remaining time.
+	Time limit exceeded... Skipping SeasonalNaive.
+Training timeseries model RecursiveTabular. Training for up to 2.1s of the 21.0s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.93    s     = Training runtime
+	0.04    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 2.1s of the 19.0s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.93    s     = Training runtime
+	0.05    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 2.1s of the 17.0s of remaining time.
+	Time limit exceeded... Skipping DynamicOptimizedTheta.
+Training timeseries model Chronos2. Training for up to 2.4s of the 17.0s of remaining time.
+	Time limit exceeded... Skipping Chronos2.
+Training timeseries model Chronos2SmallFineTuned. Training for up to 1.7s of the 10.0s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Training timeseries model AutoETS. Training for up to 0.6s of the 3.0s of remaining time.
+	Time limit exceeded... Skipping AutoETS.
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 0.5s of the 2.0s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	Time limit exceeded... Skipping ChronosWithRegressor[bolt_small].
+Stopping training due to lack of time remaining. Time left: -0.5 seconds
+Not fitting ensemble due to lack of time remaining. Time left: -0.5 seconds
+Training complete. Models trained: ['RecursiveTabular', 'DirectTabular']
+Total runtime: 27.00 s
+Best model: DirectTabular
+Best model score: -2.3199
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Model not specified in predict, will default to the model with the best validation score: DirectTabular
+Beginning AutoGluon training... Time limit = 30s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       6.59 GB / 16.00 GB (41.2%)
+Disk Space Avail:   13.95 GB / 228.27 GB (6.1%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 30,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+	past_covariates:
+		categorical:        []
+		continuous (float): ['state_based_deaths', 'non_state_deaths', 'onesided_deaths', 'conflict_count', 'max_conflict_intensity', 'avg_conflict_intensity', ...]
+
+AutoGluon will ignore following non-numeric/non-informative columns:
+	ignored covariates:      ['record_count', 'record_count_lag_1', 'record_count_lag_2', 'record_count_lag_3']
+
+To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-15 11:36:11
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 2.6s of the 28.3s of remaining time.
+	Time limit exceeded... Skipping SeasonalNaive.
+Training timeseries model RecursiveTabular. Training for up to 2.6s of the 25.6s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	2.02    s     = Training runtime
+	0.03    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 2.6s of the 23.5s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	2.39    s     = Training runtime
+	0.04    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 2.6s of the 21.1s of remaining time.
+	Time limit exceeded... Skipping DynamicOptimizedTheta.
+Training timeseries model Chronos2. Training for up to 3.0s of the 21.1s of remaining time.
+	Time limit exceeded... Skipping Chronos2.
+Training timeseries model Chronos2SmallFineTuned. Training for up to 2.6s of the 15.9s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Training timeseries model AutoETS. Training for up to 1.8s of the 8.9s of remaining time.
+	Time limit exceeded... Skipping AutoETS.
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 1.7s of the 6.6s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.03    s     = Training runtime
+	2.25    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 1.4s of the 4.3s of remaining time.
+	-2.3853       = Validation score (-MASE)
+	2.50    s     = Training runtime
+	0.18    s     = Validation (prediction) runtime
+Training timeseries model DeepAR. Training for up to 0.8s of the 1.6s of remaining time.
+	-2.1466       = Validation score (-MASE)
+	0.85    s     = Training runtime
+	0.38    s     = Validation (prediction) runtime
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 0.4s.
+	Ensemble weights: {'ChronosWithRegressor[bolt_small]': 0.85, 'DeepAR': 0.03, 'RecursiveTabular': 0.09, 'TemporalFusionTransformer': 0.03}
+	-1.9249       = Validation score (-MASE)
+	0.18    s     = Training runtime
+	2.84    s     = Validation (prediction) runtime
+Training complete. Models trained: ['RecursiveTabular', 'DirectTabular', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR', 'WeightedEnsemble']
+Total runtime: 28.89 s
+Best model: WeightedEnsemble
+Best model score: -1.9249
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Beginning AutoGluon training... Time limit = 120s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       5.96 GB / 16.00 GB (37.2%)
+Disk Space Avail:   12.28 GB / 228.27 GB (5.4%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 120,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-19 14:41:55
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 10.8s of the 118.3s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.03    s     = Training runtime
+	1.84    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 11.6s of the 116.5s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.15    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 12.8s of the 115.3s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.36    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 14.2s of the 113.9s of remaining time.
+	Time limit exceeded... Skipping DynamicOptimizedTheta.
+Training timeseries model Chronos2. Training for up to 16.3s of the 113.9s of remaining time.
+	-2.1332       = Validation score (-MASE)
+	3.71    s     = Training runtime
+	1.37    s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 18.1s of the 108.8s of remaining time.
+	Time limit exceeded... Skipping Chronos2SmallFineTuned.
+Training timeseries model AutoETS. Training for up to 17.6s of the 87.9s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	0.96    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 21.7s of the 87.0s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	3.27    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 27.9s of the 83.7s of remaining time.
+	-1.9665       = Validation score (-MASE)
+	25.69   s     = Training runtime
+	0.05    s     = Validation (prediction) runtime
+Training timeseries model DeepAR. Training for up to 29.0s of the 58.0s of remaining time.
+	-2.1090       = Validation score (-MASE)
+	26.13   s     = Training runtime
+	0.21    s     = Validation (prediction) runtime
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 31.6s.
+	Ensemble weights: {'ChronosWithRegressor[bolt_small]': 0.27, 'DeepAR': 0.04, 'SeasonalNaive': 0.3, 'TemporalFusionTransformer': 0.38}
+	-1.8797       = Validation score (-MASE)
+	0.13    s     = Training runtime
+	5.37    s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'Chronos2', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR', 'WeightedEnsemble']
+Total runtime: 87.75 s
+Best model: WeightedEnsemble
+Best model score: -1.8797
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Beginning AutoGluon training... Time limit = 1800s
+AutoGluon will save models to '/Users/user/Desktop/Capstone/data/autogluon_ts_model'
+=================== System Info ===================
+AutoGluon Version:  1.5.0
+Python Version:     3.13.2
+Operating System:   Darwin
+Platform Machine:   arm64
+Platform Version:   Darwin Kernel Version 24.5.0: Tue Apr 22 19:54:43 PDT 2025; root:xnu-11417.121.6~2/RELEASE_ARM64_T8132
+CPU Count:          10
+Pytorch Version:    2.9.1
+CUDA Version:       CUDA is not available
+GPU Count:          WARNING: Exception was raised when calculating GPU count (AssertionError)
+Memory Avail:       6.05 GB / 16.00 GB (37.8%)
+Disk Space Avail:   12.28 GB / 228.27 GB (5.4%)
+===================================================
+
+Fitting with arguments:
+{'enable_ensemble': True,
+ 'eval_metric': MASE,
+ 'freq': 'YE-DEC',
+ 'hyperparameters': 'default',
+ 'known_covariates_names': [],
+ 'num_val_windows': 1,
+ 'prediction_length': 5,
+ 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+ 'random_seed': 123,
+ 'refit_every_n_windows': 1,
+ 'refit_full': False,
+ 'skip_model_selection': False,
+ 'target': 'deaths_best',
+ 'time_limit': 1800,
+ 'verbosity': 2}
+
+Provided train_data has 5939 rows, 195 time series. Median time series length is 31 (min=12, max=31). 
+
+Provided data contains following columns:
+	target: 'deaths_best'
+
+AutoGluon will gauge predictive performance using evaluation metric: 'MASE'
+	This metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.
+===================================================
+
+Starting training. Start time is 2026-04-19 14:52:50
+Models that will be trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR']
+Training timeseries model SeasonalNaive. Training for up to 163.5s of the 1799.0s of remaining time.
+	-2.1969       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	1.29    s     = Validation (prediction) runtime
+Training timeseries model RecursiveTabular. Training for up to 179.8s of the 1797.7s of remaining time.
+	-2.5603       = Validation score (-MASE)
+	1.11    s     = Training runtime
+	0.01    s     = Validation (prediction) runtime
+Training timeseries model DirectTabular. Training for up to 199.6s of the 1796.6s of remaining time.
+	-2.3199       = Validation score (-MASE)
+	1.35    s     = Training runtime
+	0.02    s     = Validation (prediction) runtime
+Training timeseries model DynamicOptimizedTheta. Training for up to 224.4s of the 1795.2s of remaining time.
+	-2.2554       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	0.66    s     = Validation (prediction) runtime
+Training timeseries model Chronos2. Training for up to 256.4s of the 1794.5s of remaining time.
+	-2.1332       = Validation score (-MASE)
+	2.87    s     = Training runtime
+	1.43    s     = Validation (prediction) runtime
+Training timeseries model Chronos2SmallFineTuned. Training for up to 298.4s of the 1790.2s of remaining time.
+	-2.0111       = Validation score (-MASE)
+	85.04   s     = Training runtime
+	0.12    s     = Validation (prediction) runtime
+Training timeseries model AutoETS. Training for up to 341.0s of the 1705.1s of remaining time.
+	-2.2763       = Validation score (-MASE)
+	0.01    s     = Training runtime
+	0.06    s     = Validation (prediction) runtime
+Training timeseries model ChronosWithRegressor[bolt_small]. Training for up to 426.2s of the 1705.0s of remaining time.
+	Skipping covariate_regressor since the dataset contains no known_covariates or static_features.
+	-1.9647       = Validation score (-MASE)
+	0.02    s     = Training runtime
+	1.94    s     = Validation (prediction) runtime
+Training timeseries model TemporalFusionTransformer. Training for up to 567.7s of the 1703.0s of remaining time.
+	-1.9400       = Validation score (-MASE)
+	89.24   s     = Training runtime
+	0.04    s     = Validation (prediction) runtime
+Training timeseries model DeepAR. Training for up to 1013.7s of the 1613.7s of remaining time.
+	-2.1220       = Validation score (-MASE)
+	35.88   s     = Training runtime
+	0.17    s     = Validation (prediction) runtime
+Fitting 1 ensemble(s), in 1 layers.
+Training ensemble model WeightedEnsemble. Training for up to 1577.7s.
+	Ensemble weights: {'Chronos2SmallFineTuned': 0.01, 'ChronosWithRegressor[bolt_small]': 0.23, 'DeepAR': 0.07, 'DirectTabular': 0.01, 'RecursiveTabular': 0.01, 'SeasonalNaive': 0.12, 'TemporalFusionTransformer': 0.53}
+	-1.8844       = Validation score (-MASE)
+	0.17    s     = Training runtime
+	3.59    s     = Validation (prediction) runtime
+Training complete. Models trained: ['SeasonalNaive', 'RecursiveTabular', 'DirectTabular', 'DynamicOptimizedTheta', 'Chronos2', 'Chronos2SmallFineTuned', 'AutoETS', 'ChronosWithRegressor[bolt_small]', 'TemporalFusionTransformer', 'DeepAR', 'WeightedEnsemble']
+Total runtime: 221.96 s
+Best model: WeightedEnsemble
+Best model score: -1.8844
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble
+Model not specified in predict, will default to the model with the best validation score: WeightedEnsemble

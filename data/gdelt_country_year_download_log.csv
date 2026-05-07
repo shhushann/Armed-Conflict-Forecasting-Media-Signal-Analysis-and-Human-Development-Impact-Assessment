@@ -1,0 +1,4 @@
+file_date,export_url,downloaded_rows,kept_rows,unmatched_rows,status
+2024-01-01,http://data.gdeltproject.org/events/20240101.export.CSV.zip,67623,62953,4670,ok
+2024-01-02,http://data.gdeltproject.org/events/20240102.export.CSV.zip,107010,99954,7056,ok
+2024-01-03,http://data.gdeltproject.org/events/20240103.export.CSV.zip,124453,116513,7940,ok

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MDG Methodology Guide</title>
+    <link rel="stylesheet" href="./styles_enhanced.css?v=20260427-riskmap" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index_enhanced.html#intro">Conflict Forecast</a>
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a href="../index.html">Home</a>
+          <a href="./index_enhanced.html#dashboard">Dashboard</a>
+          <a href="./country.html">Country Insights</a>
+          <a href="./rankings.html">Rankings</a>
+          <a href="./mdgs.html" aria-current="page">MDGs</a>
+          <a href="../plots/final/index.html">Plots</a>
+          <a href="../FULL_PROJECT_DOCUMENTATION.md">Documentation</a>
+        </nav>
+      </header>
+      <header class="secondary-page-hero">
+        <p class="eyebrow">Human Development Methodology</p>
+        <h1>What the MDG Impact Layer Means</h1>
+        <p>
+          The MDG layer translates forecast conflict exposure into possible human-development harm. It is not a
+          causal claim that conflict alone determines development outcomes; it is a scenario comparison that helps
+          interpret which social systems are most exposed when conflict risk rises.
+        </p>
+      </header>
+
+      <main class="secondary-page-main">
+        <section class="panel wide">
+          <div class="panel-head">
+            <h2>How the MDG Layer Is Built</h2>
+            <p>Data, modeling logic, and interpretation in one place.</p>
+          </div>
+          <div class="methodology-block">
+            <article>
+              <h3>What MDGs Are</h3>
+              <p>
+                Millennium Development Goals are broad human-development targets covering poverty, education,
+                gender equality, health, disease control, environment, and global partnership. This project uses
+                MDG-style categories because they make conflict consequences visible beyond fatalities.
+              </p>
+            </article>
+            <article>
+              <h3>How We Got the Indicators</h3>
+              <p>
+                Country-year proxy indicators come from the project MDG proxy dataset. Country names are normalized
+                before joining. If an exact forecast year is unavailable, the dashboard uses the nearest defensible
+                historical value and labels the source year instead of showing a silent NaN.
+              </p>
+            </article>
+            <article>
+              <h3>Why These Indicators Were Chosen</h3>
+              <p>
+                Each indicator has a plausible conflict pathway: conflict can destroy services, interrupt school,
+                reduce livelihoods, displace populations, weaken disease control, and redirect trade or aid.
+              </p>
+            </article>
+            <article>
+              <h3>What the Impact Score Shows</h3>
+              <p>
+                The model forecasts a war scenario and a no-new-war scenario. The dashboard shows the harm delta
+                between those paths, scaled by fatalities, risk, and forecast duration. Small deltas are labeled
+                not significant.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="mdg-guide-grid">
+          <article class="mdg-guide-card">
+            <h2>MDG 1: Poverty and Hunger</h2>
+            <p><strong>Indicators:</strong> poverty headcount, undernourishment, youth unemployment.</p>
+            <p><strong>Why included:</strong> conflict destroys livelihoods, blocks markets, and raises food insecurity.</p>
+            <p><strong>What it shows:</strong> pressure on household welfare and basic economic survival.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 2: Education</h2>
+            <p><strong>Indicators:</strong> primary completion, primary enrollment, adult literacy.</p>
+            <p><strong>Why included:</strong> schools close, teachers flee, and displaced children lose learning time.</p>
+            <p><strong>What it shows:</strong> short- and long-term educational disruption.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 3: Gender Equality</h2>
+            <p><strong>Indicators:</strong> gender parity gap, female labor force participation, women in parliament.</p>
+            <p><strong>Why included:</strong> conflict can reduce political inclusion, employment, and safety for women.</p>
+            <p><strong>What it shows:</strong> exposure of gender-related social and economic participation.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 4: Child Survival</h2>
+            <p><strong>Indicators:</strong> under-5 mortality, infant mortality, measles immunization.</p>
+            <p><strong>Why included:</strong> health systems weaken and preventable mortality can rise during conflict.</p>
+            <p><strong>What it shows:</strong> child-health vulnerability under conflict stress.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 5: Maternal Health</h2>
+            <p><strong>Indicators:</strong> maternal mortality, skilled birth attendance, adolescent birth rate.</p>
+            <p><strong>Why included:</strong> conflict reduces safe delivery access and disrupts prenatal care.</p>
+            <p><strong>What it shows:</strong> maternal and reproductive-health service pressure.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 6: Disease Burden</h2>
+            <p><strong>Indicators:</strong> HIV prevalence, TB incidence, malaria incidence.</p>
+            <p><strong>Why included:</strong> displacement and health-system breakdown can intensify disease risk.</p>
+            <p><strong>What it shows:</strong> communicable-disease control vulnerability.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 7: Environment and Water</h2>
+            <p><strong>Indicators:</strong> drinking water access, sanitation access, forest area.</p>
+            <p><strong>Why included:</strong> conflict can damage water systems, sanitation, and environmental resources.</p>
+            <p><strong>What it shows:</strong> infrastructure and environmental-service stress.</p>
+          </article>
+          <article class="mdg-guide-card">
+            <h2>MDG 8: Global Partnership</h2>
+            <p><strong>Indicators:</strong> ODA received, trade openness, internet users.</p>
+            <p><strong>Why included:</strong> war can alter aid flows, trade, connectivity, and external support.</p>
+            <p><strong>What it shows:</strong> disruption to international integration and support channels.</p>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Risk Map 2026</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'IBM Plex Sans',sans-serif;margin:0;padding:0;background:#0b1118;color:#e9f0f8}
+    header{padding:28px 32px;background:linear-gradient(135deg,#151f2b 0%,#192536 100%);border-bottom:1px solid #314256}
+    h1{margin:0 0 8px 0;font-size:28px}
+    p{margin:0;color:#aab8c7;max-width:860px;line-height:1.55}
+    #map{height:78vh}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Conflict Risk Map, 2026</h1>
+    <p>Dashboard-style map export for the final analytical report. The color scale reflects the spillover-aware country risk score used in the current interface.</p>
+  </header>
+  <div id="map"></div>
+  <script>
+    const payload = {"locations": ["AFG", "ALB", "DZA", "AND", "AGO", "ARG", "ARM", "AUS", "AUT", "AZE", "BHS", "BHR", "BGD", "BRB", "BLR", "BEL", "BLZ", "BEN", "BTN", "BOL", "BIH", "BWA", "BRA", "BRN", "BGR", "BFA", "BDI", "CPV", "CMR", "CAN", "CAF", "TCD", "CHL", "CHN", "COL", "COM", "COG", "CRI", "HRV", "CUB", "CYP", "CZE", "COD", "DNK", "DJI", "DMA", "DOM", "TLS", "ECU", "EGY", "SLV", "GNQ", "ERI", "EST", "ETH", "FJI", "FIN", "FRA", "GAB", "GMB", "GEO", "DEU", "GHA", "GRC", "GRD", "GTM", "GIN", "GNB", "GUY", "HTI", "HND", "HUN", "ISL", "IND", "IDN", "IRN", "IRQ", "IRL", "ISR", "ITA", "CIV", "JAM", "JPN", "JOR", "KAZ", "KEN", "KIR", "XKX", "KWT", "KGZ", "LAO", "LVA", "LBN", "LSO", "LBR", "LBY", "LIE", "LTU", "LUX", "MWI", "MYS", "MDV", "MLI", "MLT", "MHL", "MRT", "MUS", "MEX", "MDA", "MCO", "MNG", "MNE", "MAR", "MOZ", "NAM", "NRU", "NPL", "NLD", "NZL", "NIC", "NER", "NGA", "PRK", "MKD", "NOR", "OMN", "PAK", "PLW", "PAN", "PNG", "PRY", "PER", "PHL", "POL", "PRT", "QAT", "ROU", "RUS", "RWA", "KNA", "LCA", "VCT", "SMR", "STP", "SAU", "SEN", "SYC", "SLE", "SGP", "SVK", "SVN", "SLB", "ZAF", "KOR", "SSD", "ESP", "LKA", "SDN", "SUR", "SWE", "CHE", "SYR", "TJK", "TZA", "THA", "TGO", "TON", "TTO", "TUN", "TUR", "TKM", "TUV", "UGA", "UKR", "ARE", "GBR", "USA", "URY", "UZB", "VUT", "VEN", "ZMB"], "z": [51.32, 27.37, 39.99, 12.25, 48.3, 9.32, 17.61, 13.31, 14.5, 17.94, 8.91, 11.77, 36.07, 22.07, 16.92, 14.41, 8.52, 52.25, 9.1, 11.92, 14.72, 11.48, 56.81, 6.53, 13.4, 68.7, 47.85, 11.19, 55.9, 13.6, 66.16, 49.04, 10.6, 18.96, 57.17, 12.41, 18.2, 9.07, 12.86, 11.17, 14.21, 14.17, 64.33, 13.12, 16.67, 8.32, 9.01, 8.87, 50.0, 17.43, 11.82, 12.86, 17.29, 12.96, 70.45, 7.02, 13.07, 27.66, 13.7, 24.31, 17.63, 24.67, 27.7, 14.94, 8.45, 32.41, 17.06, 14.27, 10.85, 56.41, 27.16, 15.1, 12.67, 77.03, 40.46, 100.0, 55.45, 16.71, 82.84, 15.16, 17.11, 9.92, 9.34, 30.31, 10.13, 54.28, 6.51, 14.67, 13.12, 23.67, 21.41, 13.85, 64.87, 12.86, 25.85, 37.81, 12.25, 13.27, 12.48, 15.54, 8.16, 6.76, 74.25, 12.72, 6.81, 27.93, 11.36, 54.42, 16.31, 12.71, 6.92, 12.8, 36.37, 61.21, 13.42, 6.55, 13.91, 15.22, 7.85, 9.3, 70.77, 70.28, 7.55, 12.79, 13.24, 11.6, 78.72, 7.24, 10.73, 29.22, 25.02, 14.14, 48.66, 18.73, 12.97, 10.86, 14.53, 69.86, 39.49, 8.3, 8.31, 8.33, 12.22, 10.37, 15.74, 17.21, 11.1, 19.07, 7.01, 13.9, 13.12, 8.79, 27.49, 9.5, 51.04, 17.31, 10.85, 71.29, 8.5, 14.78, 14.25, 74.14, 11.04, 30.24, 40.95, 45.84, 7.79, 10.19, 16.49, 47.64, 10.13, 7.14, 36.89, 79.69, 13.3, 27.69, 24.15, 8.55, 10.11, 6.65, 32.87, 15.64], "text": ["Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia-Herzegovina", "Botswana", "Brazil", "Brunei", "Bulgaria", "Burkina Faso", "Burundi", "Cabo Verde", "Cameroon", "Canada", "Central African Republic", "Chad", "Chile", "China", "Colombia", "Comoros", "Congo", "Costa Rica", "Croatia", "Cuba", "Cyprus", "Czech Republic", "DR Congo (Zaire)", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "East Timor", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia", "Fiji", "Finland", "France", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Greece", "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Honduras", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Namibia", "Nauru", "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria", "North Korea", "North Macedonia", "Norway", "Oman", "Pakistan", "Palau", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Poland", "Portugal", "Qatar", "Romania", "Russia", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "San Marino", "Sao Tome and Principe", "Saudi Arabia", "Senegal", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "South Africa", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Sweden", "Switzerland", "Syria", "Tajikistan", "Tanzania", "Thailand", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States of America", "Uruguay", "Uzbekistan", "Vanuatu", "Venezuela", "Zambia"], "year": 2026};
+    Plotly.newPlot("map", [{
+      type: "choropleth",
+      locations: payload.locations,
+      z: payload.z,
+      text: payload.text,
+      zmin: 0,
+      zmax: 100,
+      colorscale: [[0, "#d2b48c"], [0.35, "#d98b45"], [0.7, "#c84a2a"], [1, "#7f1d1d"]],
+      marker: {line: {color: "rgba(255,255,255,0.3)", width: 0.35}},
+      colorbar: {title: "Risk", tickfont: {color: "#aab8c7"}, titlefont: {color: "#e9f0f8"}},
+      hovertemplate: "<b>%{text}</b><br>Risk: %{z:.1f}<extra></extra>"
+    }], {
+      paper_bgcolor: "#0b1118",
+      plot_bgcolor: "#0b1118",
+      font: {color: "#e9f0f8"},
+      margin: {l:0,r:0,t:20,b:0},
+      geo: {
+        projection: {type: "natural earth"},
+        showframe: false,
+        showcoastlines: true,
+        coastlinecolor: "rgba(255,255,255,0.18)",
+        bgcolor: "#0b1118",
+        landcolor: "#151f2b",
+        oceancolor: "#0b1118",
+        showocean: true
+      }
+    }, {responsive: true});
+  </script>
+</body>
+</html>

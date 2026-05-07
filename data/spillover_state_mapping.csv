@@ -1,0 +1,196 @@
+stateabb,ccode,statenme,project_country_candidate,mapped_country,iso3_code,mapping_status
+AFG,700,Afghanistan,Afghanistan,Afghanistan,AFG,mapped
+ALB,339,Albania,Albania,Albania,ALB,mapped
+ALG,615,Algeria,Algeria,Algeria,DZA,mapped
+AND,232,Andorra,Andorra,Andorra,AND,mapped
+ANG,540,Angola,Angola,Angola,AGO,mapped
+ARG,160,Argentina,Argentina,Argentina,ARG,mapped
+ARM,371,Armenia,Armenia,Armenia,ARM,mapped
+AUL,900,Australia,Australia,Australia,AUS,mapped
+AUS,305,Austria,Austria,Austria,AUT,mapped
+AZE,373,Azerbaijan,Azerbaijan,Azerbaijan,AZE,mapped
+BHM,31,Bahamas,Bahamas,Bahamas,BHS,mapped
+BAH,692,Bahrain,Bahrain,Bahrain,BHR,mapped
+BNG,771,Bangladesh,Bangladesh,Bangladesh,BGD,mapped
+BAR,53,Barbados,Barbados,Barbados,BRB,mapped
+BLR,370,Belarus,Belarus,Belarus,BLR,mapped
+BEL,211,Belgium,Belgium,Belgium,BEL,mapped
+BLZ,80,Belize,Belize,Belize,BLZ,mapped
+BEN,434,Benin,Benin,Benin,BEN,mapped
+BHU,760,Bhutan,Bhutan,Bhutan,BTN,mapped
+BOL,145,Bolivia,Bolivia,Bolivia,BOL,mapped
+BOS,346,Bosnia and Herzegovina,Bosnia-Herzegovina,Bosnia-Herzegovina,BIH,mapped
+BOT,571,Botswana,Botswana,Botswana,BWA,mapped
+BRA,140,Brazil,Brazil,Brazil,BRA,mapped
+BRU,835,Brunei,Brunei,Brunei,BRN,mapped
+BUL,355,Bulgaria,Bulgaria,Bulgaria,BGR,mapped
+BFO,439,Burkina Faso,Burkina Faso,Burkina Faso,BFA,mapped
+BUI,516,Burundi,Burundi,Burundi,BDI,mapped
+CAP,402,Cape Verde,Cabo Verde,Cabo Verde,CPV,mapped
+CAO,471,Cameroon,Cameroon,Cameroon,CMR,mapped
+CAN,20,Canada,Canada,Canada,CAN,mapped
+CEN,482,Central African Republic,Central African Republic,Central African Republic,CAF,mapped
+CHA,483,Chad,Chad,Chad,TCD,mapped
+CHL,155,Chile,Chile,Chile,CHL,mapped
+CHN,710,China,China,China,CHN,mapped
+COL,100,Colombia,Colombia,Colombia,COL,mapped
+COM,581,Comoros,Comoros,Comoros,COM,mapped
+CON,484,Congo,Congo,Congo,COG,mapped
+COS,94,Costa Rica,Costa Rica,Costa Rica,CRI,mapped
+CRO,344,Croatia,Croatia,Croatia,HRV,mapped
+CUB,40,Cuba,Cuba,Cuba,CUB,mapped
+CYP,352,Cyprus,Cyprus,Cyprus,CYP,mapped
+CZR,316,Czech Republic,Czech Republic,Czech Republic,CZE,mapped
+DRC,490,Democratic Republic of the Congo,DR Congo (Zaire),DR Congo (Zaire),COD,mapped
+DEN,390,Denmark,Denmark,Denmark,DNK,mapped
+DJI,522,Djibouti,Djibouti,Djibouti,DJI,mapped
+DMA,54,Dominica,Dominica,Dominica,DMA,mapped
+DOM,42,Dominican Republic,Dominican Republic,Dominican Republic,DOM,mapped
+ETM,860,East Timor,East Timor,East Timor,TLS,mapped
+ECU,130,Ecuador,Ecuador,Ecuador,ECU,mapped
+EGY,651,Egypt,Egypt,Egypt,EGY,mapped
+SAL,92,El Salvador,El Salvador,El Salvador,SLV,mapped
+EQG,411,Equatorial Guinea,Equatorial Guinea,Equatorial Guinea,GNQ,mapped
+ERI,531,Eritrea,Eritrea,Eritrea,ERI,mapped
+EST,366,Estonia,Estonia,Estonia,EST,mapped
+ETH,530,Ethiopia,Ethiopia,Ethiopia,ETH,mapped
+FIJ,950,Fiji,Fiji,Fiji,FJI,mapped
+FIN,375,Finland,Finland,Finland,FIN,mapped
+FRN,220,France,France,France,FRA,mapped
+GAB,481,Gabon,Gabon,Gabon,GAB,mapped
+GAM,420,Gambia,Gambia,Gambia,GMB,mapped
+GRG,372,Georgia,Georgia,Georgia,GEO,mapped
+GMY,255,Germany,Germany,Germany,DEU,mapped
+GHA,452,Ghana,Ghana,Ghana,GHA,mapped
+GRC,350,Greece,Greece,Greece,GRC,mapped
+GRN,55,Grenada,Grenada,Grenada,GRD,mapped
+GUA,90,Guatemala,Guatemala,Guatemala,GTM,mapped
+GUI,438,Guinea,Guinea,Guinea,GIN,mapped
+GNB,404,Guinea-Bissau,Guinea-Bissau,Guinea-Bissau,GNB,mapped
+GUY,110,Guyana,Guyana,Guyana,GUY,mapped
+HAI,41,Haiti,Haiti,Haiti,HTI,mapped
+HON,91,Honduras,Honduras,Honduras,HND,mapped
+HUN,310,Hungary,Hungary,Hungary,HUN,mapped
+ICE,395,Iceland,Iceland,Iceland,ISL,mapped
+IND,750,India,India,India,IND,mapped
+INS,850,Indonesia,Indonesia,Indonesia,IDN,mapped
+IRN,630,Iran,Iran,Iran,IRN,mapped
+IRQ,645,Iraq,Iraq,Iraq,IRQ,mapped
+IRE,205,Ireland,Ireland,Ireland,IRL,mapped
+ISR,666,Israel,Israel,Israel,ISR,mapped
+ITA,325,Italy,Italy,Italy,ITA,mapped
+CDI,437,Ivory Coast,Ivory Coast,Ivory Coast,CIV,mapped
+JAM,51,Jamaica,Jamaica,Jamaica,JAM,mapped
+JPN,740,Japan,Japan,Japan,JPN,mapped
+JOR,663,Jordan,Jordan,Jordan,JOR,mapped
+KZK,705,Kazakhstan,Kazakhstan,Kazakhstan,KAZ,mapped
+KEN,501,Kenya,Kenya,Kenya,KEN,mapped
+KIR,946,Kiribati,Kiribati,Kiribati,KIR,mapped
+KOS,347,Kosovo,Kosovo,Kosovo,XKX,mapped
+KUW,690,Kuwait,Kuwait,Kuwait,KWT,mapped
+KYR,703,Kyrgyzstan,Kyrgyzstan,Kyrgyzstan,KGZ,mapped
+LAO,812,Laos,Laos,Laos,LAO,mapped
+LAT,367,Latvia,Latvia,Latvia,LVA,mapped
+LEB,660,Lebanon,Lebanon,Lebanon,LBN,mapped
+LES,570,Lesotho,Lesotho,Lesotho,LSO,mapped
+LBR,450,Liberia,Liberia,Liberia,LBR,mapped
+LIB,620,Libya,Libya,Libya,LBY,mapped
+LIE,223,Liechtenstein,Liechtenstein,Liechtenstein,LIE,mapped
+LIT,368,Lithuania,Lithuania,Lithuania,LTU,mapped
+LUX,212,Luxembourg,Luxembourg,Luxembourg,LUX,mapped
+MAW,553,Malawi,Malawi,Malawi,MWI,mapped
+MAL,820,Malaysia,Malaysia,Malaysia,MYS,mapped
+MAD,781,Maldives,Maldives,Maldives,MDV,mapped
+MLI,432,Mali,Mali,Mali,MLI,mapped
+MLT,338,Malta,Malta,Malta,MLT,mapped
+MSI,983,Marshall Islands,Marshall Islands,Marshall Islands,MHL,mapped
+MAA,435,Mauritania,Mauritania,Mauritania,MRT,mapped
+MAS,590,Mauritius,Mauritius,Mauritius,MUS,mapped
+MEX,70,Mexico,Mexico,Mexico,MEX,mapped
+MLD,359,Moldova,Moldova,Moldova,MDA,mapped
+MNC,221,Monaco,Monaco,Monaco,MCO,mapped
+MON,712,Mongolia,Mongolia,Mongolia,MNG,mapped
+MNG,341,Montenegro,Montenegro,Montenegro,MNE,mapped
+MOR,600,Morocco,Morocco,Morocco,MAR,mapped
+MZM,541,Mozambique,Mozambique,Mozambique,MOZ,mapped
+NAM,565,Namibia,Namibia,Namibia,NAM,mapped
+NAU,970,Nauru,Nauru,Nauru,NRU,mapped
+NEP,790,Nepal,Nepal,Nepal,NPL,mapped
+NTH,210,Netherlands,Netherlands,Netherlands,NLD,mapped
+NEW,920,New Zealand,New Zealand,New Zealand,NZL,mapped
+NIC,93,Nicaragua,Nicaragua,Nicaragua,NIC,mapped
+NIR,436,Niger,Niger,Niger,NER,mapped
+NIG,475,Nigeria,Nigeria,Nigeria,NGA,mapped
+PRK,731,North Korea,North Korea,North Korea,PRK,mapped
+MAC,343,Macedonia,North Macedonia,North Macedonia,MKD,mapped
+NOR,385,Norway,Norway,Norway,NOR,mapped
+OMA,698,Oman,Oman,Oman,OMN,mapped
+PAK,770,Pakistan,Pakistan,Pakistan,PAK,mapped
+PAL,986,Palau,Palau,Palau,PLW,mapped
+PAN,95,Panama,Panama,Panama,PAN,mapped
+PNG,910,Papua New Guinea,Papua New Guinea,Papua New Guinea,PNG,mapped
+PAR,150,Paraguay,Paraguay,Paraguay,PRY,mapped
+PER,135,Peru,Peru,Peru,PER,mapped
+PHI,840,Philippines,Philippines,Philippines,PHL,mapped
+POL,290,Poland,Poland,Poland,POL,mapped
+POR,235,Portugal,Portugal,Portugal,PRT,mapped
+QAT,694,Qatar,Qatar,Qatar,QAT,mapped
+ROM,360,Romania,Romania,Romania,ROU,mapped
+RUS,365,Russia,Russia,Russia,RUS,mapped
+RWA,517,Rwanda,Rwanda,Rwanda,RWA,mapped
+SKN,60,St. Kitts and Nevis,Saint Kitts and Nevis,Saint Kitts and Nevis,KNA,mapped
+SLU,56,St. Lucia,Saint Lucia,Saint Lucia,LCA,mapped
+SVG,57,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VCT,mapped
+SNM,331,San Marino,San Marino,San Marino,SMR,mapped
+STP,403,Sao Tome and Principe,Sao Tome and Principe,Sao Tome and Principe,STP,mapped
+SAU,670,Saudi Arabia,Saudi Arabia,Saudi Arabia,SAU,mapped
+SEN,433,Senegal,Senegal,Senegal,SEN,mapped
+SEY,591,Seychelles,Seychelles,Seychelles,SYC,mapped
+SIE,451,Sierra Leone,Sierra Leone,Sierra Leone,SLE,mapped
+SIN,830,Singapore,Singapore,Singapore,SGP,mapped
+SLO,317,Slovakia,Slovakia,Slovakia,SVK,mapped
+SLV,349,Slovenia,Slovenia,Slovenia,SVN,mapped
+SOL,940,Solomon Islands,Solomon Islands,Solomon Islands,SLB,mapped
+SAF,560,South Africa,South Africa,South Africa,ZAF,mapped
+ROK,732,South Korea,South Korea,South Korea,KOR,mapped
+SSD,626,South Sudan,South Sudan,South Sudan,SSD,mapped
+SPN,230,Spain,Spain,Spain,ESP,mapped
+SRI,780,Sri Lanka,Sri Lanka,Sri Lanka,LKA,mapped
+SUD,625,Sudan,Sudan,Sudan,SDN,mapped
+SUR,115,Suriname,Suriname,Suriname,SUR,mapped
+SWD,380,Sweden,Sweden,Sweden,SWE,mapped
+SWZ,225,Switzerland,Switzerland,Switzerland,CHE,mapped
+SYR,652,Syria,Syria,Syria,SYR,mapped
+TAJ,702,Tajikistan,Tajikistan,Tajikistan,TJK,mapped
+TAZ,510,Tanzania,Tanzania,Tanzania,TZA,mapped
+THI,800,Thailand,Thailand,Thailand,THA,mapped
+TOG,461,Togo,Togo,Togo,TGO,mapped
+TON,955,Tonga,Tonga,Tonga,TON,mapped
+TRI,52,Trinidad and Tobago,Trinidad and Tobago,Trinidad and Tobago,TTO,mapped
+TUN,616,Tunisia,Tunisia,Tunisia,TUN,mapped
+TUR,640,Turkey,Turkey,Turkey,TUR,mapped
+TKM,701,Turkmenistan,Turkmenistan,Turkmenistan,TKM,mapped
+TUV,947,Tuvalu,Tuvalu,Tuvalu,TUV,mapped
+UGA,500,Uganda,Uganda,Uganda,UGA,mapped
+UKR,369,Ukraine,Ukraine,Ukraine,UKR,mapped
+UAE,696,United Arab Emirates,United Arab Emirates,United Arab Emirates,ARE,mapped
+UKG,200,United Kingdom,United Kingdom,United Kingdom,GBR,mapped
+USA,2,United States of America,United States of America,United States of America,USA,mapped
+URU,165,Uruguay,Uruguay,Uruguay,URY,mapped
+UZB,704,Uzbekistan,Uzbekistan,Uzbekistan,UZB,mapped
+VAN,935,Vanuatu,Vanuatu,Vanuatu,VUT,mapped
+VEN,101,Venezuela,Venezuela,Venezuela,VEN,mapped
+ZAM,551,Zambia,Zambia,Zambia,ZMB,mapped
+AAB,58,Antigua & Barbuda,Antigua & Barbuda,,,unmapped
+CAM,811,Cambodia,Cambodia,,,unmapped
+DRV,816,Vietnam,Vietnam,,,unmapped
+FSM,987,Federated States of Micronesia,Federated States of Micronesia,,,unmapped
+MAG,580,Madagascar,Madagascar,,,unmapped
+MYA,775,Myanmar,Myanmar,,,unmapped
+SOM,520,Somalia,Somalia,,,unmapped
+SRB,345,Serbia,Serbia,,,unmapped
+SWA,572,Swaziland,Swaziland,,,unmapped
+TAW,713,Taiwan,Taiwan,,,unmapped
+WSM,990,Samoa,Samoa,,,unmapped
+YEM,679,Yemen,Yemen,,,unmapped
+ZIM,552,Zimbabwe,Zimbabwe,,,unmapped

@@ -1,0 +1,22 @@
+{
+  "MAE": 920.6411896025028,
+  "RMSE": 8252.163865793045,
+  "WAPE": 0.9293534036013658,
+  "sMAPE": 1.5900360952690387,
+  "MASE": 11.69735981384796,
+  "n_forecasts": 980,
+  "n_countries": 196,
+  "conflict_brier": 0.10116899414397684,
+  "conflict_auc": 0.9617862301396244,
+  "armed_conflict_brier": 0.04800092105867345,
+  "armed_conflict_auc": 0.9745526608715794,
+  "high_intensity_brier": 0.044970353281830036,
+  "high_intensity_auc": 0.9339786230030133,
+  "target_transform": "direct_deaths_with_staged_risk_boosting",
+  "feature_count": 120,
+  "search_window": "2015-2019",
+  "best_conflict_params": "{\"family\": \"random_forest\", \"max_depth\": 18, \"max_features\": \"sqrt\", \"min_samples_leaf\": 4, \"n_estimators\": 600}",
+  "best_armed_conflict_params": "{\"family\": \"hist_gradient_boosting\", \"l2_regularization\": 0.0, \"learning_rate\": 0.03, \"max_depth\": 4, \"max_iter\": 600, \"min_samples_leaf\": 20}",
+  "best_high_intensity_params": "{\"family\": \"hist_gradient_boosting\", \"l2_regularization\": 0.3, \"learning_rate\": 0.02, \"max_depth\": 8, \"max_iter\": 900, \"min_samples_leaf\": 10}",
+  "best_severity_params": "{\"family\": \"hist_gradient_boosting\", \"l2_regularization\": 0.1, \"learning_rate\": 0.05, \"max_depth\": 6, \"max_iter\": 600, \"min_samples_leaf\": 14}"
+}

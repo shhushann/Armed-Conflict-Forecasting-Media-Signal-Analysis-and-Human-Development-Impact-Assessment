@@ -1,0 +1,319 @@
+{
+  "seasonality_note": "The core structural panel is annual, so the analytics layer reports long-run structural trends rather than seasonal travel-style seasonality.",
+  "strongest_positive_development_correlations": [
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_gender_inequality_index",
+      "pearson": 0.19175008123867948,
+      "spearman": 0.18935873213110602,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_inequality_coefficient",
+      "pearson": 0.15649716005321634,
+      "spearman": 0.10730326664160178,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_hdi_loss_pct",
+      "pearson": 0.15387130669223917,
+      "spearman": 0.10636742949334965,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_unemployment_total_pct",
+      "pearson": 0.010916803391052781,
+      "spearman": 0.03138744320686115,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_gini_index",
+      "pearson": 0.0013537074742957086,
+      "spearman": 0.03556302024536293,
+      "observations": 6936
+    }
+  ],
+  "strongest_negative_development_correlations": [
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_gni_per_capita_ppp",
+      "pearson": -0.24732471692262625,
+      "spearman": -0.26680333768122627,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_mean_years_schooling",
+      "pearson": -0.2200749529739647,
+      "spearman": -0.2349570209644686,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_gdp_per_capita_usd",
+      "pearson": -0.20840087864127174,
+      "spearman": -0.3082079803761459,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_expected_years_schooling",
+      "pearson": -0.19686127572981152,
+      "spearman": -0.24804465181666915,
+      "observations": 6936
+    },
+    {
+      "conflict_metric": "log_deaths_best",
+      "development_metric": "dev_hdi",
+      "pearson": -0.1662090536657037,
+      "spearman": -0.23737426144753054,
+      "observations": 6936
+    }
+  ],
+  "highest_conflict_regions_recent": [
+    {
+      "wb_region_name": "Middle East, North Africa, Afghanistan & Pakistan",
+      "log_deaths_best": 2.7502274367656208,
+      "war_presence": 0.580952380952381
+    },
+    {
+      "wb_region_name": "Sub-Saharan Africa",
+      "log_deaths_best": 2.6721500709632022,
+      "war_presence": 0.509090909090909
+    },
+    {
+      "wb_region_name": "South Asia",
+      "log_deaths_best": 1.5299786361632615,
+      "war_presence": 0.3666666666666667
+    },
+    {
+      "wb_region_name": "Latin America & Caribbean",
+      "log_deaths_best": 1.4057363372474254,
+      "war_presence": 0.30625
+    },
+    {
+      "wb_region_name": "East Asia & Pacific",
+      "log_deaths_best": 0.6565726798822854,
+      "war_presence": 0.16
+    }
+  ],
+  "highest_conflict_income_groups_recent": [
+    {
+      "wb_income_group_name": "Not classified",
+      "log_deaths_best": 6.388534527219823,
+      "war_presence": 1.0
+    },
+    {
+      "wb_income_group_name": "Low income",
+      "log_deaths_best": 4.094487103819476,
+      "war_presence": 0.6818181818181818
+    },
+    {
+      "wb_income_group_name": "Lower middle income",
+      "log_deaths_best": 1.8028731162918847,
+      "war_presence": 0.44651162790697674
+    },
+    {
+      "wb_income_group_name": "Upper middle income",
+      "log_deaths_best": 1.5754625028887927,
+      "war_presence": 0.3346153846153846
+    },
+    {
+      "wb_income_group_name": "High income",
+      "log_deaths_best": 0.23382400867942255,
+      "war_presence": 0.06666666666666667
+    }
+  ],
+  "best_balanced_countries_recent": [
+    {
+      "country": "San Marino",
+      "stability_development_balance": 1.847587207119961
+    },
+    {
+      "country": "Liechtenstein",
+      "stability_development_balance": 1.8366383956501613
+    },
+    {
+      "country": "Andorra",
+      "stability_development_balance": 1.703166234722052
+    },
+    {
+      "country": "Iceland",
+      "stability_development_balance": 1.7013539242236204
+    },
+    {
+      "country": "Singapore",
+      "stability_development_balance": 1.6708660057459142
+    },
+    {
+      "country": "Norway",
+      "stability_development_balance": 1.5938483282652522
+    },
+    {
+      "country": "Switzerland",
+      "stability_development_balance": 1.5874756784122173
+    },
+    {
+      "country": "Luxembourg",
+      "stability_development_balance": 1.56472385440909
+    },
+    {
+      "country": "Palau",
+      "stability_development_balance": 1.5241413949389406
+    },
+    {
+      "country": "Malta",
+      "stability_development_balance": 1.522106276905035
+    }
+  ],
+  "worst_balanced_countries_recent": [
+    {
+      "country": "DR Congo (Zaire)",
+      "stability_development_balance": -2.570492203812305
+    },
+    {
+      "country": "Central African Republic",
+      "stability_development_balance": -2.6140846717453563
+    },
+    {
+      "country": "Syria",
+      "stability_development_balance": -2.6150864150563273
+    },
+    {
+      "country": "Sudan",
+      "stability_development_balance": -2.617608200826957
+    },
+    {
+      "country": "Ethiopia",
+      "stability_development_balance": -2.8726033908084387
+    },
+    {
+      "country": "Afghanistan",
+      "stability_development_balance": -2.919213914169461
+    },
+    {
+      "country": "South Sudan",
+      "stability_development_balance": -3.0731457911513793
+    },
+    {
+      "country": "Myanmar (Burma)",
+      "stability_development_balance": -3.1804700699672015
+    },
+    {
+      "country": "Somalia",
+      "stability_development_balance": -3.2795810904028295
+    },
+    {
+      "country": "Yemen (North Yemen)",
+      "stability_development_balance": -3.3172006871951325
+    }
+  ],
+  "largest_positive_conflict_outliers": [
+    {
+      "country": "Israel",
+      "year_num": 2023,
+      "residual_zscore": 4.335595095383466
+    },
+    {
+      "country": "Yemen (North Yemen)",
+      "year_num": 2021,
+      "residual_zscore": 4.25708849122107
+    },
+    {
+      "country": "Rwanda",
+      "year_num": 1994,
+      "residual_zscore": 4.2252428741077965
+    },
+    {
+      "country": "Israel",
+      "year_num": 2024,
+      "residual_zscore": 4.183069887534398
+    },
+    {
+      "country": "Ukraine",
+      "year_num": 2022,
+      "residual_zscore": 3.809218453831454
+    },
+    {
+      "country": "Somalia",
+      "year_num": 1991,
+      "residual_zscore": 3.7678126670421483
+    },
+    {
+      "country": "Yemen (North Yemen)",
+      "year_num": 2015,
+      "residual_zscore": 3.7487288011138244
+    },
+    {
+      "country": "Yemen (North Yemen)",
+      "year_num": 2020,
+      "residual_zscore": 3.660141668731171
+    },
+    {
+      "country": "Ukraine",
+      "year_num": 2023,
+      "residual_zscore": 3.613158471705264
+    },
+    {
+      "country": "Kuwait",
+      "year_num": 1990,
+      "residual_zscore": 3.600074749033843
+    }
+  ],
+  "largest_beyond_mdg_harms": [
+    {
+      "country": "Libya",
+      "indicator": "dev_gni_per_capita_ppp",
+      "latest_harm_delta": 26026.261070423432
+    },
+    {
+      "country": "Syria",
+      "indicator": "dev_gni_per_capita_ppp",
+      "latest_harm_delta": 16214.249916669163
+    },
+    {
+      "country": "Libya",
+      "indicator": "dev_gdp_per_capita_usd",
+      "latest_harm_delta": 6640.506311852264
+    },
+    {
+      "country": "Ukraine",
+      "indicator": "dev_gni_per_capita_ppp",
+      "latest_harm_delta": 2172.3652696050704
+    },
+    {
+      "country": "Syria",
+      "indicator": "dev_gdp_per_capita_usd",
+      "latest_harm_delta": 1807.1449113118279
+    },
+    {
+      "country": "Ukraine",
+      "indicator": "dev_gdp_per_capita_usd",
+      "latest_harm_delta": 1674.0521927681502
+    },
+    {
+      "country": "Burkina Faso",
+      "indicator": "dev_gni_per_capita_ppp",
+      "latest_harm_delta": 730.8410370726338
+    },
+    {
+      "country": "Syria",
+      "indicator": "dev_life_expectancy_years",
+      "latest_harm_delta": 27.879999999999995
+    },
+    {
+      "country": "Libya",
+      "indicator": "dev_life_expectancy_years",
+      "latest_harm_delta": 21.421217391304424
+    },
+    {
+      "country": "Syria",
+      "indicator": "dev_expected_years_schooling",
+      "latest_harm_delta": 8.967974524133329
+    }
+  ]
+}

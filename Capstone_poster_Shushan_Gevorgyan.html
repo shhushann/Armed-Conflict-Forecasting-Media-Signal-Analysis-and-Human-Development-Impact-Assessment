@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capstone Poster - Shushan Gevorgyan</title>
+    <style>
+      @page {
+        size: 841mm 1189mm;
+        margin: 0;
+      }
+
+      :root {
+        --paper: #fbfaf7;
+        --box: #ffffff;
+        --ink: #171717;
+        --muted: #3f3f3f;
+        --line: #b8b8b8;
+        --soft: #f2eee8;
+        --teal: #05717d;
+        --gold: #f2b85f;
+        --red: #9a2d22;
+        --orange: #c7652a;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .poster {
+        width: 841mm;
+        height: 1189mm;
+        overflow: hidden;
+        background: var(--paper);
+        position: relative;
+      }
+
+      .header {
+        height: 151mm;
+        padding: 17mm 28mm 14mm;
+        display: grid;
+        grid-template-columns: 1fr 352mm;
+        align-items: center;
+        gap: 12mm;
+        color: white;
+        background: var(--teal);
+        border-bottom: 10mm solid var(--gold);
+      }
+
+      h1 {
+        margin: 0;
+        max-width: 690mm;
+        color: white;
+        font-size: 47pt;
+        line-height: 1.04;
+        font-weight: 800;
+      }
+
+      .subtitle {
+        margin: 6mm 0 0;
+        color: rgba(255, 255, 255, 0.95);
+        font-size: 24.5pt;
+        line-height: 1.14;
+        font-weight: 500;
+      }
+
+      .author {
+        margin: 8mm 0 0;
+        color: white;
+        font-size: 24pt;
+        line-height: 1.15;
+        font-weight: 800;
+      }
+
+      .institution {
+        margin: 3mm 0 0;
+        color: white;
+        font-size: 18.5pt;
+        line-height: 1.18;
+        font-weight: 700;
+      }
+
+      .logo {
+        justify-self: end;
+        width: 342mm;
+        max-height: 118mm;
+        height: auto;
+        object-fit: contain;
+        border-radius: 0;
+        background: transparent;
+        padding: 0;
+        filter: brightness(0) invert(1);
+      }
+
+      .content {
+        padding: 13mm 19mm 10mm;
+        display: grid;
+        gap: 7mm;
+      }
+
+      .box {
+        background: var(--box);
+        border: 1.35px solid var(--line);
+        padding: 7.5mm 8.5mm;
+      }
+
+      h2 {
+        margin: 0 0 4.5mm;
+        color: #383848;
+        font-size: 29.5pt;
+        line-height: 1.06;
+        text-align: center;
+        font-weight: 800;
+      }
+
+      h3 {
+        margin: 0 0 3mm;
+        color: var(--ink);
+        font-size: 22pt;
+        line-height: 1.08;
+        font-weight: 800;
+      }
+
+      p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 21.5pt;
+        line-height: 1.22;
+      }
+
+      ul {
+        margin: 4mm 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      li {
+        position: relative;
+        margin-top: 2.6mm;
+        padding-left: 8mm;
+        color: var(--muted);
+        font-size: 20.3pt;
+        line-height: 1.15;
+      }
+
+      li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 2.8mm;
+        width: 3mm;
+        height: 3mm;
+        border-radius: 50%;
+        background: var(--red);
+      }
+
+      .intro p {
+        max-width: 760mm;
+        margin: 0 auto;
+        text-align: center;
+        font-size: 24.2pt;
+        line-height: 1.2;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8mm;
+        align-items: start;
+      }
+
+      .column {
+        display: grid;
+        gap: 8mm;
+      }
+
+      .objective {
+        display: grid;
+        grid-template-columns: 1.05fr 1fr;
+        gap: 7mm;
+        align-items: start;
+      }
+
+      .rq-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4mm;
+      }
+
+      .rq {
+        min-height: 30mm;
+        padding: 4mm;
+        display: grid;
+        grid-template-columns: 12mm 1fr;
+        gap: 3.5mm;
+        align-items: center;
+        background: var(--soft);
+        border: 1.1px solid #d4ccc1;
+      }
+
+      .num {
+        width: 11mm;
+        height: 11mm;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        color: white;
+        background: var(--teal);
+        font-size: 13pt;
+        font-weight: 900;
+      }
+
+      .rq strong,
+      .step strong {
+        color: var(--ink);
+        font-size: 17.8pt;
+        line-height: 1.08;
+      }
+
+      .flow {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 4mm;
+        margin-top: 6mm;
+      }
+
+      .flow div {
+        min-height: 33mm;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 3mm;
+        background: var(--soft);
+        border: 1.1px solid #cfc7bd;
+        position: relative;
+      }
+
+      .flow div:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        right: -3.1mm;
+        top: 50%;
+        width: 4.7mm;
+        height: 4.7mm;
+        border-top: 2px solid var(--red);
+        border-right: 2px solid var(--red);
+        transform: translateY(-50%) rotate(45deg);
+        background: transparent;
+        z-index: 2;
+      }
+
+      .flow strong {
+        color: var(--ink);
+        font-size: 15.6pt;
+        line-height: 1.05;
+      }
+
+      .data-table {
+        display: grid;
+        grid-template-columns: 0.86fr 1.5fr;
+        border: 1.1px solid #d4ccc1;
+      }
+
+      .data-table div {
+        min-height: 14.4mm;
+        padding: 3mm 4mm;
+        border-bottom: 1.1px solid #e1d9cf;
+        color: var(--muted);
+        font-size: 16.8pt;
+        line-height: 1.1;
+      }
+
+      .data-table div:nth-child(odd) {
+        background: #f0ebe4;
+        color: var(--ink);
+        font-weight: 800;
+      }
+
+      .data-table div:nth-last-child(-n + 2) {
+        border-bottom: 0;
+      }
+
+      .method-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4mm;
+      }
+
+      .step {
+        min-height: 30mm;
+        display: grid;
+        grid-template-columns: 13mm 1fr;
+        gap: 4mm;
+        align-items: center;
+        padding: 4mm;
+        background: var(--soft);
+        border: 1.1px solid #d4ccc1;
+      }
+
+      .note {
+        margin-top: 4.5mm;
+        padding: 4mm 5mm;
+        border-left: 5mm solid var(--teal);
+        background: #edf5f5;
+        color: #263d40;
+        font-size: 19pt;
+        line-height: 1.16;
+        font-weight: 800;
+      }
+
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4mm;
+        margin-bottom: 5mm;
+      }
+
+      .metric {
+        padding: 4mm;
+        border: 1.1px solid #d5d0c8;
+        background: #fff;
+      }
+
+      .metric b {
+        display: block;
+        color: var(--red);
+        font-size: 38pt;
+        line-height: 1;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 2mm;
+        color: #3d3d3d;
+        font-size: 14pt;
+        font-weight: 800;
+        line-height: 1.08;
+      }
+
+      .eval-layout {
+        display: grid;
+        grid-template-columns: 1.02fr 0.98fr;
+        gap: 6mm;
+        align-items: start;
+      }
+
+      .figure {
+        border: 1.1px solid #c6c0b8;
+        background: white;
+        overflow: hidden;
+      }
+
+      .figure img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .roc {
+        height: 110mm;
+      }
+
+      .caption {
+        margin-top: 2.8mm;
+        color: #4b4b4b;
+        font-size: 16.5pt;
+        line-height: 1.12;
+        font-weight: 700;
+      }
+
+      .findings {
+        border-top: 8mm solid var(--red);
+      }
+
+      .finding {
+        display: grid;
+        grid-template-columns: 14mm 1fr;
+        gap: 4mm;
+        align-items: center;
+        padding: 4mm;
+        margin-top: 3.5mm;
+        background: #fff;
+        border: 1.1px solid #d9d1c7;
+      }
+
+      .finding .num {
+        background: var(--red);
+      }
+
+      .finding strong {
+        color: var(--ink);
+        font-size: 19pt;
+        line-height: 1.1;
+      }
+
+      .screenshot-grid {
+        display: grid;
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 5mm;
+        margin-top: 4.5mm;
+      }
+
+      .shot {
+        height: 142mm;
+        background: #090909;
+      }
+
+      .shot img {
+        object-fit: cover;
+      }
+
+      .map-shot img {
+        object-position: center 46%;
+      }
+
+      .country-shot img {
+        object-position: center top;
+      }
+
+      .dev-layout {
+        display: grid;
+        grid-template-columns: 0.92fr 1.08fr;
+        gap: 6mm;
+        align-items: start;
+      }
+
+      .corr-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3.5mm;
+        margin-top: 4mm;
+      }
+
+      .corr {
+        min-height: 25mm;
+        padding: 3.5mm;
+        border: 1.1px solid #d5d0c8;
+        background: #fff;
+      }
+
+      .corr b {
+        display: block;
+        color: var(--red);
+        font-size: 26pt;
+        line-height: 1;
+      }
+
+      .corr span {
+        display: block;
+        margin-top: 1.5mm;
+        color: #333;
+        font-size: 14pt;
+        line-height: 1.08;
+        font-weight: 800;
+      }
+
+      .harm {
+        height: 105mm;
+      }
+
+      .analytics-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7mm;
+        align-items: start;
+      }
+
+      .analytics-figure {
+        height: 88mm;
+      }
+
+      .outlier-grid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 4mm;
+        margin-top: 3.5mm;
+      }
+
+      .outlier {
+        min-height: 20mm;
+        padding: 4mm;
+        border: 1.1px solid #d5d0c8;
+        background: #fff;
+      }
+
+      .outlier b {
+        display: block;
+        color: var(--red);
+        font-size: 18pt;
+        line-height: 1.08;
+      }
+
+      .outlier span {
+        display: block;
+        margin-top: 1.5mm;
+        color: #444;
+        font-size: 13.5pt;
+        line-height: 1.08;
+        font-weight: 800;
+      }
+
+      .bottom-two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8mm;
+      }
+
+      .conclusion {
+        border-left: 7mm solid var(--teal);
+      }
+
+      .ack-inline {
+        margin-top: 5mm;
+        padding-top: 3mm;
+        border-top: 1.1px solid #d7d0c8;
+        color: #333;
+        font-size: 16.8pt;
+        line-height: 1.15;
+        font-weight: 700;
+      }
+
+      .conclusion-layout {
+        display: grid;
+        grid-template-columns: 1.18fr 1fr;
+        gap: 8mm;
+        align-items: start;
+      }
+
+      .conclusion h2 {
+        text-align: left;
+      }
+
+      .ack {
+        padding: 4mm 8mm;
+      }
+
+      .ack h2 {
+        margin-bottom: 2mm;
+        font-size: 23pt;
+        text-align: left;
+      }
+
+      .ack p {
+        font-size: 17.5pt;
+      }
+
+      .references-inline {
+        margin-top: 0;
+        padding-top: 0;
+        border-top: 0;
+      }
+
+      .references-inline .ref-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2.4mm;
+      }
+
+      .references-inline p {
+        color: #333;
+        font-size: 17.2pt;
+        line-height: 1.13;
+      }
+
+      .footer-band {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 8mm;
+        background: var(--teal);
+      }
+    </style>
+  </head>
+  <body>
+    <article class="poster" aria-label="A0 vertical academic research poster for Shushan Gevorgyan">
+      <header class="header">
+        <div>
+          <h1>Armed Conflict Forecasting, Media Signal Analysis, and Human Development Impact Assessment</h1>
+          <p class="subtitle">
+            An interpretable country-level system linking conflict-risk forecasting with broader human-development outcomes.
+          </p>
+          <p class="author">Shushan Gevorgyan</p>
+          <p class="institution">
+            American University of Armenia, College of Science and Engineering | Yerevan, Armenia | May 2026<br />
+            Supervisor: Gagik Khalafyan
+          </p>
+        </div>
+        <img class="logo" src="AUA_LOGO_NEW.png" alt="American University of Armenia logo" />
+      </header>
+
+      <main class="content">
+        <section class="box intro">
+          <h2>Introduction</h2>
+          <p>
+            Armed conflict is not only a fatality-counting problem. It affects schooling, health, income,
+            inequality, displacement pressure, and institutional fragility. This project connects conflict
+            forecasting with human-development interpretation so users can see where risk may intensify and
+            why that risk matters.
+          </p>
+        </section>
+
+        <section class="two-col">
+          <div class="column">
+            <section class="box">
+              <h2>Objective and Research Questions</h2>
+              <div class="objective">
+                <div>
+                  <p>
+                    Build a reproducible country-year forecasting system that estimates armed conflict risk,
+                    explains the main drivers, checks attacker plausibility, models spillover logic, and
+                    estimates short-run and long-run development consequences.
+                  </p>
+                  <div class="flow" aria-label="Main workflow">
+                    <div><strong>UCDP and GDELT Data</strong></div>
+                    <div><strong>Feature Engineering</strong></div>
+                    <div><strong>Staged Boosting Model</strong></div>
+                    <div><strong>Counterfactual Impact</strong></div>
+                    <div><strong>Dashboard Output</strong></div>
+                  </div>
+                </div>
+                <div class="rq-grid">
+                  <div class="rq"><span class="num">1</span><strong>What predicts country-year escalation?</strong></div>
+                  <div class="rq"><span class="num">2</span><strong>Who is the most plausible attacker?</strong></div>
+                  <div class="rq"><span class="num">3</span><strong>How can conflict propagate to connected countries?</strong></div>
+                  <div class="rq"><span class="num">4</span><strong>What are the development consequences?</strong></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="box">
+              <h2>Data Architecture</h2>
+              <div class="data-table">
+                <div>UCDP conflict layer</div><div>Organized violence, battle deaths, conflict type, intensity, incompatibility, and issue context.</div>
+                <div>GDELT media layer</div><div>Recent event categories, article volume, mention volume, tone, and live-warning context.</div>
+                <div>World Bank / UNDP</div><div>HDI, schooling, life expectancy, income, inequality, unemployment, and MDG proxy indicators.</div>
+                <div>Context builders</div><div>Governance, humanitarian, climate stress, regional pressure, and country metadata.</div>
+                <div>Unified panel</div><div>Country-year modelling frame with 136 columns and 120 selected forecast features.</div>
+                <div>Development panel</div><div>6,936 country-year rows across 13 indicator families, harmonized by country and year.</div>
+              </div>
+            </section>
+
+            <section class="box">
+              <h2>Methods and System Architecture</h2>
+              <div class="method-grid">
+                <div class="step"><span class="num">01</span><strong>Normalize country names and merge annual country-year records.</strong></div>
+                <div class="step"><span class="num">02</span><strong>Engineer lagged fatalities, persistence, escalation, media, and regional-pressure features.</strong></div>
+                <div class="step"><span class="num">03</span><strong>Train a staged boosting model for any conflict, armed conflict, and high intensity.</strong></div>
+                <div class="step"><span class="num">04</span><strong>Use classification probabilities and structure to estimate fatality magnitude.</strong></div>
+                <div class="step"><span class="num">05</span><strong>Validate 2025 forecasts against GDELT proxy conflict-event intensity.</strong></div>
+                <div class="step"><span class="num">06</span><strong>Run guarded no-war counterfactuals for broader development impacts.</strong></div>
+              </div>
+              <p class="note">
+                The full pipeline is modular and dockerized, supporting reproducible data processing, model training,
+                analytics export, and dashboard deployment.
+              </p>
+            </section>
+
+            <section class="box">
+              <h2>Models and Evaluation</h2>
+              <div class="metrics">
+                <div class="metric"><b>0.962</b><span>Any-conflict AUC</span></div>
+                <div class="metric"><b>0.975</b><span>Armed-conflict AUC</span></div>
+                <div class="metric"><b>0.934</b><span>High-intensity AUC</span></div>
+                <div class="metric"><b>0.778</b><span>Mean F1 score</span></div>
+              </div>
+              <div class="eval-layout">
+                <div>
+                  <div class="figure roc">
+                    <img src="poster_assets/final/roc_curves.pdf.png" alt="ROC curves for conflict-state classification models" />
+                  </div>
+                  <p class="caption">Conflict-state classification is strong; exact annual fatality magnitude remains the hardest target.</p>
+                </div>
+                <div>
+                  <h3>Proxy Validation for 2025</h3>
+                  <div class="metrics" style="grid-template-columns: 1fr; gap: 3mm; margin-bottom: 4mm;">
+                    <div class="metric"><b>0.418</b><span>Pearson r with logged conflict-event intensity</span></div>
+                    <div class="metric"><b>0.445</b><span>Pearson r with logged material-conflict events</span></div>
+                    <div class="metric"><b>0.496</b><span>Pearson r with logged mass-violence events</span></div>
+                  </div>
+                  <p class="caption">
+                    These are interim reality checks until finalized UCDP annual truth is available beyond 2024.
+                  </p>
+                </div>
+              </div>
+              <p class="note">
+                Poster interpretation: the model is strongest as a risk-state engine and decision-support signal,
+                not as a deterministic annual-deaths predictor.
+              </p>
+            </section>
+          </div>
+
+          <div class="column">
+            <section class="box findings">
+              <h2>Key Findings</h2>
+              <div class="finding"><span class="num">1</span><strong>The staged boosting architecture achieved AUC values from 0.934 to 0.975 across conflict-state tasks.</strong></div>
+              <div class="finding"><span class="num">2</span><strong>Fatality regression remained weak, confirming that annual deaths are noisier than risk-state classification.</strong></div>
+              <div class="finding"><span class="num">3</span><strong>Higher conflict burden is associated with lower HDI, lower schooling, lower income, and higher inequality.</strong></div>
+              <div class="finding"><span class="num">4</span><strong>The guarded counterfactual module identifies large long-run development harms in Libya, Syria, Ukraine, and Burkina Faso.</strong></div>
+              <div class="finding"><span class="num">5</span><strong>The dashboard exposes maps, country narratives, attacker plausibility, spillovers, and development-impact explanations.</strong></div>
+            </section>
+
+            <section class="box">
+              <h2>Dashboard and Explainability</h2>
+              <p>
+                The frontend turns model outputs into an interactive analytical interface with global risk maps,
+                country-focused explanations, attacker logic, spillover evidence, confidence notes, and development impacts.
+              </p>
+              <div class="screenshot-grid">
+                <div>
+                  <div class="figure shot map-shot">
+                    <img src="archive/generated_artifacts/figure_duplicates/main.png" alt="Main dashboard global risk map" />
+                  </div>
+                  <p class="caption">Main dashboard: annual conflict-risk map and selected-country summary.</p>
+                </div>
+                <div>
+                  <div class="figure shot country-shot">
+                    <img src="archive/generated_artifacts/figure_duplicates/country.png" alt="Country insight dashboard page" />
+                  </div>
+                  <p class="caption">Country page: risk drivers, attacker logic, confidence, and MDG impact panels.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="box">
+              <h2>Human Development Impact</h2>
+              <div class="dev-layout">
+                <div>
+                  <p>
+                    The impact layer compares observed or forecasted conflict exposure with guarded no-war
+                    counterfactual baselines. Estimates are conservative: they require enough pre-war observations,
+                    sustained conflict exposure, and indicator-specific plausibility checks.
+                  </p>
+                  <div class="corr-grid">
+                    <div class="corr"><b>-0.247</b><span>GNI per capita PPP vs. conflict intensity</span></div>
+                    <div class="corr"><b>-0.220</b><span>Mean years of schooling vs. conflict intensity</span></div>
+                    <div class="corr"><b>-0.208</b><span>GDP per capita vs. conflict intensity</span></div>
+                    <div class="corr"><b>-0.166</b><span>HDI vs. conflict intensity</span></div>
+                    <div class="corr"><b>+0.192</b><span>Gender inequality vs. conflict intensity</span></div>
+                    <div class="corr"><b>+0.154</b><span>HDI loss due to inequality vs. conflict intensity</span></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="figure harm">
+                    <img src="poster_assets/final/broader_harms.pdf.png" alt="Broader development harms chart" />
+                  </div>
+                  <p class="caption">Largest broader-development harm deltas are concentrated in income, life expectancy, schooling, and HDI.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="bottom-two">
+              <div class="box">
+                <h2>Interpretability</h2>
+                <ul>
+                  <li>Risk drivers are surfaced through model and dashboard explanations.</li>
+                  <li>Attacker estimates use directional dyadic and regional plausibility logic.</li>
+                  <li>Spillovers use connected-country evidence rather than broad region alone.</li>
+                  <li>War and no-war development pathways are kept conceptually separate.</li>
+                </ul>
+              </div>
+              <div class="box">
+                <h2>Limitations</h2>
+                <ul>
+                  <li>Forecasts are probabilistic signals, not certain predictions.</li>
+                  <li>GDELT is media-derived and sensitive to reporting intensity.</li>
+                  <li>Counterfactual impacts are conservative scenario estimates, not causal proof.</li>
+                  <li>The annual panel captures structural trends better than seasonal shocks.</li>
+                </ul>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="box">
+          <h2>Extended Analytics Results</h2>
+          <div class="analytics-layout">
+            <div>
+              <div class="figure analytics-figure">
+                <img src="poster_assets/final/corr_heatmap.pdf.png" alt="Correlation heatmap between conflict intensity and development indicators" />
+              </div>
+              <p class="caption">
+                Conflict burden is associated with weaker development resilience: lower HDI, schooling, and income,
+                and higher inequality-related measures.
+              </p>
+            </div>
+            <div>
+              <div class="figure analytics-figure">
+                <img src="poster_assets/final/regional_income_pressure.pdf.png" alt="Regional and income-group conflict pressure charts" />
+              </div>
+              <p class="caption">
+                Recent average conflict burden is highest in MENA / Afghanistan-Pakistan and Sub-Saharan Africa,
+                and declines sharply with income group.
+              </p>
+            </div>
+          </div>
+          <div class="outlier-grid">
+            <div class="outlier"><b>Israel 2023-2024</b><span>Sharp conflict shock above structural profile.</span></div>
+            <div class="outlier"><b>Yemen 2015 / 2020-2021</b><span>Severe sustained conflict exposure.</span></div>
+            <div class="outlier"><b>Rwanda 1994</b><span>Extreme outlier in annual violence.</span></div>
+            <div class="outlier"><b>Ukraine 2022-2023</b><span>High conflict burden after escalation.</span></div>
+            <div class="outlier"><b>Kuwait 1990</b><span>Acute conflict shock case.</span></div>
+          </div>
+        </section>
+
+        <section class="box conclusion">
+          <div class="conclusion-layout">
+            <div>
+              <h2>Conclusion</h2>
+              <p>
+                This project shows that armed conflict forecasting is most useful when treated as a human-development
+                problem as well as a security problem. By combining UCDP conflict history, GDELT media signals,
+                development indicators, staged machine learning, guarded counterfactuals, and an explainable dashboard,
+                the system helps users explore where risk may emerge and what that risk means for health, education,
+                income, inequality, and resilience.
+              </p>
+              <p class="ack-inline">
+                Acknowledgments: American University of Armenia, Supervisor Gagik Khalafyan, open data providers,
+                and the open-source research community.
+              </p>
+            </div>
+            <div class="references-inline">
+              <h2>References</h2>
+              <div class="ref-grid">
+                <p>[1] S. Gates, H. Hegre, H. M. Nygard, and H. Strand, ``Development Consequences of Armed Conflict,'' <em>World Development</em>, vol. 40, no. 9, pp. 1713-1722, 2012.</p>
+                <p>[2] K. Leetaru and P. A. Schrodt, ``GDELT: Global Data on Events, Location, and Tone,'' 2013. [Online]. Available: https://www.gdeltproject.org/</p>
+                <p>[3] World Bank, ``World Development Indicators,'' 2024. [Online]. Available: https://data.worldbank.org/</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <div class="footer-band" aria-hidden="true"></div>
+    </article>
+  </body>
+</html>

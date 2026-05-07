@@ -1,0 +1,13 @@
+{
+  "MAE": 913.3326491987673,
+  "RMSE": 8269.085325711847,
+  "WAPE": 0.9219757009998752,
+  "sMAPE": 1.6742144225412037,
+  "MASE": 12.5672229761507,
+  "n_forecasts": 980,
+  "n_countries": 196,
+  "best_model_name": "extra_trees",
+  "best_model_family": "extra_trees",
+  "best_model_params": "{\"max_depth\": null, \"max_features\": \"sqrt\", \"min_samples_leaf\": 2, \"n_estimators\": 500, \"n_jobs\": -1, \"random_state\": 42}",
+  "feature_count": 120
+}

@@ -1,0 +1,51 @@
+name: capstone-conflict-dashboard
+
+x-app-base: &app-base
+  build:
+    context: .
+    dockerfile: Dockerfile
+  image: capstone-conflict-dashboard:latest
+  working_dir: /app
+  environment:
+    PYTHONDONTWRITEBYTECODE: "1"
+    PYTHONUNBUFFERED: "1"
+    PYTHONPATH: /app
+
+services:
+  dashboard:
+    <<: *app-base
+    command: ["sh", "./scripts/start_dashboard.sh"]
+    ports:
+      # Publish the container's internal port 8000 on an automatically
+      # available localhost port. This avoids startup failures when a local
+      # process is already using host port 8000.
+      - "${DASHBOARD_BIND:-127.0.0.1}::8000"
+    volumes:
+      - .:/app:ro
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/frontend/index_enhanced.html', timeout=5)"
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  pipeline:
+    <<: *app-base
+    profiles: ["pipeline"]
+    command: ["python", "-m", "war_impact.main"]
+    volumes:
+      - .:/app
+
+  dashboard-data:
+    <<: *app-base
+    profiles: ["pipeline"]
+    command: ["python", "-m", "war_impact.build_dashboard_data", "--data-dir", "/app/data"]
+    volumes:
+      - .:/app

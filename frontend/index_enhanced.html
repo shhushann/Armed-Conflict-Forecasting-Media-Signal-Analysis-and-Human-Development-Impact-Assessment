@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conflict Forecast Intelligence Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles_enhanced.css?v=20260430-main-triage" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="#intro">Conflict Forecast</a>
+        <nav class="top-nav" aria-label="Primary navigation">
+          <a href="../index.html">Home</a>
+          <a href="#dashboard" aria-current="page">Dashboard</a>
+          <a href="./country.html">Country Insights</a>
+          <a href="./rankings.html">Rankings</a>
+          <a href="./mdgs.html">MDGs</a>
+          <a href="../plots/final/index.html">Plots</a>
+          <a href="../FULL_PROJECT_DOCUMENTATION.md">Documentation</a>
+        </nav>
+      </header>
+
+      <section class="intro-hero" id="intro">
+        <div class="intro-overlay">
+          <div class="intro-content">
+            <p class="eyebrow">Conflict Forecasting & Human Impact Analysis</p>
+            <h1>Armed Conflict Risk Forecasting Dashboard</h1>
+            <p class="intro-lede">
+              A country-level research dashboard for monitoring conflict risk, likely attacker pathways,
+              regional spillovers, recent warning signals, and human-development impact scenarios.
+            </p>
+            <div class="intro-actions">
+              <a href="#dashboard" class="intro-button primary">Explore Dashboard</a>
+              <a href="./country.html" class="intro-button">View Country Insights</a>
+              <a href="../FULL_PROJECT_DOCUMENTATION.md" class="intro-button">Read Methodology / Documentation</a>
+            </div>
+          </div>
+
+          <section class="intro-briefing" aria-label="What this dashboard does">
+            <div class="section-kicker">What this dashboard does</div>
+            <div class="intro-briefing-grid">
+              <article>
+                <span>01</span>
+                <h2>Conflict Risk Forecasting</h2>
+                <p>Scores country-year exposure using historical conflict structure, recent signals, and model probabilities.</p>
+              </article>
+              <article>
+                <span>02</span>
+                <h2>Attacker Likelihood</h2>
+                <p>Ranks plausible attackers from dyadic history, recency, signal strength, and power-plausibility filters.</p>
+              </article>
+              <article>
+                <span>03</span>
+                <h2>Regional Spillovers</h2>
+                <p>Shows where border, humanitarian, security, and attacker-link channels raise neighboring risk.</p>
+              </article>
+              <article>
+                <span>04</span>
+                <h2>MDG Impact</h2>
+                <p>Compares war and no-war development scenarios for poverty, education, health, water, and partnership outcomes.</p>
+              </article>
+              <article>
+                <span>05</span>
+                <h2>Recent Conflict Signals</h2>
+                <p>Summarizes recent GDELT and reported-fatality evidence without overloading the main view.</p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <header class="hero dashboard-hero" id="dashboard">
+        <div>
+          <p class="eyebrow">Analytical Overview</p>
+          <h1>Global Risk Map and Country Triage</h1>
+          <p class="hero-copy">
+            Use the map, year selector, search, and high-risk list to identify countries for deeper review.
+            Detailed reasoning is available in expandable panels and on the full country insight page.
+          </p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-label">Model</span>
+            <strong id="selected-model">Enhanced</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Period</span>
+            <strong id="selected-year-label">2026</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Countries</span>
+            <strong id="country-count">-</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Spillovers</span>
+            <strong id="contagion-toggle">ON</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="control-bar" aria-label="Dashboard controls">
+        <label class="control-group">
+          <input type="checkbox" id="contagion-checkbox" checked /> Include regional spillover effects
+        </label>
+        <label class="control-group">
+          <input type="checkbox" id="weak-spillover-checkbox" /> Show weak spillovers
+        </label>
+        <div class="control-group year-control" aria-label="Forecast years">
+          <span>Forecast Years</span>
+          <div id="year-buttons" class="year-buttons"></div>
+          <button id="full-horizon-button" class="horizon-button" type="button">Full horizon</button>
+        </div>
+        <label class="control-group country-search-control">
+          <span>Country Search</span>
+          <input id="country-search" type="text" list="country-options" placeholder="Search countries..." />
+          <datalist id="country-options"></datalist>
+        </label>
+      </section>
+
+      <section class="feature-guide" aria-label="Dashboard feature guide">
+        <details class="guide-toggle">
+          <summary>How to read the forecast</summary>
+          <div class="guide-body">
+            <p>
+              Risk score combines the trained conflict model, recent warning pressure, historical conflict presence,
+              intensity probabilities, and regional spillover effects. Higher values mean higher estimated conflict
+              exposure for the selected forecast period.
+            </p>
+            <div class="feature-grid">
+              <article>
+                <h3>Fatalities Used in Risk</h3>
+                <p>Shows the fatality count used in the visible dashboard view. Reported overlays are labeled separately from model baselines.</p>
+              </article>
+              <article>
+                <h3>Attacker Likelihood</h3>
+                <p>Ranks likely attacker countries after historical, recency, signal-strength, and plausibility checks.</p>
+              </article>
+              <article>
+                <h3>Regional Spillover</h3>
+                <p>Highlights material links; same-region background alone is treated as weak supporting context.</p>
+              </article>
+              <article>
+                <h3>MDG Impact</h3>
+                <p>Shows war-vs-no-war human-development deltas with significance thresholds for each goal.</p>
+              </article>
+              <article>
+                <h3>Recent Events</h3>
+                <p>Filters recent event bundles for conflict-relevant military, escalation, protest, humanitarian, and negotiation signals.</p>
+              </article>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <main class="dashboard-grid-enhanced">
+        <section class="panel map-panel wide">
+          <div class="panel-head map-head">
+            <div>
+              <h2>World Risk Map</h2>
+              <p>Hover to inspect risk and fatalities. Click a country to update the summary and open detailed analysis.</p>
+            </div>
+            <div class="map-legend" aria-label="Risk legend">
+              <span><i class="risk-low"></i>Lower</span>
+              <span><i class="risk-med"></i>Elevated</span>
+              <span><i class="risk-high"></i>High</span>
+              <span><i class="risk-critical"></i>Critical</span>
+            </div>
+          </div>
+          <div class="map-shell">
+            <div id="world-map" class="chart-frame"></div>
+            <aside id="map-summary-card" class="map-summary-card" aria-live="polite">
+              <span class="summary-label">Selected country</span>
+              <h3 id="map-summary-title">Loading...</h3>
+              <p id="map-summary-body">Click a country on the map to inspect the forecast.</p>
+              <div class="map-summary-metrics">
+                <span>Risk <strong id="map-summary-risk">-</strong></span>
+                <span>Fatalities <strong id="map-summary-deaths">-</strong></span>
+              </div>
+              <a id="map-open-country-insight" class="inline-action" href="./country.html">Open full country insight</a>
+            </aside>
+          </div>
+        </section>
+
+        <section class="panel rankings-panel">
+          <div class="panel-head panel-head-action">
+            <div>
+              <h2>Top 3 High-Risk Countries</h2>
+              <p>Quick triage for the selected period. Full annual tables live on the rankings page.</p>
+            </div>
+            <a class="inline-action secondary-action" href="./rankings.html">Open rankings</a>
+          </div>
+          <div id="risk-ranking-list" class="ranking-list"></div>
+        </section>
+
+        <section class="panel analytics-panel wide">
+          <div class="panel-head">
+            <h2>Broader Development Findings</h2>
+            <p>Historical relationships between conflict pressure and HDI, schooling, income, inequality, and resilience indicators.</p>
+          </div>
+          <div class="analytics-grid">
+            <article class="analytics-card">
+              <h3>Strongest Development Links</h3>
+              <div id="analytics-correlation-list" class="analytics-list">
+                <p class="placeholder">Loading analytics findings...</p>
+              </div>
+            </article>
+            <article class="analytics-card">
+              <h3>Highest-Pressure Regions</h3>
+              <div id="analytics-region-list" class="analytics-list">
+                <p class="placeholder">Loading analytics findings...</p>
+              </div>
+            </article>
+            <article class="analytics-card">
+              <h3>Conflict vs Resilience Balance</h3>
+              <div id="analytics-balance-list" class="analytics-list">
+                <p class="placeholder">Loading analytics findings...</p>
+              </div>
+            </article>
+            <article class="analytics-card">
+              <h3>Beyond-MDG Harms</h3>
+              <div id="analytics-impact-list" class="analytics-list">
+                <p class="placeholder">Loading analytics findings...</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel detail-panel">
+          <div class="panel-head">
+            <h2>Selected-Country Summary</h2>
+            <p id="country-subtitle">Select a country from the map</p>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-box">
+              <span>Risk Score</span>
+              <strong id="risk-score-value">-</strong>
+              <small id="risk-score-change"></small>
+            </div>
+            <div class="stat-box">
+              <span>Fatalities Used</span>
+              <strong id="predicted-deaths-value">-</strong>
+              <small id="death-model-note"></small>
+            </div>
+            <div class="stat-box">
+              <span>Model Baseline</span>
+              <strong id="predicted-deaths-spillover">-</strong>
+              <small id="death-data-basis"></small>
+            </div>
+            <div class="stat-box">
+              <span>Live Warning</span>
+              <strong id="live-warning-value">-</strong>
+            </div>
+          </div>
+
+          <div class="narrative-box summary-box">
+            <h3>Short Summary</h3>
+            <p id="narrative-summary-text">No country selected.</p>
+            <a id="open-country-insight" class="inline-action" href="./country.html">Open full country insight</a>
+          </div>
+
+          <details class="explain-toggle">
+            <summary>Why this prediction?</summary>
+            <div class="narrative-box detail-box">
+              <p id="narrative-text">No narrative available.</p>
+              <div id="risk-drivers-list" class="detail-list"></div>
+              <p id="attacker-explanation-text"></p>
+              <p id="spillover-explanation-text"></p>
+            </div>
+          </details>
+
+          <details class="explain-toggle">
+            <summary>Data quality and context notes</summary>
+            <div class="narrative-box detail-box">
+              <p id="country-context-text"></p>
+              <p id="confidence-text"></p>
+              <p id="validation-note-text"></p>
+              <p id="news-summary-text"></p>
+            </div>
+          </details>
+        </section>
+
+        <section class="panel attack-panel">
+          <div class="panel-head">
+            <h2 id="selected-country-title">Attacker Snapshot</h2>
+            <p id="selected-country-subtitle">Top candidates only. Open the country page for full reasoning.</p>
+          </div>
+          <div class="attack-content">
+            <div id="attack-predictions" class="attack-list">
+              <p class="placeholder">No country selected</p>
+            </div>
+            <details id="conflict-details" class="conflict-details hidden">
+              <summary>View conflict issue details</summary>
+              <h3>Predicted Conflict</h3>
+              <div class="conflict-info">
+                <span class="info-label">Type:</span>
+                <span id="conflict-type">-</span>
+              </div>
+              <div class="conflict-info">
+                <span class="info-label">Intensity:</span>
+                <span id="conflict-intensity">-</span>
+              </div>
+              <div class="conflict-info">
+                <span class="info-label">Root Issues:</span>
+                <span id="conflict-issues">-</span>
+              </div>
+            </details>
+          </div>
+        </section>
+
+        <section class="panel spillover-panel">
+          <div class="panel-head">
+            <h2>Spillover Snapshot</h2>
+            <p>Top visible links only. Weak links are hidden by default.</p>
+          </div>
+          <div id="spillover-list" class="spillover-content">
+            <p class="placeholder">Select a country to see spillover effects</p>
+          </div>
+        </section>
+
+        <section class="panel timeline-panel wide" id="forecasts">
+          <div class="panel-head">
+            <h2>Risk Trajectory</h2>
+            <p>Country risk score across available forecast years.</p>
+          </div>
+          <div id="timeline-chart" class="chart-frame"></div>
+        </section>
+
+        <section class="panel mdg-panel wide" id="mdgs-overview">
+          <div class="panel-head">
+            <h2>Human Development at Risk</h2>
+            <p>Short MDG impact labels stay visible; detailed war-vs-no-war logic opens on demand.</p>
+          </div>
+
+          <div class="mdg-grid">
+            <div class="mdg-card">
+              <h3>MDG 1: Poverty</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Rate</div>
+                <div class="metric-value" id="mdg1-current">-</div>
+                <div class="metric-range">Range: 0-60%</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg1-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg1-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 2: Education</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Enrollment</div>
+                <div class="metric-value" id="mdg2-current">-</div>
+                <div class="metric-range">Range: 40-95%</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg2-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg2-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 3: Gender Equality</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Female Workforce</div>
+                <div class="metric-value" id="mdg3-current">-</div>
+                <div class="metric-range">Range: 15-50%</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg3-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg3-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 4: Child Health</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Child Mortality</div>
+                <div class="metric-value" id="mdg4-current">-</div>
+                <div class="metric-range">Range: 5-120/1000</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg4-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg4-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 5: Maternal Health</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Maternal Mortality</div>
+                <div class="metric-value" id="mdg5-current">-</div>
+                <div class="metric-range">Range: 40-1000/100k</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg5-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg5-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 6: Disease Control</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current HIV Prevalence</div>
+                <div class="metric-value" id="mdg6-current">-</div>
+                <div class="metric-range">Range: 0-15%</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg6-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg6-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 7: Water & Environment</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current Water Access</div>
+                <div class="metric-value" id="mdg7-current">-</div>
+                <div class="metric-range">Range: 40-98%</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg7-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg7-reason"></div>
+            </div>
+
+            <div class="mdg-card">
+              <h3>MDG 8: Global Partnership</h3>
+              <div class="mdg-metric">
+                <div class="metric-label">Current ODA Received</div>
+                <div class="metric-value" id="mdg8-current">-</div>
+                <div class="metric-range">Range: 0-20% of GNI</div>
+              </div>
+              <div class="mdg-metric">
+                <div class="metric-label">Projected Impact</div>
+                <div class="metric-value forecast" id="mdg8-impact">-</div>
+              </div>
+              <div class="mdg-impact-reason" id="mdg8-reason"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel events-panel wide">
+          <div class="panel-head">
+            <h2>Recent Conflict-Related Signals</h2>
+            <p>Latest country-specific conflict event bundles and verified fatality sources.</p>
+          </div>
+          <div id="article-list" class="detail-list"></div>
+        </section>
+      </main>
+
+      <footer class="dashboard-footer">
+        <p>War Impact Forecast Dashboard | Data: UCDP, GDELT, World Bank | Model: Regime-switching ensemble with regional contagion</p>
+        <p>Last updated: April 2026 | Landing/header images: <code>background.png</code>, <code>background0.png</code> | Predictions are probabilistic estimates, not event guarantees.</p>
+      </footer>
+    </div>
+
+    <script src="./app_enhanced.js?v=20260430-main-triage"></script>
+  </body>
+</html>

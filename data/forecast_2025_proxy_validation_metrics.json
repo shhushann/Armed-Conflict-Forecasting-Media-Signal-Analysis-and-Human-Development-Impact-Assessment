@@ -1,0 +1,15 @@
+{
+  "model": "boosting",
+  "n_countries": 175,
+  "pearson_log_conflict_events": 0.41800683665401767,
+  "spearman_log_conflict_events": 0.41308121223867167,
+  "pearson_log_material_conflict_events": 0.44527848650532303,
+  "pearson_log_mass_violence_events": 0.49614027546945483,
+  "top20_overlap_conflict_events": 8,
+  "pearson_conflict_probability_vs_log_conflict_events": 0.4323133593874408,
+  "top20_overlap_conflict_probability": 6,
+  "pearson_armed_conflict_probability_vs_log_conflict_events": 0.3550597400117434,
+  "spearman_armed_conflict_probability_vs_log_conflict_events": 0.35680623294633695,
+  "pearson_armed_conflict_probability_vs_log_mass_violence": 0.4187088371755584,
+  "top20_overlap_armed_conflict_probability": 6
+}

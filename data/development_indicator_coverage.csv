@@ -1,0 +1,14 @@
+column,label,source,non_null_rows,countries_with_data,first_year,last_year
+dev_hdi,Human Development Index,UNDP HDR,5715,179,1990,2024
+dev_inequality_adjusted_hdi,Inequality-adjusted Human Development Index,UNDP HDR,2166,158,2010,2024
+dev_hdi_loss_pct,Human Development Index loss due to inequality (%),UNDP HDR,2166,158,2010,2024
+dev_life_expectancy_years,Life expectancy at birth (years),UNDP HDR,6252,181,1990,2024
+dev_expected_years_schooling,Expected years of schooling,UNDP HDR,6038,181,1990,2024
+dev_mean_years_schooling,Mean years of schooling,UNDP HDR,5831,179,1990,2024
+dev_gni_per_capita_ppp,GNI per capita (2017 PPP $),UNDP HDR,6144,179,1990,2024
+dev_gender_inequality_index,Gender Inequality Index,UNDP HDR,4601,161,1990,2024
+dev_inequality_coefficient,Human development inequality coefficient,UNDP HDR,2166,158,2010,2024
+dev_gdp_per_capita_usd,GDP per capita (current US$),World Bank,6332,181,1989,2024
+dev_gdp_per_capita_growth_pct,GDP per capita growth (annual %),World Bank,6301,181,1989,2024
+dev_unemployment_total_pct,"Unemployment, total (% of labor force)",World Bank,5654,168,1991,2024
+dev_gini_index,Gini index,World Bank,2840,161,1989,2024

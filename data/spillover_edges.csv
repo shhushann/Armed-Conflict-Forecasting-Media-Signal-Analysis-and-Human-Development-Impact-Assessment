@@ -1,0 +1,999 @@
+source_country,source_iso3_code,source_cow_code,target_country,target_iso3_code,target_cow_code,conttype,edge_category,geographic_weight,hard_geographic_edge,default_display_edge,source_dataset,reference_period,notes
+Afghanistan,AFG,700,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AFG system entry
+Afghanistan,AFG,700,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AFG system entry
+Afghanistan,AFG,700,Pakistan,PAK,770,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+Afghanistan,AFG,700,Tajikistan,TJK,702,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ system entry
+Afghanistan,AFG,700,Turkmenistan,TKM,701,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM system entry
+Afghanistan,AFG,700,Uzbekistan,UZB,704,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UZB system entry
+Albania,ALB,339,Croatia,HRV,344,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with CRO system entry
+Albania,ALB,339,Greece,GRC,350,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after ITA occupation of ALB ends
+Albania,ALB,339,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Strait of Otranto; resumes after ITA occupation of ALB ends
+Albania,ALB,339,Kosovo,XKX,347,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Albania,ALB,339,Malta,MLT,338,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean and Ionian Seas; begins with MLT system entry
+Albania,ALB,339,Montenegro,MNE,341,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Albania,ALB,339,North Macedonia,MKD,343,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+Algeria,DZA,615,France,FRA,220,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ALG system entry
+Algeria,DZA,615,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sardinia); begins with ALG system entry
+Algeria,DZA,615,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Algeria,DZA,615,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Algeria,DZA,615,Mauritania,MRT,435,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Algeria,DZA,615,Morocco,MAR,600,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Algeria,DZA,615,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Algeria,DZA,615,Spain,ESP,230,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ALG system entry
+Algeria,DZA,615,Tunisia,TUN,616,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Andorra,AND,232,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AND system entry
+Andorra,AND,232,Spain,ESP,230,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AND system entry
+Angola,AGO,540,Congo,COG,484,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+Angola,AGO,540,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+Angola,AGO,540,Gabon,GAB,481,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with ANG system entry
+Angola,AGO,540,Namibia,NAM,565,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Angola,AGO,540,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+Argentina,ARG,160,Bolivia,BOL,145,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Argentina,ARG,160,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ARG system entry (ARG territory between URU and PAR bordered BRA)
+Argentina,ARG,160,Chile,CHL,155,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ARG system entry
+Argentina,ARG,160,Paraguay,PRY,150,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Argentina,ARG,160,Uruguay,URY,165,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with URU system entry
+Armenia,ARM,371,Azerbaijan,AZE,373,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Armenia,ARM,371,Georgia,GEO,372,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Armenia,ARM,371,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Armenia,ARM,371,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Australia,AUS,900,East Timor,TLS,860,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Timor Sea; begins with ETM system entry
+Australia,AUS,900,Indonesia,IDN,850,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Arafura Sea (through Irian Jaya); begins with INS acquisition of West Irian
+Australia,AUS,900,Papua New Guinea,PNG,910,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Torres Strait; begins with PNG system entry
+Austria,AUT,305,Czech Republic,CZE,316,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Austria,AUT,305,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Austria,AUT,305,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with AUS system reentry
+Austria,AUT,305,Italy,ITA,325,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with AUS system reentry
+Austria,AUT,305,Liechtenstein,LIE,223,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIE system entry
+Austria,AUT,305,Slovakia,SVK,317,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Austria,AUT,305,Slovenia,SVN,349,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Austria,AUT,305,Switzerland,CHE,225,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes when AUS rejoins system
+Azerbaijan,AZE,373,Armenia,ARM,371,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Azerbaijan,AZE,373,Georgia,GEO,372,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Azerbaijan,AZE,373,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Azerbaijan,AZE,373,Kazakhstan,KAZ,705,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with dissolution of RUS
+Azerbaijan,AZE,373,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AZE system entry
+Azerbaijan,AZE,373,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Azerbaijan,AZE,373,Turkmenistan,TKM,701,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with dissolution of RUS
+Bahamas,BHS,31,Cuba,CUB,40,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Bahamas,BHS,31,Dominican Republic,DOM,42,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Bahamas,BHS,31,Haiti,HTI,41,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Bahamas,BHS,31,Jamaica,JAM,51,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage (closest=Great Inagua); begins with BHM system entry
+Bahamas,BHS,31,United States of America,USA,2,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Florida-Bimini); begins with BHM system entry
+Bahrain,BHR,692,Iran,IRN,630,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Bahrain,BHR,692,Iraq,IRQ,645,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Bahrain,BHR,692,Kuwait,KWT,690,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Bahrain,BHR,692,Oman,OMN,698,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Bahrain,BHR,692,Qatar,QAT,694,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Bahrain; begins with QAT system entry
+Bahrain,BHR,692,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Becomes land border with opening of King Fahd Causeway (25 km bridge across Gulf of Bahrain)
+Bahrain,BHR,692,United Arab Emirates,ARE,696,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with UAE system entry
+Bangladesh,BGD,771,India,IND,750,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BNG system entry
+Barbados,BRB,53,Dominica,DMA,54,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with DMA system entry
+Barbados,BRB,53,Grenada,GRD,55,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GRN system entry
+Barbados,BRB,53,Guyana,GUY,110,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with BAR system entry
+Barbados,BRB,53,Saint Lucia,LCA,56,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SLU system entry
+Barbados,BRB,53,Saint Vincent and the Grenadines,VCT,57,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SVG system entry
+Barbados,BRB,53,Trinidad and Tobago,TTO,52,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with BAR system entry
+Barbados,BRB,53,Venezuela,VEN,101,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea/Atlantic Ocean; begins with BAR system entry
+Belarus,BLR,370,Latvia,LVA,367,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Belarus,BLR,370,Lithuania,LTU,368,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Belarus,BLR,370,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Belarus,BLR,370,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Belarus,BLR,370,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Belgium,BEL,211,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of BEL ends
+Belgium,BEL,211,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of BEL ends
+Belgium,BEL,211,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Belgium,BEL,211,Luxembourg,LUX,212,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of BEL ends
+Belgium,BEL,211,Netherlands,NLD,210,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NTH/BEL ends
+Belgium,BEL,211,United Kingdom,GBR,200,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of BEL ends
+Belize,BLZ,80,Cuba,CUB,40,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with BLZ system entry
+Belize,BLZ,80,Guatemala,GTM,90,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLZ system entry
+Belize,BLZ,80,Honduras,HND,91,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Honduras; begins with BLZ system entry
+Belize,BLZ,80,Mexico,MEX,70,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLZ system entry
+Benin,BEN,434,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Benin,BEN,434,Ghana,GHA,452,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with BEN system entry
+Benin,BEN,434,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Benin,BEN,434,Nigeria,NGA,475,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIG system entry
+Benin,BEN,434,Togo,TGO,461,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BEN system entry
+Bhutan,BTN,760,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BHU system entry
+Bhutan,BTN,760,India,IND,750,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BHU system entry
+Bolivia,BOL,145,Argentina,ARG,160,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Bolivia,BOL,145,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Bolivia,BOL,145,Chile,CHL,155,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Bolivia,BOL,145,Paraguay,PRY,150,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Bolivia,BOL,145,Peru,PER,135,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Bosnia-Herzegovina,BIH,346,Croatia,HRV,344,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOS system entry
+Bosnia-Herzegovina,BIH,346,Montenegro,MNE,341,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Botswana,BWA,571,Namibia,NAM,565,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Botswana,BWA,571,South Africa,ZAF,560,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOT system entry
+Botswana,BWA,571,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOT system entry
+Brazil,BRA,140,Argentina,ARG,160,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ARG system entry (ARG territory between URU and PAR bordered BRA)
+Brazil,BRA,140,Bolivia,BOL,145,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Brazil,BRA,140,Colombia,COL,100,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COL system entry
+Brazil,BRA,140,Guyana,GUY,110,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUY system entry
+Brazil,BRA,140,Paraguay,PRY,150,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Brazil,BRA,140,Peru,PER,135,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PER system entry
+Brazil,BRA,140,Suriname,SUR,115,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUR system entry
+Brazil,BRA,140,Uruguay,URY,165,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with URU system entry
+Brazil,BRA,140,Venezuela,VEN,101,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with VEN system entry
+Brunei,BRN,835,Malaysia,MYS,820,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BRU system etry
+Brunei,BRN,835,Philippines,PHL,840,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across South China Sea (through Palawan); begins with BRU system etry
+Bulgaria,BGR,355,Greece,GRC,350,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of GRC ends
+Bulgaria,BGR,355,North Macedonia,MKD,343,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+Bulgaria,BGR,355,Romania,ROU,360,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUL system entry
+Bulgaria,BGR,355,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with RUS acquisition of Crimean Peninsula
+Bulgaria,BGR,355,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUL system entry
+Bulgaria,BGR,355,Ukraine,UKR,369,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with UKR system entry
+Burkina Faso,BFA,439,Benin,BEN,434,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Burkina Faso,BFA,439,Ghana,GHA,452,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Burkina Faso,BFA,439,Ivory Coast,CIV,437,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Burkina Faso,BFA,439,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Burkina Faso,BFA,439,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Burkina Faso,BFA,439,Togo,TGO,461,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Burundi,BDI,516,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI system entry
+Burundi,BDI,516,Rwanda,RWA,517,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI/RWA system entry
+Burundi,BDI,516,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI system entry
+Cabo Verde,CPV,402,Senegal,SEN,433,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with CAP system entry
+Cameroon,CMR,471,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+Cameroon,CMR,471,Chad,TCD,483,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Cameroon,CMR,471,Congo,COG,484,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Cameroon,CMR,471,Equatorial Guinea,GNQ,411,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with EQG system entry
+Cameroon,CMR,471,Gabon,GAB,481,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GAB system entry
+Cameroon,CMR,471,Niger,NER,436,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Lake Chad; begins with NIR system entry
+Cameroon,CMR,471,Nigeria,NGA,475,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIG system entry
+Cameroon,CMR,471,Sao Tome and Principe,STP,403,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Canada,CAN,20,United States of America,USA,2,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CAN system entry
+Central African Republic,CAF,482,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+Central African Republic,CAF,482,Chad,TCD,483,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+Central African Republic,CAF,482,Congo,COG,484,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Central African Republic,CAF,482,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+Central African Republic,CAF,482,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Central African Republic,CAF,482,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Partly through South Sudan; begins with CEN system entry
+Chad,TCD,483,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Chad,TCD,483,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+Chad,TCD,483,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Chad,TCD,483,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Chad,TCD,483,Nigeria,NGA,475,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Lake Chad; begins with NIG system entry
+Chad,TCD,483,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Chile,CHL,155,Argentina,ARG,160,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ARG system entry
+Chile,CHL,155,Bolivia,BOL,145,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Chile,CHL,155,Peru,PER,135,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins after BOL loses seacoast to CHL in War of the Pacific
+China,CHN,710,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AFG system entry
+China,CHN,710,Bhutan,BTN,760,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BHU system entry
+China,CHN,710,India,IND,750,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+China,CHN,710,Japan,JPN,740,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across East China Sea; esumes after Allied occupation of JPN ends
+China,CHN,710,Kazakhstan,KAZ,705,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KZK system entry
+China,CHN,710,Kyrgyzstan,KGZ,703,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYR system entry
+China,CHN,710,Laos,LAO,812,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LAO system entry
+China,CHN,710,Mongolia,MNG,712,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MON system entry
+China,CHN,710,Nepal,NPL,790,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHN occupation of Tibet
+China,CHN,710,North Korea,PRK,731,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PRK system entry
+China,CHN,710,Pakistan,PAK,770,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+China,CHN,710,Philippines,PHL,840,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across South China Sea; more distant sea contiguity (from CHN mainland rather than TAW) begins with TAW system entry
+China,CHN,710,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHN system entry
+China,CHN,710,South Korea,KOR,732,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Yellow Sea; begins with ROK system entry
+China,CHN,710,Tajikistan,TJK,702,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ system entry
+Colombia,COL,100,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COL system entry
+Colombia,COL,100,Costa Rica,CRI,94,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins when San Andres & Providencia islands join COL
+Colombia,COL,100,Dominican Republic,DOM,42,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of DOM ends
+Colombia,COL,100,Ecuador,ECU,130,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU system entry
+Colombia,COL,100,Haiti,HTI,41,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of HAI ends
+Colombia,COL,100,Jamaica,JAM,51,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Colombia,COL,100,Nicaragua,NIC,93,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins when San Andres & Providencia islands join COL
+Colombia,COL,100,Panama,PAN,95,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAN system entry
+Colombia,COL,100,Peru,PER,135,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU-COL treaty that cedes ECU territory along PER to COL
+Colombia,COL,100,Venezuela,VEN,101,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with VEN system entry
+Comoros,COM,581,Mozambique,MOZ,541,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with COM system entry
+Comoros,COM,581,Seychelles,SYC,591,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Comoros,COM,581,Tanzania,TZA,510,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with COM system entry
+Congo,COG,484,Angola,AGO,540,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+Congo,COG,484,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Congo,COG,484,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Congo,COG,484,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Congo,COG,484,Gabon,GAB,481,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Costa Rica,CRI,94,Colombia,COL,100,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins when San Andres & Providencia islands join COL
+Costa Rica,CRI,94,El Salvador,SLV,92,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with COS system entry
+Costa Rica,CRI,94,Guatemala,GTM,90,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with COS system entry
+Costa Rica,CRI,94,Nicaragua,NIC,93,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COS system entry
+Costa Rica,CRI,94,Panama,PAN,95,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COS and PAN system entry
+Croatia,HRV,344,Albania,ALB,339,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with CRO system entry
+Croatia,HRV,344,Bosnia-Herzegovina,BIH,346,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOS system entry
+Croatia,HRV,344,Greece,GRC,350,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic and Strait of Otranto (through Othonoi Island near Corfu); begins with CRO system entry
+Croatia,HRV,344,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CRO system entry
+Croatia,HRV,344,Italy,ITA,325,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with CRO system entry
+Croatia,HRV,344,Montenegro,MNE,341,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Croatia,HRV,344,Slovenia,SVN,349,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CRO/SLV system entry
+Cuba,CUB,40,Bahamas,BHS,31,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Cuba,CUB,40,Belize,BLZ,80,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with BLZ system entry
+Cuba,CUB,40,Dominican Republic,DOM,42,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage; resumes after USA occupation of DOM ends
+Cuba,CUB,40,Haiti,HTI,41,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage; resumes after USA occupation of HAI ends
+Cuba,CUB,40,Honduras,HND,91,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of CUB ends
+Cuba,CUB,40,Jamaica,JAM,51,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Cuba,CUB,40,Mexico,MEX,70,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Yucatan Channel; resumes after USA occupation of CUB ends
+Cuba,CUB,40,United States of America,USA,2,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Florida Straits (closest=Key West); resumes after USA occupation of CUB ends
+Cyprus,CYP,352,Egypt,EGY,651,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; closer contiguity through Syria ends with dissolution of UAR
+Cyprus,CYP,352,Greece,GRC,350,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Rhodes); begins with CYP system entry
+Cyprus,CYP,352,Israel,ISR,666,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with CYP system entry
+Cyprus,CYP,352,Lebanon,LBN,660,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with CYP system entry
+Cyprus,CYP,352,Syria,SYR,652,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins when SYR rejoins system separately from EGY
+Cyprus,CYP,352,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Through TRNC (N.Cyprus); land contiguity begins when TUR acquires TRNC
+Czech Republic,CZE,316,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Czech Republic,CZE,316,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Czech Republic,CZE,316,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Czech Republic,CZE,316,Slovakia,SVK,317,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+DR Congo (Zaire),COD,490,Angola,AGO,540,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+DR Congo (Zaire),COD,490,Burundi,BDI,516,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI system entry
+DR Congo (Zaire),COD,490,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CEN system entry
+DR Congo (Zaire),COD,490,Congo,COG,484,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+DR Congo (Zaire),COD,490,Rwanda,RWA,517,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with RWA system entry
+DR Congo (Zaire),COD,490,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+DR Congo (Zaire),COD,490,Tanzania,TZA,510,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Lake Tanganyika; begins with TAZ system entry
+DR Congo (Zaire),COD,490,Uganda,UGA,500,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+DR Congo (Zaire),COD,490,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry
+Denmark,DNK,390,Belgium,BEL,211,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of BEL ends
+Denmark,DNK,390,Estonia,EST,366,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with EST independence from RUS
+Denmark,DNK,390,France,FRA,220,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+Denmark,DNK,390,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Denmark,DNK,390,Latvia,LVA,367,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with LAT independence from RUS
+Denmark,DNK,390,Lithuania,LTU,368,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with LIT independence from RUS
+Denmark,DNK,390,Netherlands,NLD,210,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+Denmark,DNK,390,Norway,NOR,385,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Skagerrak; resumes after GMY occupation of NOR/DEN ends
+Denmark,DNK,390,Poland,POL,290,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Denmark,DNK,390,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Bornholm-Kaliningrad); begins when RUS acquires Kaliningrad from GMY
+Denmark,DNK,390,Sweden,SWE,380,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Land border begins with opening of Oresund Bridge
+Denmark,DNK,390,United Kingdom,GBR,200,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+Djibouti,DJI,522,Eritrea,ERI,531,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Djibouti,DJI,522,Ethiopia,ETH,530,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with DJI system entry
+Djibouti,DJI,522,Saudi Arabia,SAU,670,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with DJI system entry
+Dominica,DMA,54,Barbados,BRB,53,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with DMA system entry
+Dominica,DMA,54,Grenada,GRD,55,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with DMA system entry
+Dominica,DMA,54,Saint Kitts and Nevis,KNA,60,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Dominica,DMA,54,Saint Lucia,LCA,56,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Dominica,DMA,54,Saint Vincent and the Grenadines,VCT,57,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Dominica,DMA,54,Venezuela,VEN,101,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with DMA system entry
+Dominican Republic,DOM,42,Bahamas,BHS,31,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Dominican Republic,DOM,42,Colombia,COL,100,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of DOM ends
+Dominican Republic,DOM,42,Cuba,CUB,40,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage; resumes after USA occupation of DOM ends
+Dominican Republic,DOM,42,Haiti,HTI,41,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after USA occupation of HAI ends
+Dominican Republic,DOM,42,Jamaica,JAM,51,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Jamaica Channel/Caribbean Sea; begins with JAM system entry
+Dominican Republic,DOM,42,Saint Kitts and Nevis,KNA,60,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Dominican Republic,DOM,42,Venezuela,VEN,101,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of DOM ends
+East Timor,TLS,860,Australia,AUS,900,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Timor Sea; begins with ETM system entry
+East Timor,TLS,860,Indonesia,IDN,850,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ETM system entry
+Ecuador,ECU,130,Colombia,COL,100,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU system entry
+Ecuador,ECU,130,Peru,PER,135,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU system entry
+Egypt,EGY,651,Cyprus,CYP,352,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; closer contiguity through Syria ends with dissolution of UAR
+Egypt,EGY,651,Greece,GRC,350,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes after GMY occupation of GRC ends
+Egypt,EGY,651,Israel,ISR,666,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Egypt,EGY,651,Jordan,JOR,663,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba (through Sinai Peninsula); resumes when EGY recovers Sinai from ISR
+Egypt,EGY,651,Lebanon,LBN,660,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; sea contiguity resumes after SYR leaves merger
+Egypt,EGY,651,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIB system entry
+Egypt,EGY,651,Saudi Arabia,SAU,670,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba (through Sinai Peninsula); resumes when EGY recovers Sinai from ISR
+Egypt,EGY,651,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Egypt,EGY,651,Syria,SYR,652,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes after SYR leaves merger with EGY
+Egypt,EGY,651,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; sea contiguity resumes after SYR leaves merger
+El Salvador,SLV,92,Costa Rica,CRI,94,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with COS system entry
+El Salvador,SLV,92,Guatemala,GTM,90,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SAL system entry
+El Salvador,SLV,92,Honduras,HND,91,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HON system entry
+El Salvador,SLV,92,Nicaragua,NIC,93,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Fonseca; begins with NIC system entry
+Equatorial Guinea,GNQ,411,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with EQG system entry
+Equatorial Guinea,GNQ,411,Gabon,GAB,481,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with EQG system entry
+Equatorial Guinea,GNQ,411,Nigeria,NGA,475,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with EQG system entry
+Equatorial Guinea,GNQ,411,Sao Tome and Principe,STP,403,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Eritrea,ERI,531,Djibouti,DJI,522,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Eritrea,ERI,531,Ethiopia,ETH,530,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Eritrea,ERI,531,Saudi Arabia,SAU,670,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with ERI secession from ETH
+Eritrea,ERI,531,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Estonia,EST,366,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with EST independence from RUS
+Estonia,EST,366,Finland,FIN,375,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Finland; resumes with EST independence from RUS
+Estonia,EST,366,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Estonia,EST,366,Latvia,LVA,367,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with EST/LAT independence from RUS
+Estonia,EST,366,Poland,POL,290,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Estonia,EST,366,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after EST secession from RUS
+Estonia,EST,366,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Ethiopia,ETH,530,Djibouti,DJI,522,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with DJI system entry
+Ethiopia,ETH,530,Eritrea,ERI,531,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Ethiopia,ETH,530,Kenya,KEN,501,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Ethiopia,ETH,530,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Ethiopia,ETH,530,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Fiji,FJI,950,Tonga,TON,955,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TON system entry
+Fiji,FJI,950,Tuvalu,TUV,947,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TUV system entry
+Finland,FIN,375,Estonia,EST,366,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Finland; resumes with EST independence from RUS
+Finland,FIN,375,Latvia,LVA,367,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Aland Islands); resumes with LAT independence from RUS
+Finland,FIN,375,Lithuania,LTU,368,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Aland Islands); resumes with LIT independence from RUS
+Finland,FIN,375,Norway,NOR,385,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NOR ends
+Finland,FIN,375,Poland,POL,290,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Finland,FIN,375,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with FIN system entry
+Finland,FIN,375,Sweden,SWE,380,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with FIN system entry
+France,FRA,220,Algeria,DZA,615,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ALG system entry
+France,FRA,220,Andorra,AND,232,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AND system entry
+France,FRA,220,Belgium,BEL,211,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of BEL ends
+France,FRA,220,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+France,FRA,220,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+France,FRA,220,Ireland,IRL,205,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Celtic Sea; resumes after GMY occupation of northern France ends
+France,FRA,220,Italy,ITA,325,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+France,FRA,220,Luxembourg,LUX,212,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of LUX ends
+France,FRA,220,Monaco,MCO,221,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNC system entry
+France,FRA,220,Netherlands,NLD,210,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NTH ends
+France,FRA,220,Spain,ESP,230,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+France,FRA,220,Switzerland,CHE,225,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+France,FRA,220,Tunisia,TUN,616,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes with TUN system reentry
+France,FRA,220,United Kingdom,GBR,200,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across English Channel;resumes after GMY occupation of northern France ends
+Gabon,GAB,481,Angola,AGO,540,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with ANG system entry
+Gabon,GAB,481,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GAB system entry
+Gabon,GAB,481,Congo,COG,484,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CON system entry
+Gabon,GAB,481,Equatorial Guinea,GNQ,411,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with EQG system entry
+Gabon,GAB,481,Nigeria,NGA,475,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with NIG system entry
+Gabon,GAB,481,Sao Tome and Principe,STP,403,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Gambia,GMB,420,Senegal,SEN,433,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GAM system entry
+Georgia,GEO,372,Armenia,ARM,371,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Georgia,GEO,372,Azerbaijan,AZE,373,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Georgia,GEO,372,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GRG system entry
+Georgia,GEO,372,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Georgia,GEO,372,Ukraine,UKR,369,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea (through Crimea); begins with dissolution of RUS
+Germany,DEU,255,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Germany,DEU,255,Belgium,BEL,211,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Germany,DEU,255,Czech Republic,CZE,316,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Germany,DEU,255,Denmark,DNK,390,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Germany,DEU,255,Estonia,EST,366,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Germany,DEU,255,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Germany,DEU,255,Latvia,LVA,367,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with LAT independence from RUS
+Germany,DEU,255,Lithuania,LTU,368,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with LIT independence from RUS
+Germany,DEU,255,Luxembourg,LUX,212,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Germany,DEU,255,Netherlands,NLD,210,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Germany,DEU,255,Norway,NOR,385,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY reunification
+Germany,DEU,255,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Germany,DEU,255,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; through Kaliningrad; resumes after GMY reunification
+Germany,DEU,255,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY reunification
+Germany,DEU,255,Switzerland,CHE,225,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Through Baden; resumes with GMY reunification
+Germany,DEU,255,United Kingdom,GBR,200,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea (through Hanover); resumes with GMY reunification
+Ghana,GHA,452,Benin,BEN,434,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with BEN system entry
+Ghana,GHA,452,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Ghana,GHA,452,Ivory Coast,CIV,437,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Ghana,GHA,452,Nigeria,NGA,475,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with NIG system entry
+Ghana,GHA,452,Togo,TGO,461,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TOG system entry
+Greece,GRC,350,Albania,ALB,339,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after ITA occupation of ALB ends
+Greece,GRC,350,Bulgaria,BGR,355,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of GRC ends
+Greece,GRC,350,Croatia,HRV,344,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic and Strait of Otranto (through Othonoi Island near Corfu); begins with CRO system entry
+Greece,GRC,350,Cyprus,CYP,352,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Rhodes); begins with CYP system entry
+Greece,GRC,350,Egypt,EGY,651,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes after GMY occupation of GRC ends
+Greece,GRC,350,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Ionian Sea; resumes after GMY occupation of GRC ends
+Greece,GRC,350,Libya,LBY,620,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LIB system entry
+Greece,GRC,350,Malta,MLT,338,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Greece,GRC,350,North Macedonia,MKD,343,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+Greece,GRC,350,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of GRC ends
+Grenada,GRD,55,Barbados,BRB,53,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GRN system entry
+Grenada,GRD,55,Dominica,DMA,54,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with DMA system entry
+Grenada,GRD,55,Guyana,GUY,110,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GRN system entry
+Grenada,GRD,55,Saint Kitts and Nevis,KNA,60,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Grenada,GRD,55,Saint Vincent and the Grenadines,VCT,57,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Grenada,GRD,55,Trinidad and Tobago,TTO,52,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with GRN system entry
+Grenada,GRD,55,Venezuela,VEN,101,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with GRN system entry
+Guatemala,GTM,90,Belize,BLZ,80,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLZ system entry
+Guatemala,GTM,90,Costa Rica,CRI,94,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with COS system entry
+Guatemala,GTM,90,El Salvador,SLV,92,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SAL system entry
+Guatemala,GTM,90,Honduras,HND,91,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HON system entry
+Guatemala,GTM,90,Mexico,MEX,70,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUA system entry
+Guatemala,GTM,90,Nicaragua,NIC,93,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with NIC system entry
+Guinea,GIN,438,Guinea-Bissau,GNB,404,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GNB system entry
+Guinea,GIN,438,Ivory Coast,CIV,437,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Guinea,GIN,438,Liberia,LBR,450,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUI system entry
+Guinea,GIN,438,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLI system entry
+Guinea,GIN,438,Senegal,SEN,433,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SEN system entry
+Guinea,GIN,438,Sierra Leone,SLE,451,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIE system entry
+Guinea-Bissau,GNB,404,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GNB system entry
+Guinea-Bissau,GNB,404,Senegal,SEN,433,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GNB system entry
+Guyana,GUY,110,Barbados,BRB,53,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with BAR system entry
+Guyana,GUY,110,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUY system entry
+Guyana,GUY,110,Grenada,GRD,55,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GRN system entry
+Guyana,GUY,110,Saint Lucia,LCA,56,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SLU system entry
+Guyana,GUY,110,Saint Vincent and the Grenadines,VCT,57,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SVG system entry
+Guyana,GUY,110,Suriname,SUR,115,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUR system entry
+Guyana,GUY,110,Trinidad and Tobago,TTO,52,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GUY system entry
+Guyana,GUY,110,Venezuela,VEN,101,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUY system entry
+Haiti,HTI,41,Bahamas,BHS,31,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Great Inagua); begins with BHM system entry
+Haiti,HTI,41,Colombia,COL,100,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of HAI ends
+Haiti,HTI,41,Cuba,CUB,40,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage; resumes after USA occupation of HAI ends
+Haiti,HTI,41,Dominican Republic,DOM,42,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after USA occupation of HAI ends
+Haiti,HTI,41,Jamaica,JAM,51,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Jamaica Channel; begins with JAM system entry
+Honduras,HND,91,Belize,BLZ,80,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Honduras; begins with BLZ system entry
+Honduras,HND,91,Cuba,CUB,40,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of CUB ends
+Honduras,HND,91,El Salvador,SLV,92,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HON system entry
+Honduras,HND,91,Guatemala,GTM,90,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HON system entry
+Honduras,HND,91,Jamaica,JAM,51,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Honduras,HND,91,Mexico,MEX,70,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with HON system entry
+Honduras,HND,91,Nicaragua,NIC,93,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIC system entry
+Hungary,HUN,310,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with AUS system reentry
+Hungary,HUN,310,Croatia,HRV,344,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CRO system entry
+Hungary,HUN,310,Romania,ROU,360,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HUN system entry
+Hungary,HUN,310,Slovakia,SVK,317,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Hungary,HUN,310,Slovenia,SVN,349,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Hungary,HUN,310,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+India,IND,750,Bangladesh,BGD,771,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BNG system entry
+India,IND,750,Bhutan,BTN,760,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BHU system entry
+India,IND,750,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+India,IND,750,Indonesia,IDN,850,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Great Channel (through Nicobar Islands-Sumatra); begins with INS system entry
+India,IND,750,Malaysia,MYS,820,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Andaman Sea (through Andaman and Nicobar Islands); begins with MAL system entry
+India,IND,750,Maldives,MDV,781,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Laccadive Sea; begins with MAD system entry
+India,IND,750,Nepal,NPL,790,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+India,IND,750,Pakistan,PAK,770,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+India,IND,750,Sri Lanka,LKA,780,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Mannar; begins with SRI system entry
+India,IND,750,Thailand,THA,800,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Andaman Sea (through Andaman and Nicobar Islands); begins with IND system entry
+Indonesia,IDN,850,Australia,AUS,900,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Arafura Sea (through Irian Jaya); begins with INS acquisition of West Irian
+Indonesia,IDN,850,East Timor,TLS,860,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ETM system entry
+Indonesia,IDN,850,India,IND,750,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Great Channel (through Nicobar Islands-Sumatra); begins with INS system entry
+Indonesia,IDN,850,Malaysia,MYS,820,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins when Sabah/Sarawak join MAL
+Indonesia,IDN,850,Palau,PLW,986,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with PAL system entry
+Indonesia,IDN,850,Papua New Guinea,PNG,910,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PNG system entry
+Indonesia,IDN,850,Philippines,PHL,840,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Celebes Sea (through Sulu Archipelago-Borneo); begins with INS system entry
+Indonesia,IDN,850,Singapore,SGP,830,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Singapore Strait; begins with SIN system entry
+Indonesia,IDN,850,Thailand,THA,800,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Strait of Malacca (through Sumatra); begins with INS system entry
+Iran,IRN,630,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AFG system entry
+Iran,IRN,630,Armenia,ARM,371,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Iran,IRN,630,Azerbaijan,AZE,373,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Iran,IRN,630,Bahrain,BHR,692,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Iran,IRN,630,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Iran,IRN,630,Kazakhstan,KAZ,705,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with KZK system entry
+Iran,IRN,630,Kuwait,KWT,690,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with KUW system entry
+Iran,IRN,630,Oman,OMN,698,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Iran,IRN,630,Pakistan,PAK,770,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+Iran,IRN,630,Qatar,QAT,694,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Iran,IRN,630,Saudi Arabia,SAU,670,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with SAU system entry
+Iran,IRN,630,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRN system entry
+Iran,IRN,630,Turkmenistan,TKM,701,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM system entry
+Iran,IRN,630,United Arab Emirates,ARE,696,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with UAE system entry
+Iraq,IRQ,645,Bahrain,BHR,692,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Iraq,IRQ,645,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Iraq,IRQ,645,Jordan,JOR,663,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with JOR system entry
+Iraq,IRQ,645,Kuwait,KWT,690,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KUW system entry
+Iraq,IRQ,645,Qatar,QAT,694,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Iraq,IRQ,645,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Iraq,IRQ,645,Syria,SYR,652,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Iraq,IRQ,645,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Ireland,IRL,205,France,FRA,220,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Celtic Sea; resumes after GMY occupation of northern France ends
+Ireland,IRL,205,United Kingdom,GBR,200,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRE system entry
+Israel,ISR,666,Cyprus,CYP,352,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with CYP system entry
+Israel,ISR,666,Egypt,EGY,651,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Israel,ISR,666,Jordan,JOR,663,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Israel,ISR,666,Lebanon,LBN,660,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Israel,ISR,666,Saudi Arabia,SAU,670,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba; begins with ISR system entry
+Israel,ISR,666,Syria,SYR,652,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Israel,ISR,666,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ISR system entry
+Italy,ITA,325,Albania,ALB,339,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Strait of Otranto; resumes after ITA occupation of ALB ends
+Italy,ITA,325,Algeria,DZA,615,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sardinia); begins with ALG system entry
+Italy,ITA,325,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with AUS system reentry
+Italy,ITA,325,Croatia,HRV,344,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with CRO system entry
+Italy,ITA,325,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+Italy,ITA,325,Greece,GRC,350,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Ionian Sea; resumes after GMY occupation of GRC ends
+Italy,ITA,325,Libya,LBY,620,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sicily); begins with LIB system entry
+Italy,ITA,325,Malta,MLT,338,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Malta Channel (Mediterranean Sea); begins with MLT system entry
+Italy,ITA,325,Monaco,MCO,221,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Ligurian Sea; begins with MNC system entry
+Italy,ITA,325,Montenegro,MNE,341,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with MNG secession from YUG
+Italy,ITA,325,San Marino,SMR,331,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SNM system entry
+Italy,ITA,325,Slovenia,SVN,349,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Italy,ITA,325,Spain,ESP,230,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (closest=Menorca-Sardinia); both in system for entire COW era
+Italy,ITA,325,Switzerland,CHE,225,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Both in system for entire COW era
+Italy,ITA,325,Tunisia,TUN,616,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sicily); resumes with TUN system reentry
+Ivory Coast,CIV,437,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Ivory Coast,CIV,437,Ghana,GHA,452,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Ivory Coast,CIV,437,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Ivory Coast,CIV,437,Liberia,LBR,450,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Ivory Coast,CIV,437,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Jamaica,JAM,51,Bahamas,BHS,31,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Windward Passage (closest=Great Inagua); begins with BHM system entry
+Jamaica,JAM,51,Colombia,COL,100,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Jamaica,JAM,51,Cuba,CUB,40,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Jamaica,JAM,51,Dominican Republic,DOM,42,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Jamaica Channel/Caribbean Sea; begins with JAM system entry
+Jamaica,JAM,51,Haiti,HTI,41,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Jamaica Channel; begins with JAM system entry
+Jamaica,JAM,51,Honduras,HND,91,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Jamaica,JAM,51,Nicaragua,NIC,93,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Japan,JPN,740,China,CHN,710,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across East China Sea; esumes after Allied occupation of JPN ends
+Japan,JPN,740,North Korea,PRK,731,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Sea of Japan; begins when Allied occupation of JPN ends
+Japan,JPN,740,Philippines,PHL,840,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Philippine Sea; begins with return of JPN sovereignty over Ryukyu Islands
+Japan,JPN,740,Russia,RUS,365,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Pacific Ocean (through Kurile Islands-Hokkaido); resumes after Allied occupation of JPN ends
+Japan,JPN,740,South Korea,KOR,732,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Korea Strait; begins when Allied occupation of JPN ends
+Jordan,JOR,663,Egypt,EGY,651,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba (through Sinai Peninsula); resumes when EGY recovers Sinai from ISR
+Jordan,JOR,663,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with JOR system entry
+Jordan,JOR,663,Israel,ISR,666,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Jordan,JOR,663,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with JOR system entry
+Jordan,JOR,663,Syria,SYR,652,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Kazakhstan,KAZ,705,Azerbaijan,AZE,373,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with dissolution of RUS
+Kazakhstan,KAZ,705,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KZK system entry
+Kazakhstan,KAZ,705,Iran,IRN,630,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with KZK system entry
+Kazakhstan,KAZ,705,Kyrgyzstan,KGZ,703,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYZ/KZK system entry
+Kazakhstan,KAZ,705,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KZK system entry
+Kazakhstan,KAZ,705,Turkmenistan,TKM,701,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM/KZK system entry
+Kazakhstan,KAZ,705,Uzbekistan,UZB,704,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UZB system entry
+Kenya,KEN,501,Ethiopia,ETH,530,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Kenya,KEN,501,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Kenya,KEN,501,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Kenya,KEN,501,Uganda,UGA,500,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Kiribati,KIR,946,Marshall Islands,MHL,983,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with KIR system entry
+Kiribati,KIR,946,Nauru,NRU,970,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with KIR and NAU system entry
+Kiribati,KIR,946,Tuvalu,TUV,947,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TUV system entry
+Kosovo,XKX,347,Albania,ALB,339,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Kosovo,XKX,347,Montenegro,MNE,341,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Kosovo,XKX,347,North Macedonia,MKD,343,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Kuwait,KWT,690,Bahrain,BHR,692,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with BAH system entry
+Kuwait,KWT,690,Iran,IRN,630,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with KUW system entry
+Kuwait,KWT,690,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KUW system entry
+Kuwait,KWT,690,Qatar,QAT,694,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Kuwait,KWT,690,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KUW system entry
+Kyrgyzstan,KGZ,703,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYR system entry
+Kyrgyzstan,KGZ,703,Kazakhstan,KAZ,705,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYZ/KZK system entry
+Kyrgyzstan,KGZ,703,Tajikistan,TJK,702,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ/KYR system entry
+Kyrgyzstan,KGZ,703,Uzbekistan,UZB,704,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYR/UZB system entry
+Laos,LAO,812,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LAO system entry
+Laos,LAO,812,Thailand,THA,800,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LAO system entry
+Latvia,LVA,367,Belarus,BLR,370,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Latvia,LVA,367,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with LAT independence from RUS
+Latvia,LVA,367,Estonia,EST,366,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with EST/LAT independence from RUS
+Latvia,LVA,367,Finland,FIN,375,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Aland Islands); resumes with LAT independence from RUS
+Latvia,LVA,367,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with LAT independence from RUS
+Latvia,LVA,367,Lithuania,LTU,368,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with LAT/LIT independence from RUS
+Latvia,LVA,367,Poland,POL,290,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (sea border replaces land because POL lost Vilnius to LIT); resumes with LAT independence from RUS
+Latvia,LVA,367,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after LAT secession from RUS
+Latvia,LVA,367,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Gotland); resumes with LAT independence from RUS
+Lebanon,LBN,660,Cyprus,CYP,352,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with CYP system entry
+Lebanon,LBN,660,Egypt,EGY,651,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; sea contiguity resumes after SYR leaves merger
+Lebanon,LBN,660,Israel,ISR,666,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ISR system entry
+Lebanon,LBN,660,Syria,SYR,652,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Lebanon,LBN,660,Turkey,TUR,640,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LEB system entry
+Lesotho,LSO,570,South Africa,ZAF,560,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LES system entry
+Liberia,LBR,450,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUI system entry
+Liberia,LBR,450,Ivory Coast,CIV,437,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Liberia,LBR,450,Sierra Leone,SLE,451,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIE system entry
+Libya,LBY,620,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Libya,LBY,620,Chad,TCD,483,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Libya,LBY,620,Egypt,EGY,651,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIB system entry
+Libya,LBY,620,Greece,GRC,350,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LIB system entry
+Libya,LBY,620,Italy,ITA,325,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sicily); begins with LIB system entry
+Libya,LBY,620,Malta,MLT,338,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Libya,LBY,620,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Libya,LBY,620,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Libya,LBY,620,Tunisia,TUN,616,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TUN system reentry
+Libya,LBY,620,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LIB system entry
+Liechtenstein,LIE,223,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIE system entry
+Liechtenstein,LIE,223,Switzerland,CHE,225,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIE system entry
+Lithuania,LTU,368,Belarus,BLR,370,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Lithuania,LTU,368,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Bornholm); resumes with LIT independence from RUS
+Lithuania,LTU,368,Finland,FIN,375,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (through Aland Islands); resumes with LIT independence from RUS
+Lithuania,LTU,368,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with LIT independence from RUS
+Lithuania,LTU,368,Latvia,LVA,367,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with LAT/LIT independence from RUS
+Lithuania,LTU,368,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with LIT independence from RUS
+Lithuania,LTU,368,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after LIT secession from RUS
+Lithuania,LTU,368,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Gotland); resumes with LIT independence from RUS
+Luxembourg,LUX,212,Belgium,BEL,211,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of BEL ends
+Luxembourg,LUX,212,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of LUX ends
+Luxembourg,LUX,212,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Malawi,MWI,553,Mozambique,MOZ,541,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Malawi,MWI,553,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAW system entry
+Malawi,MWI,553,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry
+Malaysia,MYS,820,Brunei,BRN,835,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BRU system etry
+Malaysia,MYS,820,India,IND,750,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Andaman Sea (through Andaman and Nicobar Islands); begins with MAL system entry
+Malaysia,MYS,820,Indonesia,IDN,850,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins when Sabah/Sarawak join MAL
+Malaysia,MYS,820,Philippines,PHL,840,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Balabac Strait (through Sabah-Palawan); begins when Sabah/Sarawak join MAL
+Malaysia,MYS,820,Singapore,SGP,830,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIN system entry
+Malaysia,MYS,820,Thailand,THA,800,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAL system entry
+Maldives,MDV,781,India,IND,750,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Laccadive Sea; begins with MAD system entry
+Mali,MLI,432,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Mali,MLI,432,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Mali,MLI,432,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLI system entry
+Mali,MLI,432,Ivory Coast,CIV,437,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CDI system entry
+Mali,MLI,432,Mauritania,MRT,435,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA system entry
+Mali,MLI,432,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Mali,MLI,432,Senegal,SEN,433,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SEN system entry
+Malta,MLT,338,Albania,ALB,339,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean and Ionian Seas; begins with MLT system entry
+Malta,MLT,338,Greece,GRC,350,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Malta,MLT,338,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Malta Channel (Mediterranean Sea); begins with MLT system entry
+Malta,MLT,338,Libya,LBY,620,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Malta,MLT,338,Tunisia,TUN,616,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Marshall Islands,MHL,983,Kiribati,KIR,946,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with KIR system entry
+Mauritania,MRT,435,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Mauritania,MRT,435,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA system entry
+Mauritania,MRT,435,Morocco,MAR,600,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA/MOR division of Spanish Sahara
+Mauritania,MRT,435,Senegal,SEN,433,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA system entry
+Mauritius,MUS,590,Seychelles,SYC,591,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Mexico,MEX,70,Belize,BLZ,80,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLZ system entry
+Mexico,MEX,70,Cuba,CUB,40,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Yucatan Channel; resumes after USA occupation of CUB ends
+Mexico,MEX,70,Guatemala,GTM,90,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUA system entry
+Mexico,MEX,70,Honduras,HND,91,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with HON system entry
+Mexico,MEX,70,United States of America,USA,2,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MEX system entry
+Moldova,MDA,359,Romania,ROU,360,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLD system entry
+Moldova,MDA,359,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLD/UKR system entry
+Monaco,MCO,221,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNC system entry
+Monaco,MCO,221,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Ligurian Sea; begins with MNC system entry
+Monaco,MCO,221,Spain,ESP,230,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (closest=Menorca); begins with MNC system entry
+Mongolia,MNG,712,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MON system entry
+Mongolia,MNG,712,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MON system entry
+Montenegro,MNE,341,Albania,ALB,339,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Montenegro,MNE,341,Bosnia-Herzegovina,BIH,346,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Montenegro,MNE,341,Croatia,HRV,344,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MNG system entry
+Montenegro,MNE,341,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Adriatic Sea; begins with MNG secession from YUG
+Montenegro,MNE,341,Kosovo,XKX,347,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Morocco,MAR,600,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Morocco,MAR,600,Mauritania,MRT,435,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA/MOR division of Spanish Sahara
+Morocco,MAR,600,Portugal,PRT,235,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; resumes with MOR system reentry
+Morocco,MAR,600,Spain,ESP,230,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with MOR system reentry
+Mozambique,MOZ,541,Comoros,COM,581,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with COM system entry
+Mozambique,MOZ,541,Malawi,MWI,553,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Mozambique,MOZ,541,Seychelles,SYC,591,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Mozambique,MOZ,541,South Africa,ZAF,560,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Mozambique,MOZ,541,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Mozambique,MOZ,541,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Namibia,NAM,565,Angola,AGO,540,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Namibia,NAM,565,Botswana,BWA,571,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Namibia,NAM,565,South Africa,ZAF,560,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Namibia,NAM,565,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Nauru,NRU,970,Kiribati,KIR,946,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with KIR and NAU system entry
+Nepal,NPL,790,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHN occupation of Tibet
+Nepal,NPL,790,India,IND,750,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+Netherlands,NLD,210,Belgium,BEL,211,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NTH/BEL ends
+Netherlands,NLD,210,Denmark,DNK,390,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+Netherlands,NLD,210,France,FRA,220,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NTH ends
+Netherlands,NLD,210,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with GMY reunification
+Netherlands,NLD,210,Norway,NOR,385,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NOR ends
+Netherlands,NLD,210,United Kingdom,GBR,200,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NTH ends
+Nicaragua,NIC,93,Colombia,COL,100,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins when San Andres & Providencia islands join COL
+Nicaragua,NIC,93,Costa Rica,CRI,94,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COS system entry
+Nicaragua,NIC,93,El Salvador,SLV,92,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Fonseca; begins with NIC system entry
+Nicaragua,NIC,93,Guatemala,GTM,90,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across edge of Pacific Ocean; begins with NIC system entry
+Nicaragua,NIC,93,Honduras,HND,91,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIC system entry
+Nicaragua,NIC,93,Jamaica,JAM,51,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with JAM system entry
+Nicaragua,NIC,93,Panama,PAN,95,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with PAN system entry
+Niger,NER,436,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Niger,NER,436,Benin,BEN,434,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Niger,NER,436,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Niger,NER,436,Cameroon,CMR,471,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Lake Chad; begins with NIR system entry
+Niger,NER,436,Chad,TCD,483,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Niger,NER,436,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Niger,NER,436,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Niger,NER,436,Nigeria,NGA,475,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Nigeria,NGA,475,Benin,BEN,434,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIG system entry
+Nigeria,NGA,475,Cameroon,CMR,471,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIG system entry
+Nigeria,NGA,475,Chad,TCD,483,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Lake Chad; begins with NIG system entry
+Nigeria,NGA,475,Equatorial Guinea,GNQ,411,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with EQG system entry
+Nigeria,NGA,475,Gabon,GAB,481,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with NIG system entry
+Nigeria,NGA,475,Ghana,GHA,452,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with NIG system entry
+Nigeria,NGA,475,Niger,NER,436,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NIR system entry
+Nigeria,NGA,475,Sao Tome and Principe,STP,403,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Nigeria,NGA,475,Togo,TGO,461,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with NIG system entry
+North Korea,PRK,731,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PRK system entry
+North Korea,PRK,731,Japan,JPN,740,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Sea of Japan; begins when Allied occupation of JPN ends
+North Korea,PRK,731,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PRK system entry
+North Korea,PRK,731,South Korea,KOR,732,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ROK system entry
+North Macedonia,MKD,343,Albania,ALB,339,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+North Macedonia,MKD,343,Bulgaria,BGR,355,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+North Macedonia,MKD,343,Greece,GRC,350,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAC system entry
+North Macedonia,MKD,343,Kosovo,XKX,347,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KOS system entry
+Norway,NOR,385,Denmark,DNK,390,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Skagerrak; resumes after GMY occupation of NOR/DEN ends
+Norway,NOR,385,Finland,FIN,375,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NOR ends
+Norway,NOR,385,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY reunification
+Norway,NOR,385,Netherlands,NLD,210,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NOR ends
+Norway,NOR,385,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Land contiguity begins when RUS acquires Pechenga area from FIN
+Norway,NOR,385,Sweden,SWE,380,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NOR ends
+Norway,NOR,385,United Kingdom,GBR,200,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NOR ends
+Oman,OMN,698,Bahrain,BHR,692,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Oman,OMN,698,Iran,IRN,630,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Oman,OMN,698,Pakistan,PAK,770,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Oman; begins with OMA system entry
+Oman,OMN,698,Qatar,QAT,694,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Oman,OMN,698,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with OMA system entry
+Oman,OMN,698,United Arab Emirates,ARE,696,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+Pakistan,PAK,770,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+Pakistan,PAK,770,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+Pakistan,PAK,770,India,IND,750,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IND system entry
+Pakistan,PAK,770,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAK system entry
+Pakistan,PAK,770,Oman,OMN,698,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Oman; begins with OMA system entry
+Palau,PLW,986,Indonesia,IDN,850,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with PAL system entry
+Palau,PLW,986,Philippines,PHL,840,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with PAL system entry
+Panama,PAN,95,Colombia,COL,100,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PAN system entry
+Panama,PAN,95,Costa Rica,CRI,94,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with COS and PAN system entry
+Panama,PAN,95,Nicaragua,NIC,93,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with PAN system entry
+Papua New Guinea,PNG,910,Australia,AUS,900,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Torres Strait; begins with PNG system entry
+Papua New Guinea,PNG,910,Indonesia,IDN,850,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PNG system entry
+Papua New Guinea,PNG,910,Solomon Islands,SLB,940,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Solomon Sea; begins with SOL system entry
+Paraguay,PRY,150,Argentina,ARG,160,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Paraguay,PRY,150,Bolivia,BOL,145,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Paraguay,PRY,150,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after BRA/ARG occupation of PAR ends
+Peru,PER,135,Bolivia,BOL,145,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOL system entry
+Peru,PER,135,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PER system entry
+Peru,PER,135,Chile,CHL,155,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins after BOL loses seacoast to CHL in War of the Pacific
+Peru,PER,135,Colombia,COL,100,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU-COL treaty that cedes ECU territory along PER to COL
+Peru,PER,135,Ecuador,ECU,130,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ECU system entry
+Philippines,PHL,840,Brunei,BRN,835,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across South China Sea (through Palawan); begins with BRU system etry
+Philippines,PHL,840,China,CHN,710,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across South China Sea; more distant sea contiguity (from CHN mainland rather than TAW) begins with TAW system entry
+Philippines,PHL,840,Indonesia,IDN,850,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Celebes Sea (through Sulu Archipelago-Borneo); begins with INS system entry
+Philippines,PHL,840,Japan,JPN,740,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Philippine Sea; begins with return of JPN sovereignty over Ryukyu Islands
+Philippines,PHL,840,Malaysia,MYS,820,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Balabac Strait (through Sabah-Palawan); begins when Sabah/Sarawak join MAL
+Philippines,PHL,840,Palau,PLW,986,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with PAL system entry
+Poland,POL,290,Belarus,BLR,370,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Poland,POL,290,Czech Republic,CZE,316,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CZR system entry
+Poland,POL,290,Denmark,DNK,390,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Poland,POL,290,Estonia,EST,366,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Poland,POL,290,Finland,FIN,375,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Poland,POL,290,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY reunification
+Poland,POL,290,Latvia,LVA,367,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (sea border replaces land because POL lost Vilnius to LIT); resumes with LAT independence from RUS
+Poland,POL,290,Lithuania,LTU,368,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with LIT independence from RUS
+Poland,POL,290,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of POL ends
+Poland,POL,290,Slovakia,SVK,317,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Poland,POL,290,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Poland,POL,290,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Portugal,PRT,235,Morocco,MAR,600,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; resumes with MOR system reentry
+Portugal,PRT,235,Spain,ESP,230,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Both in system for entire COW era
+Qatar,QAT,694,Bahrain,BHR,692,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Bahrain; begins with QAT system entry
+Qatar,QAT,694,Iran,IRN,630,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Qatar,QAT,694,Iraq,IRQ,645,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Qatar,QAT,694,Kuwait,KWT,690,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with QAT system entry
+Qatar,QAT,694,Oman,OMN,698,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with OMA system entry
+Qatar,QAT,694,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with QAT system entry
+Qatar,QAT,694,United Arab Emirates,ARE,696,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+Romania,ROU,360,Bulgaria,BGR,355,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUL system entry
+Romania,ROU,360,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with HUN system entry
+Romania,ROU,360,Moldova,MDA,359,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLD system entry
+Romania,ROU,360,Russia,RUS,365,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with RUS acquisition of Crimean Peninsula
+Romania,ROU,360,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; sea contiguity moves farther apart with BUL reacquisition of Southern Dobrudja
+Romania,ROU,360,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Russia,RUS,365,Azerbaijan,AZE,373,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AZE system entry
+Russia,RUS,365,Belarus,BLR,370,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BLR system entry
+Russia,RUS,365,Bulgaria,BGR,355,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with RUS acquisition of Crimean Peninsula
+Russia,RUS,365,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHN system entry
+Russia,RUS,365,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Bornholm-Kaliningrad); begins when RUS acquires Kaliningrad from GMY
+Russia,RUS,365,Estonia,EST,366,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after EST secession from RUS
+Russia,RUS,365,Finland,FIN,375,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with FIN system entry
+Russia,RUS,365,Georgia,GEO,372,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GRG system entry
+Russia,RUS,365,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; through Kaliningrad; resumes after GMY reunification
+Russia,RUS,365,Japan,JPN,740,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Pacific Ocean (through Kurile Islands-Hokkaido); resumes after Allied occupation of JPN ends
+Russia,RUS,365,Kazakhstan,KAZ,705,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KZK system entry
+Russia,RUS,365,Latvia,LVA,367,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after LAT secession from RUS
+Russia,RUS,365,Lithuania,LTU,368,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after LIT secession from RUS
+Russia,RUS,365,Mongolia,MNG,712,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MON system entry
+Russia,RUS,365,North Korea,PRK,731,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with PRK system entry
+Russia,RUS,365,Norway,NOR,385,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Land contiguity begins when RUS acquires Pechenga area from FIN
+Russia,RUS,365,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of POL ends
+Russia,RUS,365,Romania,ROU,360,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with RUS acquisition of Crimean Peninsula
+Russia,RUS,365,South Korea,KOR,732,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Sea of Japan/East Sea; begins with ROK system entry
+Russia,RUS,365,Sweden,SWE,380,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest Gotland-LAT then Gotland-Kaliningrad after LAT independence in 1991); resumes after GMY occupation of RUS ends
+Russia,RUS,365,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; sea border replaces direct land border after dissolution of RUS
+Russia,RUS,365,Turkmenistan,TKM,701,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with TKM system entry
+Russia,RUS,365,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Russia,RUS,365,United States of America,USA,2,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Bering Strait (closest=Alaska-Siberia); becomes interstate border with Alaskan statehood
+Rwanda,RWA,517,Burundi,BDI,516,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI/RWA system entry
+Rwanda,RWA,517,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with RWA system entry
+Rwanda,RWA,517,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with RWA system entry
+Rwanda,RWA,517,Uganda,UGA,500,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+Saint Kitts and Nevis,KNA,60,Dominica,DMA,54,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Kitts and Nevis,KNA,60,Dominican Republic,DOM,42,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Kitts and Nevis,KNA,60,Grenada,GRD,55,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Kitts and Nevis,KNA,60,Saint Lucia,LCA,56,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Kitts and Nevis,KNA,60,Saint Vincent and the Grenadines,VCT,57,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Kitts and Nevis,KNA,60,Venezuela,VEN,101,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Lucia,LCA,56,Barbados,BRB,53,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SLU system entry
+Saint Lucia,LCA,56,Dominica,DMA,54,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Saint Lucia,LCA,56,Guyana,GUY,110,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SLU system entry
+Saint Lucia,LCA,56,Saint Kitts and Nevis,KNA,60,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Lucia,LCA,56,Saint Vincent and the Grenadines,VCT,57,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Saint Lucia,LCA,56,Trinidad and Tobago,TTO,52,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Saint Lucia,LCA,56,Venezuela,VEN,101,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Saint Vincent and the Grenadines,VCT,57,Barbados,BRB,53,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Dominica,DMA,54,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Grenada,GRD,55,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Guyana,GUY,110,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Saint Kitts and Nevis,KNA,60,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Saint Vincent and the Grenadines,VCT,57,Saint Lucia,LCA,56,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Trinidad and Tobago,TTO,52,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Saint Vincent and the Grenadines,VCT,57,Venezuela,VEN,101,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+San Marino,SMR,331,Italy,ITA,325,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SNM system entry
+Sao Tome and Principe,STP,403,Cameroon,CMR,471,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Sao Tome and Principe,STP,403,Equatorial Guinea,GNQ,411,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Sao Tome and Principe,STP,403,Gabon,GAB,481,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Sao Tome and Principe,STP,403,Nigeria,NGA,475,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Gulf of Guinea; begins with STP system entry
+Saudi Arabia,SAU,670,Bahrain,BHR,692,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Becomes land border with opening of King Fahd Causeway (25 km bridge across Gulf of Bahrain)
+Saudi Arabia,SAU,670,Djibouti,DJI,522,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with DJI system entry
+Saudi Arabia,SAU,670,Egypt,EGY,651,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba (through Sinai Peninsula); resumes when EGY recovers Sinai from ISR
+Saudi Arabia,SAU,670,Eritrea,ERI,531,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with ERI secession from ETH
+Saudi Arabia,SAU,670,Iran,IRN,630,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with SAU system entry
+Saudi Arabia,SAU,670,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Saudi Arabia,SAU,670,Israel,ISR,666,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Aqaba; begins with ISR system entry
+Saudi Arabia,SAU,670,Jordan,JOR,663,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with JOR system entry
+Saudi Arabia,SAU,670,Kuwait,KWT,690,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KUW system entry
+Saudi Arabia,SAU,670,Oman,OMN,698,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with OMA system entry
+Saudi Arabia,SAU,670,Qatar,QAT,694,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with QAT system entry
+Saudi Arabia,SAU,670,Sudan,SDN,625,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with SUD system entry
+Saudi Arabia,SAU,670,United Arab Emirates,ARE,696,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+Senegal,SEN,433,Cabo Verde,CPV,402,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with CAP system entry
+Senegal,SEN,433,Gambia,GMB,420,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GAM system entry
+Senegal,SEN,433,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SEN system entry
+Senegal,SEN,433,Guinea-Bissau,GNB,404,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GNB system entry
+Senegal,SEN,433,Mali,MLI,432,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SEN system entry
+Senegal,SEN,433,Mauritania,MRT,435,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAA system entry
+Seychelles,SYC,591,Comoros,COM,581,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Seychelles,SYC,591,Mauritius,MUS,590,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Seychelles,SYC,591,Mozambique,MOZ,541,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Seychelles,SYC,591,Tanzania,TZA,510,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Sierra Leone,SLE,451,Guinea,GIN,438,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIE system entry
+Sierra Leone,SLE,451,Liberia,LBR,450,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIE system entry
+Singapore,SGP,830,Indonesia,IDN,850,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Singapore Strait; begins with SIN system entry
+Singapore,SGP,830,Malaysia,MYS,820,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SIN system entry
+Slovakia,SVK,317,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Slovakia,SVK,317,Czech Republic,CZE,316,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Slovakia,SVK,317,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Slovakia,SVK,317,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Slovakia,SVK,317,Ukraine,UKR,369,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Slovenia,SVN,349,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Slovenia,SVN,349,Croatia,HRV,344,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CRO/SLV system entry
+Slovenia,SVN,349,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Slovenia,SVN,349,Italy,ITA,325,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLV system entry
+Solomon Islands,SLB,940,Papua New Guinea,PNG,910,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Solomon Sea; begins with SOL system entry
+Solomon Islands,SLB,940,Vanuatu,VUT,935,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with VAN system entry
+South Africa,ZAF,560,Botswana,BWA,571,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOT system entry
+South Africa,ZAF,560,Lesotho,LSO,570,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LES system entry
+South Africa,ZAF,560,Mozambique,MOZ,541,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+South Africa,ZAF,560,Namibia,NAM,565,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+South Korea,KOR,732,China,CHN,710,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Yellow Sea; begins with ROK system entry
+South Korea,KOR,732,Japan,JPN,740,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Korea Strait; begins when Allied occupation of JPN ends
+South Korea,KOR,732,North Korea,PRK,731,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ROK system entry
+South Korea,KOR,732,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Sea of Japan/East Sea; begins with ROK system entry
+South Sudan,SSD,626,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+South Sudan,SSD,626,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+South Sudan,SSD,626,Ethiopia,ETH,530,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+South Sudan,SSD,626,Kenya,KEN,501,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+South Sudan,SSD,626,Sudan,SDN,625,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+South Sudan,SSD,626,Uganda,UGA,500,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Spain,ESP,230,Algeria,DZA,615,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ALG system entry
+Spain,ESP,230,Andorra,AND,232,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with AND system entry
+Spain,ESP,230,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+Spain,ESP,230,Italy,ITA,325,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (closest=Menorca-Sardinia); both in system for entire COW era
+Spain,ESP,230,Monaco,MCO,221,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (closest=Menorca); begins with MNC system entry
+Spain,ESP,230,Morocco,MAR,600,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes with MOR system reentry
+Spain,ESP,230,Portugal,PRT,235,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Both in system for entire COW era
+Spain,ESP,230,Tunisia,TUN,616,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes with TUN system reentry
+Sri Lanka,LKA,780,India,IND,750,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Gulf of Mannar; begins with SRI system entry
+Sudan,SDN,625,Central African Republic,CAF,482,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Partly through South Sudan; begins with CEN system entry
+Sudan,SDN,625,Chad,TCD,483,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CHA system entry
+Sudan,SDN,625,Egypt,EGY,651,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Sudan,SDN,625,Eritrea,ERI,531,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ERI secession from ETH
+Sudan,SDN,625,Ethiopia,ETH,530,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Sudan,SDN,625,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUD system entry
+Sudan,SDN,625,Saudi Arabia,SAU,670,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Red Sea; begins with SUD system entry
+Sudan,SDN,625,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Suriname,SUR,115,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUR system entry
+Suriname,SUR,115,Guyana,GUY,110,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SUR system entry
+Suriname,SUR,115,Trinidad and Tobago,TTO,52,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SUR system entry
+Sweden,SWE,380,Denmark,DNK,390,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Land border begins with opening of Oresund Bridge
+Sweden,SWE,380,Estonia,EST,366,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes with EST independence from RUS
+Sweden,SWE,380,Finland,FIN,375,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with FIN system entry
+Sweden,SWE,380,Germany,DEU,255,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY reunification
+Sweden,SWE,380,Latvia,LVA,367,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Gotland); resumes with LAT independence from RUS
+Sweden,SWE,380,Lithuania,LTU,368,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest=Gotland); resumes with LIT independence from RUS
+Sweden,SWE,380,Norway,NOR,385,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of NOR ends
+Sweden,SWE,380,Poland,POL,290,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea; resumes after GMY occupation of POL ends
+Sweden,SWE,380,Russia,RUS,365,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Baltic Sea (closest Gotland-LAT then Gotland-Kaliningrad after LAT independence in 1991); resumes after GMY occupation of RUS ends
+Switzerland,CHE,225,Austria,AUT,305,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes when AUS rejoins system
+Switzerland,CHE,225,France,FRA,220,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of FRN ends
+Switzerland,CHE,225,Germany,DEU,255,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Through Baden; resumes with GMY reunification
+Switzerland,CHE,225,Italy,ITA,325,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Both in system for entire COW era
+Switzerland,CHE,225,Liechtenstein,LIE,223,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LIE system entry
+Syria,SYR,652,Cyprus,CYP,352,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins when SYR rejoins system separately from EGY
+Syria,SYR,652,Egypt,EGY,651,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes after SYR leaves merger with EGY
+Syria,SYR,652,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Syria,SYR,652,Israel,ISR,666,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Syria,SYR,652,Jordan,JOR,663,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Syria,SYR,652,Lebanon,LBN,660,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Syria,SYR,652,Turkey,TUR,640,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Tajikistan,TJK,702,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ system entry
+Tajikistan,TJK,702,China,CHN,710,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ system entry
+Tajikistan,TJK,702,Kyrgyzstan,KGZ,703,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ/KYR system entry
+Tajikistan,TJK,702,Uzbekistan,UZB,704,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ/UZB system entry
+Tanzania,TZA,510,Burundi,BDI,516,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUI system entry
+Tanzania,TZA,510,Comoros,COM,581,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with COM system entry
+Tanzania,TZA,510,DR Congo (Zaire),COD,490,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Lake Tanganyika; begins with TAZ system entry
+Tanzania,TZA,510,Kenya,KEN,501,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Tanzania,TZA,510,Malawi,MWI,553,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAW system entry
+Tanzania,TZA,510,Mozambique,MOZ,541,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Tanzania,TZA,510,Rwanda,RWA,517,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with RWA system entry
+Tanzania,TZA,510,Seychelles,SYC,591,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Indian Ocean; begins with SEY system entry
+Tanzania,TZA,510,Uganda,UGA,500,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+Tanzania,TZA,510,Zambia,ZMB,551,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry
+Thailand,THA,800,India,IND,750,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Andaman Sea (through Andaman and Nicobar Islands); begins with IND system entry
+Thailand,THA,800,Indonesia,IDN,850,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Strait of Malacca (through Sumatra); begins with INS system entry
+Thailand,THA,800,Laos,LAO,812,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with LAO system entry
+Thailand,THA,800,Malaysia,MYS,820,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MAL system entry
+Togo,TGO,461,Benin,BEN,434,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BEN system entry
+Togo,TGO,461,Burkina Faso,BFA,439,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BFO system entry
+Togo,TGO,461,Ghana,GHA,452,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TOG system entry
+Togo,TGO,461,Nigeria,NGA,475,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Bight of Benin; begins with NIG system entry
+Tonga,TON,955,Fiji,FJI,950,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TON system entry
+Trinidad and Tobago,TTO,52,Barbados,BRB,53,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with BAR system entry
+Trinidad and Tobago,TTO,52,Grenada,GRD,55,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with GRN system entry
+Trinidad and Tobago,TTO,52,Guyana,GUY,110,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with GUY system entry
+Trinidad and Tobago,TTO,52,Saint Lucia,LCA,56,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Trinidad and Tobago,TTO,52,Saint Vincent and the Grenadines,VCT,57,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Trinidad and Tobago,TTO,52,Suriname,SUR,115,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean; begins with SUR system entry
+Trinidad and Tobago,TTO,52,Venezuela,VEN,101,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Paria; begins with TRI system entry
+Tunisia,TUN,616,Algeria,DZA,615,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ALG system entry
+Tunisia,TUN,616,France,FRA,220,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes with TUN system reentry
+Tunisia,TUN,616,Italy,ITA,325,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea (through Sicily); resumes with TUN system reentry
+Tunisia,TUN,616,Libya,LBY,620,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TUN system reentry
+Tunisia,TUN,616,Malta,MLT,338,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with MLT system entry
+Tunisia,TUN,616,Spain,ESP,230,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; resumes with TUN system reentry
+Turkey,TUR,640,Armenia,ARM,371,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Turkey,TUR,640,Azerbaijan,AZE,373,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Turkey,TUR,640,Bulgaria,BGR,355,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BUL system entry
+Turkey,TUR,640,Cyprus,CYP,352,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Through TRNC (N.Cyprus); land contiguity begins when TUR acquires TRNC
+Turkey,TUR,640,Egypt,EGY,651,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; sea contiguity resumes after SYR leaves merger
+Turkey,TUR,640,Georgia,GEO,372,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Turkey,TUR,640,Greece,GRC,350,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after GMY occupation of GRC ends
+Turkey,TUR,640,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRN system entry
+Turkey,TUR,640,Iraq,IRQ,645,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRQ system entry
+Turkey,TUR,640,Israel,ISR,666,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with ISR system entry
+Turkey,TUR,640,Lebanon,LBN,660,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LEB system entry
+Turkey,TUR,640,Libya,LBY,620,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Mediterranean Sea; begins with LIB system entry
+Turkey,TUR,640,Romania,ROU,360,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; sea contiguity moves farther apart with BUL reacquisition of Southern Dobrudja
+Turkey,TUR,640,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; sea border replaces direct land border after dissolution of RUS
+Turkey,TUR,640,Syria,SYR,652,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Resumes after SYR leaves merger with EGY
+Turkey,TUR,640,Ukraine,UKR,369,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with dissolution of RUS
+Turkmenistan,TKM,701,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM system entry
+Turkmenistan,TKM,701,Azerbaijan,AZE,373,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with dissolution of RUS
+Turkmenistan,TKM,701,Iran,IRN,630,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM system entry
+Turkmenistan,TKM,701,Kazakhstan,KAZ,705,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM/KZK system entry
+Turkmenistan,TKM,701,Russia,RUS,365,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caspian Sea; begins with TKM system entry
+Turkmenistan,TKM,701,Uzbekistan,UZB,704,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM/UZB system entry
+Tuvalu,TUV,947,Fiji,FJI,950,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TUV system entry
+Tuvalu,TUV,947,Kiribati,KIR,946,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with TUV system entry
+Uganda,UGA,500,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+Uganda,UGA,500,Kenya,KEN,501,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KEN system entry
+Uganda,UGA,500,Rwanda,RWA,517,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+Uganda,UGA,500,South Sudan,SSD,626,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SSD system entry
+Uganda,UGA,500,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UGA system entry
+Ukraine,UKR,369,Belarus,BLR,370,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with dissolution of RUS
+Ukraine,UKR,369,Bulgaria,BGR,355,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with UKR system entry
+Ukraine,UKR,369,Georgia,GEO,372,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea (through Crimea); begins with dissolution of RUS
+Ukraine,UKR,369,Hungary,HUN,310,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Ukraine,UKR,369,Moldova,MDA,359,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MLD/UKR system entry
+Ukraine,UKR,369,Poland,POL,290,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Ukraine,UKR,369,Romania,ROU,360,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Ukraine,UKR,369,Russia,RUS,365,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UKR system entry
+Ukraine,UKR,369,Slovakia,SVK,317,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with SLO system entry
+Ukraine,UKR,369,Turkey,TUR,640,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Black Sea; begins with dissolution of RUS
+United Arab Emirates,ARE,696,Bahrain,BHR,692,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with UAE system entry
+United Arab Emirates,ARE,696,Iran,IRN,630,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Persian Gulf; begins with UAE system entry
+United Arab Emirates,ARE,696,Oman,OMN,698,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+United Arab Emirates,ARE,696,Qatar,QAT,694,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+United Arab Emirates,ARE,696,Saudi Arabia,SAU,670,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UAE system entry
+United Kingdom,GBR,200,Belgium,BEL,211,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of BEL ends
+United Kingdom,GBR,200,Denmark,DNK,390,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of DEN ends
+United Kingdom,GBR,200,France,FRA,220,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across English Channel;resumes after GMY occupation of northern France ends
+United Kingdom,GBR,200,Germany,DEU,255,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea (through Hanover); resumes with GMY reunification
+United Kingdom,GBR,200,Ireland,IRL,205,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with IRE system entry
+United Kingdom,GBR,200,Netherlands,NLD,210,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NTH ends
+United Kingdom,GBR,200,Norway,NOR,385,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across North Sea; resumes after GMY occupation of NOR ends
+United States of America,USA,2,Bahamas,BHS,31,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Atlantic Ocean (closest=Florida-Bimini); begins with BHM system entry
+United States of America,USA,2,Canada,CAN,20,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with CAN system entry
+United States of America,USA,2,Cuba,CUB,40,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Florida Straits (closest=Key West); resumes after USA occupation of CUB ends
+United States of America,USA,2,Mexico,MEX,70,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MEX system entry
+United States of America,USA,2,Russia,RUS,365,2,short_water_crossing,0.75,1,1,COW Direct Contiguity v3.2,201612,Across Bering Strait (closest=Alaska-Siberia); becomes interstate border with Alaskan statehood
+Uruguay,URY,165,Argentina,ARG,160,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with URU system entry
+Uruguay,URY,165,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with URU system entry
+Uzbekistan,UZB,704,Afghanistan,AFG,700,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UZB system entry
+Uzbekistan,UZB,704,Kazakhstan,KAZ,705,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with UZB system entry
+Uzbekistan,UZB,704,Kyrgyzstan,KGZ,703,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with KYR/UZB system entry
+Uzbekistan,UZB,704,Tajikistan,TJK,702,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TAJ/UZB system entry
+Uzbekistan,UZB,704,Turkmenistan,TKM,701,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with TKM/UZB system entry
+Vanuatu,VUT,935,Solomon Islands,SLB,940,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Pacific Ocean; begins with VAN system entry
+Venezuela,VEN,101,Barbados,BRB,53,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea/Atlantic Ocean; begins with BAR system entry
+Venezuela,VEN,101,Brazil,BRA,140,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with VEN system entry
+Venezuela,VEN,101,Colombia,COL,100,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with VEN system entry
+Venezuela,VEN,101,Dominica,DMA,54,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with DMA system entry
+Venezuela,VEN,101,Dominican Republic,DOM,42,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; resumes after USA occupation of DOM ends
+Venezuela,VEN,101,Grenada,GRD,55,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with GRN system entry
+Venezuela,VEN,101,Guyana,GUY,110,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with GUY system entry
+Venezuela,VEN,101,Saint Kitts and Nevis,KNA,60,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SKN system entry
+Venezuela,VEN,101,Saint Lucia,LCA,56,5,maritime_far,0.1,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SLU system entry
+Venezuela,VEN,101,Saint Vincent and the Grenadines,VCT,57,4,maritime_near,0.22,0,0,COW Direct Contiguity v3.2,201612,Across Caribbean Sea; begins with SVG system entry
+Venezuela,VEN,101,Trinidad and Tobago,TTO,52,3,narrow_maritime,0.45,0,1,COW Direct Contiguity v3.2,201612,Across Gulf of Paria; begins with TRI system entry
+Zambia,ZMB,551,Angola,AGO,540,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ANG system entry
+Zambia,ZMB,551,Botswana,BWA,571,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with BOT system entry
+Zambia,ZMB,551,DR Congo (Zaire),COD,490,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry
+Zambia,ZMB,551,Malawi,MWI,553,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry
+Zambia,ZMB,551,Mozambique,MOZ,541,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with MZM system entry
+Zambia,ZMB,551,Namibia,NAM,565,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with NAM system entry
+Zambia,ZMB,551,Tanzania,TZA,510,1,land_border,1.0,1,1,COW Direct Contiguity v3.2,201612,Begins with ZAM system entry

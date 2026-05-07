@@ -1,0 +1,6 @@
+metric,value
+mapped_current_states,182
+unmapped_current_states,13
+directed_edges_written,998
+land_or_short_water_edges,592
+maritime_context_edges,406

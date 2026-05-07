@@ -1,0 +1,17 @@
+.venv/
+data/.venv/
+.idea/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
+*/.DS_Store
+.ipynb_checkpoints/
+archive/
+data/autogluon_ts_model/
+*.docx
+~$*
+*.log
+deployment/
+Literature/
+Proposal/

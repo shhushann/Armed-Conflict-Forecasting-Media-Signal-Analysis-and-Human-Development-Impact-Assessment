@@ -1,0 +1,1632 @@
+{
+  "2025": {
+    "most_dangerous": [
+      {
+        "country": "Israel",
+        "risk_score": 80.17,
+        "fatalities": 11131.555,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.759,
+        "spillover_risk_increase": 2.41
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 78.86,
+        "fatalities": 16375.034,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.929,
+        "spillover_risk_increase": 1.54
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 75.95,
+        "fatalities": 3021.716,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.894,
+        "spillover_risk_increase": 2.25
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 73.16,
+        "fatalities": 703.856,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 2.84
+      },
+      {
+        "country": "Mali",
+        "risk_score": 71.66,
+        "fatalities": 3582.158,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.14
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 71.42,
+        "fatalities": 1970.808,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Syria",
+        "risk_score": 71.24,
+        "fatalities": 3487.794,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.396,
+        "spillover_risk_increase": 1.25
+      },
+      {
+        "country": "Russia",
+        "risk_score": 70.67,
+        "fatalities": 3290.267,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 1.78
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 69.63,
+        "fatalities": 2222.781,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 67.85,
+        "fatalities": 4702.292,
+        "most_likely_attacker": "Eritrea",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 1.12
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 67.69,
+        "fatalities": 9445.838,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.02
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 67.37,
+        "fatalities": 7377.352,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.09
+      },
+      {
+        "country": "Niger",
+        "risk_score": 66.89,
+        "fatalities": 1671.064,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.34
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 66.62,
+        "fatalities": 10183.297,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.11
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 66.47,
+        "fatalities": 2047.905,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.256,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 62.96,
+        "fatalities": 7514.491,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.753,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "India",
+        "risk_score": 61.57,
+        "fatalities": 901.504,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.912,
+        "spillover_risk_increase": 1.59
+      },
+      {
+        "country": "Iran",
+        "risk_score": 60.63,
+        "fatalities": 242.968,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.558,
+        "spillover_risk_increase": 2.08
+      },
+      {
+        "country": "Haiti",
+        "risk_score": 59.77,
+        "fatalities": 805.304,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brazil",
+        "risk_score": 56.43,
+        "fatalities": 1953.83,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 0.74,
+        "fatalities": 0.396,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.708,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 6.21,
+        "fatalities": 0.71,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 6.31,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 6.31,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 6.32,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 6.36,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 6.38,
+        "fatalities": 0.026,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 6.44,
+        "fatalities": 0.049,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 6.44,
+        "fatalities": 0.049,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vietnam (North Vietnam)",
+        "risk_score": 6.44,
+        "fatalities": 0.049,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Maldives",
+        "risk_score": 6.48,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 6.48,
+        "fatalities": 0.017,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "risk_score": 6.51,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.04
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 6.58,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 6.73,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 6.74,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 6.87,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Cambodia (Kampuchea)",
+        "risk_score": 6.92,
+        "fatalities": 0.199,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.01,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Turkmenistan",
+        "risk_score": 7.02,
+        "fatalities": 0.115,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ]
+  },
+  "2026": {
+    "most_dangerous": [
+      {
+        "country": "Iran",
+        "risk_score": 100.0,
+        "fatalities": 10380.0,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.558,
+        "spillover_risk_increase": 1.06
+      },
+      {
+        "country": "Israel",
+        "risk_score": 80.2,
+        "fatalities": 7967.351,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.759,
+        "spillover_risk_increase": 2.2
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 78.31,
+        "fatalities": 3924.472,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.929,
+        "spillover_risk_increase": 1.38
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 75.96,
+        "fatalities": 3500.257,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.894,
+        "spillover_risk_increase": 2.76
+      },
+      {
+        "country": "India",
+        "risk_score": 75.47,
+        "fatalities": 1293.009,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.912,
+        "spillover_risk_increase": 1.56
+      },
+      {
+        "country": "Mali",
+        "risk_score": 71.69,
+        "fatalities": 5262.193,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.15
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 71.44,
+        "fatalities": 1750.892,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Syria",
+        "risk_score": 71.33,
+        "fatalities": 3311.264,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.396,
+        "spillover_risk_increase": 1.19
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 69.61,
+        "fatalities": 2835.311,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Russia",
+        "risk_score": 68.26,
+        "fatalities": 1094.494,
+        "most_likely_attacker": "Ukraine",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 1.6
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 67.83,
+        "fatalities": 5231.559,
+        "most_likely_attacker": "Eritrea",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 1.1
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 67.68,
+        "fatalities": 25787.421,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.0
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 67.35,
+        "fatalities": 8916.273,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.07
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 66.89,
+        "fatalities": 2988.679,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.256,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 66.61,
+        "fatalities": 29094.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.09
+      },
+      {
+        "country": "Niger",
+        "risk_score": 66.48,
+        "fatalities": 2158.59,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.39
+      },
+      {
+        "country": "Central African Republic",
+        "risk_score": 63.13,
+        "fatalities": 2656.264,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.15
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 62.94,
+        "fatalities": 9687.486,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.753,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 61.71,
+        "fatalities": 498.747,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 2.73
+      },
+      {
+        "country": "Mozambique",
+        "risk_score": 61.21,
+        "fatalities": 2784.852,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 1.73,
+        "fatalities": 1.512,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.708,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 6.51,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 6.53,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 6.55,
+        "fatalities": 0.144,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 6.65,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Maldives",
+        "risk_score": 6.76,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 6.81,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "risk_score": 6.92,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 7.01,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 7.02,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 7.14,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.24,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 7.55,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 7.63,
+        "fatalities": 0.211,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.04
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 7.79,
+        "fatalities": 0.426,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Yemen (South Yemen)",
+        "risk_score": 7.82,
+        "fatalities": 2.053,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 7.85,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Federated States of Micronesia",
+        "risk_score": 8.13,
+        "fatalities": 1.167,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Samoa (Western Samoa)",
+        "risk_score": 8.14,
+        "fatalities": 1.167,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vietnam (North Vietnam)",
+        "risk_score": 8.14,
+        "fatalities": 1.167,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ]
+  },
+  "2027": {
+    "most_dangerous": [
+      {
+        "country": "Israel",
+        "risk_score": 80.23,
+        "fatalities": 3728.272,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.759,
+        "spillover_risk_increase": 2.28
+      },
+      {
+        "country": "Iran",
+        "risk_score": 76.8,
+        "fatalities": 4554.759,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.558,
+        "spillover_risk_increase": 1.06
+      },
+      {
+        "country": "India",
+        "risk_score": 76.48,
+        "fatalities": 1636.24,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.912,
+        "spillover_risk_increase": 1.57
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 75.97,
+        "fatalities": 3498.422,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.894,
+        "spillover_risk_increase": 2.57
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 74.34,
+        "fatalities": 1092.079,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.929,
+        "spillover_risk_increase": 1.12
+      },
+      {
+        "country": "Mali",
+        "risk_score": 71.69,
+        "fatalities": 5474.703,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.16
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 71.42,
+        "fatalities": 2122.333,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Syria",
+        "risk_score": 71.34,
+        "fatalities": 3272.172,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.396,
+        "spillover_risk_increase": 1.15
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 69.61,
+        "fatalities": 3075.449,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 68.08,
+        "fatalities": 3296.725,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.256,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 67.84,
+        "fatalities": 5667.132,
+        "most_likely_attacker": "Eritrea",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 1.09
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 67.67,
+        "fatalities": 27518.824,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.03
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 67.33,
+        "fatalities": 7672.448,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.1
+      },
+      {
+        "country": "Niger",
+        "risk_score": 66.67,
+        "fatalities": 2267.645,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.39
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 66.66,
+        "fatalities": 678.858,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 2.67
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 66.6,
+        "fatalities": 25101.512,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.1
+      },
+      {
+        "country": "Cameroon",
+        "risk_score": 64.56,
+        "fatalities": 4017.315,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.19
+      },
+      {
+        "country": "Central African Republic",
+        "risk_score": 64.28,
+        "fatalities": 4323.249,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.16
+      },
+      {
+        "country": "Mozambique",
+        "risk_score": 63.36,
+        "fatalities": 5245.902,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 62.94,
+        "fatalities": 10176.723,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.753,
+        "spillover_risk_increase": 1.03
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 3.15,
+        "fatalities": 2.5,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.708,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 6.5,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 6.53,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 6.64,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Maldives",
+        "risk_score": 6.76,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 6.81,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "risk_score": 6.91,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 7.0,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 7.01,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 7.13,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.23,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 7.52,
+        "fatalities": 0.633,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 7.55,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 7.85,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Bhutan",
+        "risk_score": 8.06,
+        "fatalities": 0.643,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.07
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 8.31,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Grenada",
+        "risk_score": 8.44,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tonga",
+        "risk_score": 8.46,
+        "fatalities": 1.446,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Antigua & Barbuda",
+        "risk_score": 8.49,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Suriname",
+        "risk_score": 8.5,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ]
+  },
+  "2028": {
+    "most_dangerous": [
+      {
+        "country": "Israel",
+        "risk_score": 78.21,
+        "fatalities": 2574.192,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.759,
+        "spillover_risk_increase": 2.26
+      },
+      {
+        "country": "India",
+        "risk_score": 76.12,
+        "fatalities": 1950.992,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.912,
+        "spillover_risk_increase": 1.58
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 75.96,
+        "fatalities": 3437.837,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.894,
+        "spillover_risk_increase": 1.54
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 73.95,
+        "fatalities": 647.703,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.929,
+        "spillover_risk_increase": 1.14
+      },
+      {
+        "country": "Mali",
+        "risk_score": 71.68,
+        "fatalities": 5569.196,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.2
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 71.45,
+        "fatalities": 1840.776,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Syria",
+        "risk_score": 71.35,
+        "fatalities": 3374.953,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.396,
+        "spillover_risk_increase": 1.12
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 69.61,
+        "fatalities": 3409.43,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kenya",
+        "risk_score": 69.2,
+        "fatalities": 3169.582,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.09
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 68.85,
+        "fatalities": 4697.386,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.256,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Niger",
+        "risk_score": 67.86,
+        "fatalities": 3034.128,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.41
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 67.84,
+        "fatalities": 5808.941,
+        "most_likely_attacker": "Eritrea",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 2.16
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 67.67,
+        "fatalities": 21155.822,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.08
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 67.34,
+        "fatalities": 8320.827,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.17
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 66.6,
+        "fatalities": 20559.186,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.16
+      },
+      {
+        "country": "Central African Republic",
+        "risk_score": 64.54,
+        "fatalities": 8012.021,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.21
+      },
+      {
+        "country": "Cameroon",
+        "risk_score": 64.54,
+        "fatalities": 3805.69,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.24
+      },
+      {
+        "country": "Iran",
+        "risk_score": 64.34,
+        "fatalities": 2875.828,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.558,
+        "spillover_risk_increase": 1.07
+      },
+      {
+        "country": "Mozambique",
+        "risk_score": 63.77,
+        "fatalities": 9136.084,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Lebanon",
+        "risk_score": 63.43,
+        "fatalities": 542.262,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.534,
+        "spillover_risk_increase": 2.65
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 3.83,
+        "fatalities": 3.606,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.708,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 6.5,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 6.53,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 6.64,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Maldives",
+        "risk_score": 6.76,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 6.81,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "risk_score": 6.91,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 7.0,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 7.01,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 7.13,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.23,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 7.55,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 7.85,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Saint Kitts and Nevis",
+        "risk_score": 8.31,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Grenada",
+        "risk_score": 8.45,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Suriname",
+        "risk_score": 8.51,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Nauru",
+        "risk_score": 8.52,
+        "fatalities": 1.975,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Belize",
+        "risk_score": 8.56,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Antigua & Barbuda",
+        "risk_score": 8.59,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Malaysia",
+        "risk_score": 8.6,
+        "fatalities": 0.467,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ]
+  },
+  "2029": {
+    "most_dangerous": [
+      {
+        "country": "Israel",
+        "risk_score": 80.25,
+        "fatalities": 2710.102,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.759,
+        "spillover_risk_increase": 2.2
+      },
+      {
+        "country": "India",
+        "risk_score": 76.04,
+        "fatalities": 1893.557,
+        "most_likely_attacker": "Pakistan",
+        "attacker_confidence": 0.912,
+        "spillover_risk_increase": 1.59
+      },
+      {
+        "country": "Pakistan",
+        "risk_score": 75.97,
+        "fatalities": 4153.706,
+        "most_likely_attacker": "India",
+        "attacker_confidence": 0.894,
+        "spillover_risk_increase": 2.52
+      },
+      {
+        "country": "Iran",
+        "risk_score": 73.92,
+        "fatalities": 2016.676,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.558,
+        "spillover_risk_increase": 1.07
+      },
+      {
+        "country": "Ukraine",
+        "risk_score": 72.85,
+        "fatalities": 629.951,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.929,
+        "spillover_risk_increase": 1.1
+      },
+      {
+        "country": "Mali",
+        "risk_score": 71.69,
+        "fatalities": 5572.271,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.18
+      },
+      {
+        "country": "Myanmar (Burma)",
+        "risk_score": 71.42,
+        "fatalities": 2168.533,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Syria",
+        "risk_score": 71.35,
+        "fatalities": 3154.396,
+        "most_likely_attacker": "Iran",
+        "attacker_confidence": 0.396,
+        "spillover_risk_increase": 1.13
+      },
+      {
+        "country": "Kenya",
+        "risk_score": 69.76,
+        "fatalities": 5007.277,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 1.09
+      },
+      {
+        "country": "Somalia",
+        "risk_score": 69.61,
+        "fatalities": 3679.939,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Yemen (North Yemen)",
+        "risk_score": 68.9,
+        "fatalities": 6234.589,
+        "most_likely_attacker": "Israel",
+        "attacker_confidence": 0.256,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Niger",
+        "risk_score": 68.09,
+        "fatalities": 3267.795,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.39
+      },
+      {
+        "country": "Ethiopia",
+        "risk_score": 67.84,
+        "fatalities": 7248.098,
+        "most_likely_attacker": "Eritrea",
+        "attacker_confidence": 0.85,
+        "spillover_risk_increase": 2.18
+      },
+      {
+        "country": "Nigeria",
+        "risk_score": 67.67,
+        "fatalities": 26263.285,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.09
+      },
+      {
+        "country": "Sudan",
+        "risk_score": 67.34,
+        "fatalities": 8735.222,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.14
+      },
+      {
+        "country": "Burkina Faso",
+        "risk_score": 66.6,
+        "fatalities": 20559.186,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 2.14
+      },
+      {
+        "country": "Cameroon",
+        "risk_score": 65.94,
+        "fatalities": 4943.34,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.22
+      },
+      {
+        "country": "Central African Republic",
+        "risk_score": 64.59,
+        "fatalities": 8691.763,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 3.21
+      },
+      {
+        "country": "Mozambique",
+        "risk_score": 63.79,
+        "fatalities": 10221.225,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "DR Congo (Zaire)",
+        "risk_score": 62.94,
+        "fatalities": 12189.199,
+        "most_likely_attacker": "Rwanda",
+        "attacker_confidence": 0.753,
+        "spillover_risk_increase": 2.36
+      }
+    ],
+    "safest": [
+      {
+        "country": "German Democratic Republic",
+        "risk_score": 4.04,
+        "fatalities": 3.703,
+        "most_likely_attacker": "Russia",
+        "attacker_confidence": 0.708,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Kiribati",
+        "risk_score": 6.5,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Brunei",
+        "risk_score": 6.53,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Vanuatu",
+        "risk_score": 6.64,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Maldives",
+        "risk_score": 6.76,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Marshall Islands",
+        "risk_score": 6.81,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Mongolia",
+        "risk_score": 6.91,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Singapore",
+        "risk_score": 7.0,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Fiji",
+        "risk_score": 7.01,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Tuvalu",
+        "risk_score": 7.13,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Palau",
+        "risk_score": 7.23,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "North Korea",
+        "risk_score": 7.55,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "New Zealand",
+        "risk_score": 7.85,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Grenada",
+        "risk_score": 8.45,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Suriname",
+        "risk_score": 8.53,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Belize",
+        "risk_score": 8.6,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Antigua & Barbuda",
+        "risk_score": 8.61,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Uruguay",
+        "risk_score": 8.63,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Bahamas",
+        "risk_score": 8.97,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      },
+      {
+        "country": "Dominican Republic",
+        "risk_score": 9.08,
+        "fatalities": 0.0,
+        "most_likely_attacker": "No clear dominant attacker",
+        "attacker_confidence": 0.0,
+        "spillover_risk_increase": 0.0
+      }
+    ]
+  }
+}

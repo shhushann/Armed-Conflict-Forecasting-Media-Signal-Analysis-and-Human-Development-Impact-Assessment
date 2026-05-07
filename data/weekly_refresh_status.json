@@ -1,0 +1,21 @@
+{
+  "run_date": "2026-04-26",
+  "run_started_utc": "2026-04-26T13:20:55.225112+00:00",
+  "window_start_utc": "2026-04-26T07:20:55.225112+00:00",
+  "window_end_utc": "2026-04-26T13:20:55.225112+00:00",
+  "hours_back": 6,
+  "archive_dir": "archive/generated_artifacts/data_snapshots/weekly_gdelt_snapshots/2026-04-26",
+  "outputs": {
+    "raw": "data/gdelt_recent_events_raw.csv",
+    "daily": "data/gdelt_country_day_features.csv",
+    "snapshot": "data/gdelt_country_recent_snapshot.csv",
+    "monthly": "data/gdelt_country_month_features.csv",
+    "download_log": "data/gdelt_download_log.csv",
+    "live_warning": "data/live_warning_risk_snapshot.csv",
+    "dashboard_data": "data/dashboard"
+  },
+  "notes": [
+    "Recent event files are rebuilt from the selected rolling time window.",
+    "Dashboard JSON is rebuilt so frontend news and live-warning views do not remain stale after the refresh."
+  ]
+}

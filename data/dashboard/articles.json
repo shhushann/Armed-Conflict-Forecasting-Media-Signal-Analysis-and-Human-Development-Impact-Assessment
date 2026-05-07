@@ -1,0 +1,1253 @@
+{
+  "Afghanistan": [
+    {
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/04/26/afghanistan-and-gulf-war-veterans-hopeful-parliament-will-finally-recognize-them-as-war-veterans/",
+      "host": "www.bnnbloomberg.ca",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 3.6,
+      "avg_tone": -1.55844155844156,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Albania": [],
+  "Algeria": [],
+  "Andorra": [],
+  "Angola": [],
+  "Antigua & Barbuda": [],
+  "Argentina": [],
+  "Armenia": [],
+  "Australia": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260423-arnews02.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 7.39,
+      "avg_tone": -1.0507880910683,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Austria": [],
+  "Azerbaijan": [],
+  "Bahamas": [],
+  "Bahrain": [],
+  "Bangladesh": [
+    {
+      "url": "https://www.outlookindia.com/national/assam-sends-back-20-foreign-nationals-sarma-vows-continued-crackdown",
+      "host": "www.outlookindia.com",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 2,
+      "conflict_intensity": 7.52,
+      "avg_tone": -10.6382978723404,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    },
+    {
+      "url": "https://www.moneycontrol.com/news/india/pm-modi-visits-matua-stronghold-as-west-bengal-electoral-battle-heats-up-13899830.html",
+      "host": "www.moneycontrol.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 7.37,
+      "avg_tone": -0.92807424593968,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.thedailystar.net/news/world/us-israel-war-iran/news/dhaka-expects-safe-passage-bangladeshi-vessels-through-strait-hormuz-4161116",
+      "host": "www.thedailystar.net",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 2.64,
+      "avg_tone": 2.92397660818713,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Barbados": [],
+  "Belarus": [
+    {
+      "url": "https://www.newsweek.com/nuclear-chernobyl-ukraine-war-disaster-fears-safety-11868206",
+      "host": "www.newsweek.com",
+      "mentions": 8,
+      "articles": 8,
+      "conflict_events": 1,
+      "conflict_intensity": 3.85,
+      "avg_tone": -6.16438356164383,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Belgium": [],
+  "Belize": [],
+  "Benin": [],
+  "Bhutan": [],
+  "Bolivia": [],
+  "Bosnia-Herzegovina": [],
+  "Botswana": [],
+  "Brazil": [],
+  "Brunei": [],
+  "Bulgaria": [],
+  "Burkina Faso": [],
+  "Burundi": [],
+  "Cabo Verde": [],
+  "Cambodia (Kampuchea)": [],
+  "Cameroon": [],
+  "Canada": [
+    {
+      "url": "https://www.bnnbloomberg.ca/business/economics/2026/04/26/afghanistan-and-gulf-war-veterans-hopeful-parliament-will-finally-recognize-them-as-war-veterans/",
+      "host": "www.bnnbloomberg.ca",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 3.6,
+      "avg_tone": -1.55844155844156,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.kcur.org/environment-agriculture/2026-04-26/are-missouri-and-north-dakota-in-a-water-war",
+      "host": "www.kcur.org",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 3.47,
+      "avg_tone": -1.7478813559322,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Central African Republic": [],
+  "Chad": [],
+  "Chile": [],
+  "China": [
+    {
+      "url": "https://www.naturalnews.com/2026-04-26-the-omni-war-humanity-stand-against-technocratic-enslavement.html",
+      "host": "www.naturalnews.com",
+      "mentions": 20,
+      "articles": 20,
+      "conflict_events": 3,
+      "conflict_intensity": 9.16,
+      "avg_tone": -0.8510638297872312,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.juancole.com/2026/04/israel-killed-ceasefire.html",
+      "host": "www.juancole.com",
+      "mentions": 4,
+      "articles": 4,
+      "conflict_events": 2,
+      "conflict_intensity": 7.9,
+      "avg_tone": -5.78661844484629,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-globaltimes01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 3.39,
+      "avg_tone": -0.1453488372093,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.freepressjournal.in/india/india-fails-to-forge-brics-mena-consensus-on-iran-conflict-issues-chair-summary",
+      "host": "www.freepressjournal.in",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 2.97,
+      "avg_tone": -2.27576974564927,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Colombia": [
+    {
+      "url": "https://www.khaama.com/bomb-attack-kills-14-in-southwest-colombia-ahead-of-election/",
+      "host": "www.khaama.com",
+      "mentions": 20,
+      "articles": 20,
+      "conflict_events": 2,
+      "conflict_intensity": 10.36,
+      "avg_tone": -17.3913043478261,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Comoros": [],
+  "Congo": [],
+  "Costa Rica": [],
+  "Croatia": [],
+  "Cuba": [],
+  "Cyprus": [],
+  "Czech Republic": [],
+  "Czechoslovakia": [],
+  "DR Congo (Zaire)": [],
+  "Denmark": [],
+  "Djibouti": [],
+  "Dominica": [],
+  "Dominican Republic": [],
+  "East Timor": [],
+  "Ecuador": [],
+  "Egypt": [],
+  "El Salvador": [],
+  "Equatorial Guinea": [],
+  "Eritrea": [],
+  "Estonia": [],
+  "Ethiopia": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-unnews03.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 13,
+      "articles": 13,
+      "conflict_events": 2,
+      "conflict_intensity": 6.9,
+      "avg_tone": -3.85164051355207,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    }
+  ],
+  "Federated States of Micronesia": [],
+  "Fiji": [],
+  "Finland": [
+    {
+      "url": "https://www.sott.net/article/505945-Finland-cuts-social-spending-while-boosting-military-aid-to-Ukraine",
+      "host": "www.sott.net",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 3.13,
+      "avg_tone": -2.53807106598985,
+      "last_event_date": "2026-04-26",
+      "category": "humanitarian impact"
+    }
+  ],
+  "France": [
+    {
+      "url": "https://www.thealmanac.net/news/2026/apr/26/as-colonies-revolted-frederick-played-active-role-in-revolutionary-war/",
+      "host": "www.thealmanac.net",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 3,
+      "conflict_intensity": 9.32,
+      "avg_tone": -2.3037542662116,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://naharnet.com/stories/en/319775-uae-says-rebuilding-trust-with-iran-will-take-ages-after-mideast-war",
+      "host": "naharnet.com",
+      "mentions": 7,
+      "articles": 7,
+      "conflict_events": 2,
+      "conflict_intensity": 5.35,
+      "avg_tone": -1.01010101010101,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://cyprus-mail.com/2026/04/26/france-to-deploy-forces-in-cyprus-under-new-humanitarian-defence-agreement",
+      "host": "cyprus-mail.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 3.38,
+      "avg_tone": 3.80116959064328,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    }
+  ],
+  "Gabon": [],
+  "Gambia": [],
+  "Georgia": [],
+  "German Democratic Republic": [],
+  "Germany": [
+    {
+      "url": "https://www.dw.com/en/germany-news-s%C3%B6der-calls-for-compulsory-military-service/live-76930770",
+      "host": "www.dw.com",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 3.68,
+      "avg_tone": -3.46491228070176,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-usaf01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 1,
+      "conflict_intensity": 3.26,
+      "avg_tone": 0.45662100456621,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Ghana": [],
+  "Greece": [],
+  "Grenada": [],
+  "Guatemala": [],
+  "Guinea": [],
+  "Guinea-Bissau": [],
+  "Guyana": [],
+  "Haiti": [],
+  "Honduras": [],
+  "Hungary": [
+    {
+      "url": "https://www.presstv.ir/Detail/2026/04/26/767564/Israeli-forces-seize-Hungarian-flag-at-protest-citing-resemblance-to-Palestinian-flag-Report",
+      "host": "www.presstv.ir",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 4.07,
+      "avg_tone": -8.39416058394161,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    }
+  ],
+  "Iceland": [],
+  "India": [
+    {
+      "url": "https://www.moneycontrol.com/world/us-iran-peace-talks-stall-as-conflict-approaches-two-month-mark-article-13899717.html",
+      "host": "www.moneycontrol.com",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 4,
+      "conflict_intensity": 15.25,
+      "avg_tone": -5.90841949778434,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.freepressjournal.in/education/mumbai-university-revises-summer-exam-2026-schedule-amid-mht-cet-exam-clash-and-gram-panchayat-elections",
+      "host": "www.freepressjournal.in",
+      "mentions": 20,
+      "articles": 20,
+      "conflict_events": 4,
+      "conflict_intensity": 15.04,
+      "avg_tone": -1.84049079754601,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.tribuneindia.com/liveblog/pakistan/iran-israel-war-live-updates-us-iran-peace-hopes-fade-as-trump-scraps-talks/",
+      "host": "www.tribuneindia.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 3,
+      "conflict_intensity": 10.39,
+      "avg_tone": -3.03030303030303,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.moneycontrol.com/news/india/pm-modi-visits-matua-stronghold-as-west-bengal-electoral-battle-heats-up-13899830.html",
+      "host": "www.moneycontrol.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 7.37,
+      "avg_tone": -0.92807424593968,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://indianexpress.com/article/cities/chandigarh/punjab-samana-tower-protest-gurjeet-singh-khalsa-return-sacrilege-law-10656656/",
+      "host": "indianexpress.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 5.48,
+      "avg_tone": -1.01431980906921,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    }
+  ],
+  "Indonesia": [],
+  "Iran": [
+    {
+      "url": "https://www.hawaiitribune-herald.com/2026/04/26/nation-world-news/families-of-iranian-children-killed-in-school-airstrike-pen-letter-to-pope/",
+      "host": "www.hawaiitribune-herald.com",
+      "mentions": 19,
+      "articles": 19,
+      "conflict_events": 11,
+      "conflict_intensity": 43.19,
+      "avg_tone": -6.03715170278638,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/are-trump-netanyahu-in-sync-how-us-and-israel-are-fighting-different-wars-on-same-battlefield/articleshow/130528098.cms",
+      "host": "timesofindia.indiatimes.com",
+      "mentions": 14,
+      "articles": 14,
+      "conflict_events": 6,
+      "conflict_intensity": 23.65,
+      "avg_tone": -5.548854041013269,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "http://www.bignewsnetwork.com/news/279012857/iran-says-civilians-made-up-45-pct-of-deaths-in-40-day-war-with-israel-us",
+      "host": "www.bignewsnetwork.com",
+      "mentions": 20,
+      "articles": 20,
+      "conflict_events": 4,
+      "conflict_intensity": 16.17,
+      "avg_tone": -6.0,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.moneycontrol.com/world/us-iran-peace-talks-stall-as-conflict-approaches-two-month-mark-article-13899717.html",
+      "host": "www.moneycontrol.com",
+      "mentions": 22,
+      "articles": 22,
+      "conflict_events": 4,
+      "conflict_intensity": 15.59,
+      "avg_tone": -5.90841949778434,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.rferl.org/a/iran-us-war-peace-talks-/33742716.html",
+      "host": "www.rferl.org",
+      "mentions": 8,
+      "articles": 8,
+      "conflict_events": 4,
+      "conflict_intensity": 12.51,
+      "avg_tone": -4.97335701598579,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    }
+  ],
+  "Iraq": [],
+  "Ireland": [
+    {
+      "url": "https://www.anglocelt.ie/2026/04/26/council-backs-breakaway-border-economic-region/",
+      "host": "www.anglocelt.ie",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 2,
+      "conflict_intensity": 5.2,
+      "avg_tone": -1.95121951219512,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Israel": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260425-presstv01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 36,
+      "articles": 35,
+      "conflict_events": 14,
+      "conflict_intensity": 49.15,
+      "avg_tone": -5.26315789473684,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/are-trump-netanyahu-in-sync-how-us-and-israel-are-fighting-different-wars-on-same-battlefield/articleshow/130528098.cms",
+      "host": "timesofindia.indiatimes.com",
+      "mentions": 31,
+      "articles": 31,
+      "conflict_events": 7,
+      "conflict_intensity": 28.11,
+      "avg_tone": -5.54885404101327,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.presstv.ir/Detail/2026/04/26/767564/Israeli-forces-seize-Hungarian-flag-at-protest-citing-resemblance-to-Palestinian-flag-Report",
+      "host": "www.presstv.ir",
+      "mentions": 27,
+      "articles": 27,
+      "conflict_events": 7,
+      "conflict_intensity": 25.71,
+      "avg_tone": -8.39416058394161,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    },
+    {
+      "url": "https://dominicanrepublicpost.com/at-least-four-people-killed-in-israeli-attacks-in-gaza-despite-ceasefire/",
+      "host": "dominicanrepublicpost.com",
+      "mentions": 32,
+      "articles": 32,
+      "conflict_events": 6,
+      "conflict_intensity": 24.44,
+      "avg_tone": -6.191032617767839,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260425-presstv03.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 24,
+      "articles": 14,
+      "conflict_events": 4,
+      "conflict_intensity": 17.35,
+      "avg_tone": -12.4744376278119,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Italy": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-usn01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 3.73,
+      "avg_tone": 0.70921985815603,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Ivory Coast": [],
+  "Jamaica": [],
+  "Japan": [
+    {
+      "url": "https://www.thehindu.com/news/international/japan-deploys-1400-firefighters-to-battle-raging-wildfires-in-the-north/article70907960.ece",
+      "host": "www.thehindu.com",
+      "mentions": 15,
+      "articles": 15,
+      "conflict_events": 3,
+      "conflict_intensity": 12.64,
+      "avg_tone": -8.64197530864197,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.mankatofreepress.com/news/local_news/crowds-in-new-ulm-welcomed-war-heros-remains-80-years-after-his-death/article_1ad68722-a6d8-4244-ac58-cbdf8c200c0e.html",
+      "host": "www.mankatofreepress.com",
+      "mentions": 9,
+      "articles": 9,
+      "conflict_events": 3,
+      "conflict_intensity": 10.25,
+      "avg_tone": 0.55679287305122,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Jordan": [
+    {
+      "url": "https://www.thenationalnews.com/news/mena/2026/04/26/syria-tries-to-uphold-new-commercial-role-amid-us-iran-war/",
+      "host": "www.thenationalnews.com",
+      "mentions": 8,
+      "articles": 8,
+      "conflict_events": 1,
+      "conflict_intensity": 3.76,
+      "avg_tone": -1.60673297628156,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Kazakhstan": [],
+  "Kenya": [],
+  "Kingdom of eSwatini (Swaziland)": [],
+  "Kiribati": [],
+  "Kosovo": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-rferl01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 4,
+      "conflict_intensity": 14.85,
+      "avg_tone": -7.23140495867769,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260422-de-fedgov01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 1,
+      "conflict_intensity": 3.61,
+      "avg_tone": 0.0,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Kuwait": [
+    {
+      "url": "https://www.theweek.in/news/defence/2026/04/26/epic-decades-old-iranian-f-5-jet-defeated-patriot-system-to-bomb-us-base-in-kuwait.html",
+      "host": "www.theweek.in",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 7.48,
+      "avg_tone": -1.59744408945687,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.muscatdaily.com/2026/04/26/oman-condemns-drone-attack-on-kuwaiti-border-sites/",
+      "host": "www.muscatdaily.com",
+      "mentions": 8,
+      "articles": 8,
+      "conflict_events": 1,
+      "conflict_intensity": 4.04,
+      "avg_tone": -4.20168067226891,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://dominicanrepublicpost.com/at-least-four-people-killed-in-israeli-attacks-in-gaza-despite-ceasefire/",
+      "host": "dominicanrepublicpost.com",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 3.99,
+      "avg_tone": -6.20171602176744,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    }
+  ],
+  "Kyrgyzstan": [],
+  "Laos": [],
+  "Latvia": [
+    {
+      "url": "https://www.anglocelt.ie/2026/04/26/council-backs-breakaway-border-economic-region/",
+      "host": "www.anglocelt.ie",
+      "mentions": 7,
+      "articles": 7,
+      "conflict_events": 5,
+      "conflict_intensity": 13.17,
+      "avg_tone": -1.9512195121951197,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Lebanon": [
+    {
+      "url": "https://www.islamicinvitationturkey.com/lebanon-ceasefire-in-name-only-as-zionist-enemy-kills-citizens-bombs-houses-in-south/",
+      "host": "www.islamicinvitationturkey.com",
+      "mentions": 24,
+      "articles": 24,
+      "conflict_events": 5,
+      "conflict_intensity": 20.72,
+      "avg_tone": -7.0987654320987605,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://themedialine.org/headlines/israel-hits-hezbollah-targets-as-lebanon-ceasefire-comes-under-strain/",
+      "host": "themedialine.org",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 5,
+      "conflict_intensity": 20.13,
+      "avg_tone": -6.66666666666667,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260425-presstv01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 5,
+      "conflict_intensity": 19.46,
+      "avg_tone": -5.26315789473684,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.jns.org/opinion/lebanon-ceasefire-cant-stop-the-medias-demonization-of-israel",
+      "host": "www.jns.org",
+      "mentions": 15,
+      "articles": 15,
+      "conflict_events": 5,
+      "conflict_intensity": 17.64,
+      "avg_tone": -8.87850467289719,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260425-sputnik02.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 26,
+      "articles": 26,
+      "conflict_events": 4,
+      "conflict_intensity": 17.08,
+      "avg_tone": -8.39958960471902,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Lesotho": [],
+  "Liberia": [],
+  "Libya": [],
+  "Liechtenstein": [],
+  "Lithuania": [],
+  "Luxembourg": [],
+  "Madagascar (Malagasy)": [],
+  "Malawi": [
+    {
+      "url": "https://www.maravipost.com/sharp-focus-on-standing-against-corruption-malawis-battle-for-transparency/",
+      "host": "www.maravipost.com",
+      "mentions": 30,
+      "articles": 20,
+      "conflict_events": 3,
+      "conflict_intensity": 11.97,
+      "avg_tone": -5.367793240556661,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Malaysia": [],
+  "Maldives": [],
+  "Mali": [
+    {
+      "url": "https://arynews.tv/mali-fighting-continues-between-kidal-army-and-rebels",
+      "host": "arynews.tv",
+      "mentions": 56,
+      "articles": 56,
+      "conflict_events": 11,
+      "conflict_intensity": 49.36,
+      "avg_tone": -10.7558139534884,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.channelstv.com/2026/04/26/fresh-fighting-erupts-in-malis-kidal-as-rebels-army-clash/",
+      "host": "www.channelstv.com",
+      "mentions": 54,
+      "articles": 54,
+      "conflict_events": 11,
+      "conflict_intensity": 49.13,
+      "avg_tone": -10.6442577030812,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.albawaba.com/news/russian-military-helicopter-shot-down-1626197",
+      "host": "www.albawaba.com",
+      "mentions": 32,
+      "articles": 32,
+      "conflict_events": 6,
+      "conflict_intensity": 23.85,
+      "avg_tone": -4.62633451957295,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.vanguardngr.com/2026/04/mali-fresh-battle-breaks-out-between-tuareg-rebels-government-forces-in-kidal/",
+      "host": "www.vanguardngr.com",
+      "mentions": 15,
+      "articles": 15,
+      "conflict_events": 4,
+      "conflict_intensity": 17.73,
+      "avg_tone": -10.5413105413106,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.dw.com/en/mali-fighting-attacks-kidal-tuareg-separatists/a-76942012",
+      "host": "www.dw.com",
+      "mentions": 16,
+      "articles": 16,
+      "conflict_events": 4,
+      "conflict_intensity": 14.73,
+      "avg_tone": -9.83606557377052,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "Malta": [],
+  "Marshall Islands": [],
+  "Mauritania": [],
+  "Mauritius": [],
+  "Mexico": [],
+  "Moldova": [],
+  "Monaco": [],
+  "Mongolia": [],
+  "Montenegro": [],
+  "Morocco": [
+    {
+      "url": "https://www.thenationalnews.com/news/uae/2026/04/25/curbing-online-clips-of-iranian-attacks-helped-protect-public-in-time-of-war-uae-envoy-to-uk-says/",
+      "host": "www.thenationalnews.com",
+      "mentions": 4,
+      "articles": 4,
+      "conflict_events": 1,
+      "conflict_intensity": 4.28,
+      "avg_tone": -8.5287846481876,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Mozambique": [],
+  "Myanmar (Burma)": [],
+  "Namibia": [],
+  "Nauru": [],
+  "Nepal": [],
+  "Netherlands": [],
+  "New Zealand": [
+    {
+      "url": "https://www.indianweekender.co.nz/features/punjab-born-soldier-who-found-purpose-in-the-new-zealand-army",
+      "host": "www.indianweekender.co.nz",
+      "mentions": 16,
+      "articles": 16,
+      "conflict_events": 4,
+      "conflict_intensity": 14.22,
+      "avg_tone": 1.88976377952756,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Nicaragua": [],
+  "Niger": [],
+  "Nigeria": [],
+  "North Korea": [
+    {
+      "url": "https://www.theguardian.com/commentisfree/2026/apr/26/iran-nuclear-weapon-war-develop-one-now",
+      "host": "www.theguardian.com",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 2,
+      "conflict_intensity": 6.07,
+      "avg_tone": -6.0461416070008,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "North Macedonia": [],
+  "Norway": [],
+  "Oman": [],
+  "Pakistan": [
+    {
+      "url": "https://www.tribuneindia.com/liveblog/pakistan/iran-israel-war-live-updates-us-iran-peace-hopes-fade-as-trump-scraps-talks/",
+      "host": "www.tribuneindia.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 4,
+      "conflict_intensity": 14.59,
+      "avg_tone": -3.03030303030303,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.mirror.co.uk/news/us-news/trump-shooting-iran-war-live-37071201",
+      "host": "www.mirror.co.uk",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 2,
+      "conflict_intensity": 7.62,
+      "avg_tone": -5.06329113924051,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.nbcnewyork.com/news/national-international/live-updates-iran-war-us-israel-middle-east-april-26/6494586/",
+      "host": "www.nbcnewyork.com",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 2,
+      "conflict_intensity": 6.31,
+      "avg_tone": -4.359062908868335,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.nbcdfw.com/news/national-international/live-updates-iran-war-us-israel-middle-east-april-26/4015723/",
+      "host": "www.nbcdfw.com",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 2,
+      "conflict_intensity": 6.21,
+      "avg_tone": -4.28870292887029,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.businesstoday.in/india/story/40000-drones-a-month-ex-army-chief-naravane-lays-out-scale-india-needs-for-future-wars-527482-2026-04-26",
+      "host": "www.businesstoday.in",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 1,
+      "conflict_intensity": 4.15,
+      "avg_tone": -6.47321428571429,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Palau": [],
+  "Panama": [],
+  "Papua New Guinea": [],
+  "Paraguay": [],
+  "Peru": [],
+  "Philippines": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-globaltimes01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 12,
+      "articles": 12,
+      "conflict_events": 4,
+      "conflict_intensity": 14.1,
+      "avg_tone": -0.1453488372093,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.manilatimes.net/2026/04/26/world/trump-says-shooting-wont-deter-him-from-iran-war/2328732",
+      "host": "www.manilatimes.net",
+      "mentions": 4,
+      "articles": 4,
+      "conflict_events": 2,
+      "conflict_intensity": 7.84,
+      "avg_tone": -5.39568345323741,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Poland": [],
+  "Portugal": [],
+  "Qatar": [],
+  "Romania": [],
+  "Russia": [],
+  "Rwanda": [],
+  "Saint Kitts and Nevis": [],
+  "Saint Lucia": [],
+  "Saint Vincent and the Grenadines": [],
+  "Samoa (Western Samoa)": [],
+  "San Marino": [],
+  "Sao Tome and Principe": [],
+  "Saudi Arabia": [],
+  "Senegal": [],
+  "Serbia (Yugoslavia)": [],
+  "Seychelles": [],
+  "Sierra Leone": [],
+  "Singapore": [],
+  "Slovakia": [],
+  "Slovenia": [],
+  "Solomon Islands": [],
+  "Somalia": [
+    {
+      "url": "https://www.yahoo.com/news/articles/dhs-blames-weak-biden-border-234346448.html",
+      "host": "www.yahoo.com",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 3.46,
+      "avg_tone": -8.35443037974684,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-unnews03.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 1,
+      "conflict_intensity": 3.44,
+      "avg_tone": -3.85164051355207,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "South Africa": [],
+  "South Korea": [],
+  "South Sudan": [],
+  "Spain": [],
+  "Sri Lanka": [],
+  "Sudan": [
+    {
+      "url": "https://www.ugandaonline.net/news/2026-04-25--15-year-old-south-sudanese-refugee-killed-in-gang-retaliation-clash-in-adjumani--18eec9b3907e/",
+      "host": "www.ugandaonline.net",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 4.3,
+      "avg_tone": -14.2857142857143,
+      "last_event_date": "2026-04-26",
+      "category": "humanitarian impact"
+    },
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-unnews02.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 3.8,
+      "avg_tone": -12.2666666666666,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Suriname": [],
+  "Sweden": [],
+  "Switzerland": [],
+  "Syria": [
+    {
+      "url": "https://www.thenationalnews.com/news/mena/2026/04/26/syria-tries-to-uphold-new-commercial-role-amid-us-iran-war/",
+      "host": "www.thenationalnews.com",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 4,
+      "conflict_intensity": 13.92,
+      "avg_tone": -1.60673297628156,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Taiwan": [],
+  "Tajikistan": [],
+  "Tanzania": [],
+  "Thailand": [],
+  "Togo": [],
+  "Tonga": [],
+  "Trinidad and Tobago": [],
+  "Tunisia": [
+    {
+      "url": "https://www.globalsecurity.org/military/library/news/2026/04/mil-260424-usaf01.htm",
+      "host": "www.globalsecurity.org",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 1,
+      "conflict_intensity": 3.26,
+      "avg_tone": 0.45662100456621,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Turkey": [
+    {
+      "url": "https://www.southcarolinapublicradio.org/news/2026-04-26/trump-doubts-shooter-motivated-by-iran-war-as-peace-talks-on-hold",
+      "host": "www.southcarolinapublicradio.org",
+      "mentions": 24,
+      "articles": 24,
+      "conflict_events": 4,
+      "conflict_intensity": 15.09,
+      "avg_tone": -3.57142857142857,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    }
+  ],
+  "Turkmenistan": [],
+  "Tuvalu": [],
+  "Uganda": [],
+  "Ukraine": [
+    {
+      "url": "https://www.straitstimes.com/asia/fertiliser-plant-in-russias-vologda-region-damaged-in-ukrainian-drone-attack-governor-says",
+      "host": "www.straitstimes.com",
+      "mentions": 21,
+      "articles": 21,
+      "conflict_events": 5,
+      "conflict_intensity": 21.13,
+      "avg_tone": -9.227386137776461,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://eaworldview.com/2026/04/ukraine-war-russia-murders-10-injures-67-with-666-missiles-and-drones/",
+      "host": "eaworldview.com",
+      "mentions": 13,
+      "articles": 13,
+      "conflict_events": 5,
+      "conflict_intensity": 20.73,
+      "avg_tone": -8.03921568627451,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://nuclear-news.net/2026/04/26/1-b1-kievs-2014-anti-terror-operation-was-a-bankers-war/",
+      "host": "nuclear-news.net",
+      "mentions": 36,
+      "articles": 36,
+      "conflict_events": 4,
+      "conflict_intensity": 13.87,
+      "avg_tone": -2.38095238095238,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.newsweek.com/nuclear-chernobyl-ukraine-war-disaster-fears-safety-11868206",
+      "host": "www.newsweek.com",
+      "mentions": 18,
+      "articles": 18,
+      "conflict_events": 4,
+      "conflict_intensity": 13.66,
+      "avg_tone": -6.16438356164383,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.dailymail.com/news/article-15766437/Zelensky-accuses-Putin-nuclear-terrorism-40th-anniversary-Chernobyl-disaster-overnight-drone-attacks-kill-three-people.html",
+      "host": "www.dailymail.com",
+      "mentions": 2,
+      "articles": 2,
+      "conflict_events": 2,
+      "conflict_intensity": 8.29,
+      "avg_tone": -9.05044510385757,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "United Arab Emirates": [
+    {
+      "url": "https://www.thenationalnews.com/news/uae/2026/04/25/curbing-online-clips-of-iranian-attacks-helped-protect-public-in-time-of-war-uae-envoy-to-uk-says/",
+      "host": "www.thenationalnews.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 2,
+      "conflict_intensity": 7.38,
+      "avg_tone": -8.5287846481876,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    }
+  ],
+  "United Kingdom": [
+    {
+      "url": "https://indianexpress.com/article/cities/chandigarh/military-digest-general-mm-naravane-book-sir-hugh-dowding-censorship-10656568/",
+      "host": "indianexpress.com",
+      "mentions": 20,
+      "articles": 20,
+      "conflict_events": 6,
+      "conflict_intensity": 23.31,
+      "avg_tone": -4.30879712746858,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.yasstribune.com.au/story/9233568/car-bomb-explodes-outside-belfast-police-station/",
+      "host": "www.yasstribune.com.au",
+      "mentions": 5,
+      "articles": 5,
+      "conflict_events": 1,
+      "conflict_intensity": 4.01,
+      "avg_tone": -4.76190476190476,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    },
+    {
+      "url": "https://www.rnz.co.nz/news/world/593478/car-bomb-explodes-outside-police-station-near-belfast-security-operation-underway",
+      "host": "www.rnz.co.nz",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 3.85,
+      "avg_tone": -5.53097345132743,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    },
+    {
+      "url": "https://www.juancole.com/2026/04/israel-killed-ceasefire.html",
+      "host": "www.juancole.com",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 3.12,
+      "avg_tone": -5.78661844484629,
+      "last_event_date": "2026-04-26",
+      "category": "peace"
+    },
+    {
+      "url": "https://www.thealmanac.net/news/2026/apr/26/as-colonies-revolted-frederick-played-active-role-in-revolutionary-war/",
+      "host": "www.thealmanac.net",
+      "mentions": 1,
+      "articles": 1,
+      "conflict_events": 1,
+      "conflict_intensity": 2.89,
+      "avg_tone": -2.3037542662116,
+      "last_event_date": "2026-04-26",
+      "category": "protests"
+    }
+  ],
+  "United States of America": [
+    {
+      "url": "https://3quarksdaily.com/3quarksdaily/2026/04/the-draft-would-weaken-americas-military-but-we-will-now-automate-draft-registration.html",
+      "host": "3quarksdaily.com",
+      "mentions": 32,
+      "articles": 32,
+      "conflict_events": 6,
+      "conflict_intensity": 19.26,
+      "avg_tone": -4.70774927267918,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "http://www.parisguardian.com/news/279012483/trump-says-dc-shooting-incident-wont-deter-him-from-iran-war",
+      "host": "www.parisguardian.com",
+      "mentions": 7,
+      "articles": 7,
+      "conflict_events": 5,
+      "conflict_intensity": 17.25,
+      "avg_tone": -5.07919169852539,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.washingtonexaminer.com/in_focus/4541703/colorado-war-on-religion/",
+      "host": "www.washingtonexaminer.com",
+      "mentions": 28,
+      "articles": 27,
+      "conflict_events": 4,
+      "conflict_intensity": 12.33,
+      "avg_tone": -0.75187969924812,
+      "last_event_date": "2026-04-26",
+      "category": "escalation"
+    },
+    {
+      "url": "https://www.moneycontrol.com/world/how-iran-s-top-gun-jet-bombed-us-base-in-war-s-most-ironic-moment-article-13899679.html",
+      "host": "www.moneycontrol.com",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 3,
+      "conflict_intensity": 11.1,
+      "avg_tone": -5.03355704697986,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    },
+    {
+      "url": "https://www.staradvertiser.com/2026/04/26/hawaii-news/military-land-leases-hawaii-leaders-push-pentagon-for-bigger-role/",
+      "host": "www.staradvertiser.com",
+      "mentions": 16,
+      "articles": 16,
+      "conflict_events": 3,
+      "conflict_intensity": 10.85,
+      "avg_tone": 0.0,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Uruguay": [],
+  "Uzbekistan": [],
+  "Vanuatu": [],
+  "Vatican City State": [],
+  "Venezuela": [
+    {
+      "url": "https://www.independent.ie/world-news/latin-america/bomb-attack-kills-13-on-colombia-highway/a1929887457.html",
+      "host": "www.independent.ie",
+      "mentions": 10,
+      "articles": 10,
+      "conflict_events": 1,
+      "conflict_intensity": 4.48,
+      "avg_tone": -8.99470899470898,
+      "last_event_date": "2026-04-26",
+      "category": "military activity"
+    }
+  ],
+  "Vietnam (North Vietnam)": [],
+  "Yemen (North Yemen)": [],
+  "Yemen (South Yemen)": [],
+  "Zambia": [],
+  "Zimbabwe (Rhodesia)": []
+}

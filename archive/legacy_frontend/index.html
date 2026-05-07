@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>War Impact Forecast Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Armed Conflict and Human Development</p>
+          <h1>Forecast Risk, MDG Harm, and Live Context</h1>
+          <p class="hero-copy">
+            This dashboard combines the annual conflict forecast, projected MDG harm from conflict exposure, and recent GDELT article signals.
+          </p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-label">Selected Model</span>
+            <strong id="selected-model">-</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Selected Year</span>
+            <strong id="selected-year-label">-</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Visible Countries</span>
+            <strong id="country-count">-</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="control-bar">
+        <label class="control-group">
+          <span>Forecast Year</span>
+          <input id="year-slider" type="range" min="0" max="0" value="0" />
+        </label>
+        <label class="control-group">
+          <span>Country</span>
+          <select id="country-select"></select>
+        </label>
+      </section>
+
+      <main class="dashboard-grid">
+        <section class="panel map-panel">
+          <div class="panel-head">
+            <h2>World Risk Map</h2>
+            <p>Country risk scores are scaled within each forecast year from the selected model.</p>
+          </div>
+          <div id="world-map" class="chart-frame"></div>
+        </section>
+
+        <section class="panel detail-panel">
+          <div class="panel-head">
+            <h2 id="country-title">Country Detail</h2>
+            <p id="country-subtitle">Select a country on the map or from the dropdown.</p>
+          </div>
+
+          <div class="stat-grid">
+            <div class="stat-box">
+              <span>Risk Score</span>
+              <strong id="risk-score-value">-</strong>
+            </div>
+            <div class="stat-box">
+              <span>Predicted Deaths</span>
+              <strong id="predicted-deaths-value">-</strong>
+            </div>
+            <div class="stat-box">
+              <span>Live Warning</span>
+              <strong id="live-warning-value">-</strong>
+            </div>
+            <div class="stat-box">
+              <span>Recent Articles</span>
+              <strong id="article-count-value">-</strong>
+            </div>
+          </div>
+
+          <div class="narrative-box">
+            <h3>Human Development Narrative</h3>
+            <p id="narrative-text">No narrative available.</p>
+            <p id="mdg-harm-description">No MDG harm description available.</p>
+          </div>
+
+          <div class="detail-columns">
+            <div class="detail-card">
+              <h3>MDGs Most At Risk</h3>
+              <ul id="mdg-list" class="detail-list"></ul>
+            </div>
+            <div class="detail-card">
+              <h3>Recent Article Links</h3>
+              <ul id="article-list" class="detail-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel timeline-panel">
+          <div class="panel-head">
+            <h2>Country Timeline</h2>
+            <p>Forecast risk trajectory for the selected country.</p>
+          </div>
+          <div id="timeline-chart" class="chart-frame compact"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
